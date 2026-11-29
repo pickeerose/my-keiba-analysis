@@ -26,7 +26,18 @@
       "index_avg5": 119.8,
       "runs_indexed": 5,
       "index_rank_in_race": 6,
-      "agyo": "S"
+      "agyo": "S",
+      "jockey_course": {
+        "track": "東京",
+        "jyo_code": "05",
+        "starts": 244,
+        "wins": 33,
+        "seconds": 22,
+        "thirds": 28,
+        "win_rate": 13.5,
+        "place_rate": 34.0,
+        "period": "通算"
+      }
     },
     {
       "number": 2,
@@ -51,7 +62,18 @@
       "index_avg5": 99.9,
       "runs_indexed": 7,
       "index_rank_in_race": 8,
-      "agyo": "A"
+      "agyo": "A",
+      "jockey_course": {
+        "track": "東京",
+        "jyo_code": "05",
+        "starts": 1222,
+        "wins": 35,
+        "seconds": 35,
+        "thirds": 63,
+        "win_rate": 2.9,
+        "place_rate": 10.9,
+        "period": "通算"
+      }
     },
     {
       "number": 3,
@@ -76,7 +98,18 @@
       "index_avg5": 114.3,
       "runs_indexed": 5,
       "index_rank_in_race": 1,
-      "agyo": "A"
+      "agyo": "A",
+      "jockey_course": {
+        "track": "東京",
+        "jyo_code": "05",
+        "starts": 3112,
+        "wins": 488,
+        "seconds": 391,
+        "thirds": 328,
+        "win_rate": 15.7,
+        "place_rate": 38.8,
+        "period": "通算"
+      }
     },
     {
       "number": 4,
@@ -101,7 +134,18 @@
       "index_avg5": 118.2,
       "runs_indexed": 7,
       "index_rank_in_race": 4,
-      "agyo": "A"
+      "agyo": "A",
+      "jockey_course": {
+        "track": "東京",
+        "jyo_code": "05",
+        "starts": 301,
+        "wins": 40,
+        "seconds": 30,
+        "thirds": 44,
+        "win_rate": 13.3,
+        "place_rate": 37.9,
+        "period": "通算"
+      }
     },
     {
       "number": 5,
@@ -126,7 +170,18 @@
       "index_avg5": 104.8,
       "runs_indexed": 5,
       "index_rank_in_race": 7,
-      "agyo": "A"
+      "agyo": "A",
+      "jockey_course": {
+        "track": "東京",
+        "jyo_code": "05",
+        "starts": 186,
+        "wins": 6,
+        "seconds": 5,
+        "thirds": 4,
+        "win_rate": 3.2,
+        "place_rate": 8.1,
+        "period": "通算"
+      }
     },
     {
       "number": 6,
@@ -151,7 +206,18 @@
       "index_avg5": 110.7,
       "runs_indexed": 6,
       "index_rank_in_race": 12,
-      "agyo": "A"
+      "agyo": "A",
+      "jockey_course": {
+        "track": "東京",
+        "jyo_code": "05",
+        "starts": 3127,
+        "wins": 853,
+        "seconds": 530,
+        "thirds": 407,
+        "win_rate": 27.3,
+        "place_rate": 57.2,
+        "period": "通算"
+      }
     },
     {
       "number": 7,
@@ -175,7 +241,18 @@
       "index_avg2": 105.8,
       "index_avg5": 103.2,
       "runs_indexed": 5,
-      "index_rank_in_race": 10
+      "index_rank_in_race": 10,
+      "jockey_course": {
+        "track": "東京",
+        "jyo_code": "05",
+        "starts": 231,
+        "wins": 60,
+        "seconds": 44,
+        "thirds": 24,
+        "win_rate": 26.0,
+        "place_rate": 55.4,
+        "period": "通算"
+      }
     },
     {
       "number": 8,
@@ -185,7 +262,18 @@
       "prev_race": null,
       "index_avg2": null,
       "index_avg5": null,
-      "runs_indexed": 0
+      "runs_indexed": 0,
+      "jockey_course": {
+        "track": "東京",
+        "jyo_code": "05",
+        "starts": 140,
+        "wins": 17,
+        "seconds": 21,
+        "thirds": 14,
+        "win_rate": 12.1,
+        "place_rate": 37.1,
+        "period": "通算"
+      }
     },
     {
       "number": 9,
@@ -209,7 +297,18 @@
       "index_avg2": 122.6,
       "index_avg5": 122.6,
       "runs_indexed": 1,
-      "index_rank_in_race": 2
+      "index_rank_in_race": 2,
+      "jockey_course": {
+        "track": "東京",
+        "jyo_code": "05",
+        "starts": 15,
+        "wins": 3,
+        "seconds": 2,
+        "thirds": 0,
+        "win_rate": 20.0,
+        "place_rate": 33.3,
+        "period": "通算"
+      }
     },
     {
       "number": 10,
@@ -219,7 +318,18 @@
       "prev_race": null,
       "index_avg2": null,
       "index_avg5": null,
-      "runs_indexed": 0
+      "runs_indexed": 0,
+      "jockey_course": {
+        "track": "東京",
+        "jyo_code": "05",
+        "starts": 374,
+        "wins": 66,
+        "seconds": 57,
+        "thirds": 35,
+        "win_rate": 17.6,
+        "place_rate": 42.2,
+        "period": "通算"
+      }
     },
     {
       "number": 11,
@@ -244,7 +354,18 @@
       "index_avg5": 107.9,
       "runs_indexed": 5,
       "index_rank_in_race": 13,
-      "agyo": "A"
+      "agyo": "A",
+      "jockey_course": {
+        "track": "東京",
+        "jyo_code": "05",
+        "starts": 7533,
+        "wins": 960,
+        "seconds": 851,
+        "thirds": 736,
+        "win_rate": 12.7,
+        "place_rate": 33.8,
+        "period": "通算"
+      }
     },
     {
       "number": 12,
@@ -254,7 +375,18 @@
       "prev_race": null,
       "index_avg2": null,
       "index_avg5": null,
-      "runs_indexed": 0
+      "runs_indexed": 0,
+      "jockey_course": {
+        "track": "東京",
+        "jyo_code": "05",
+        "starts": 0,
+        "wins": 0,
+        "seconds": 0,
+        "thirds": 0,
+        "win_rate": null,
+        "place_rate": null,
+        "period": "通算"
+      }
     },
     {
       "number": 13,
@@ -279,7 +411,18 @@
       "index_avg5": 98.8,
       "runs_indexed": 5,
       "index_rank_in_race": 11,
-      "agyo": "A"
+      "agyo": "A",
+      "jockey_course": {
+        "track": "東京",
+        "jyo_code": "05",
+        "starts": 117,
+        "wins": 16,
+        "seconds": 12,
+        "thirds": 8,
+        "win_rate": 13.7,
+        "place_rate": 30.8,
+        "period": "通算"
+      }
     },
     {
       "number": 14,
@@ -303,7 +446,18 @@
       "index_avg2": 106.2,
       "index_avg5": 109.1,
       "runs_indexed": 5,
-      "index_rank_in_race": 5
+      "index_rank_in_race": 5,
+      "jockey_course": {
+        "track": "東京",
+        "jyo_code": "05",
+        "starts": 1661,
+        "wins": 219,
+        "seconds": 189,
+        "thirds": 185,
+        "win_rate": 13.2,
+        "place_rate": 35.7,
+        "period": "通算"
+      }
     },
     {
       "number": 15,
@@ -327,7 +481,18 @@
       "index_avg2": 108.3,
       "index_avg5": 113.4,
       "runs_indexed": 5,
-      "index_rank_in_race": 14
+      "index_rank_in_race": 14,
+      "jockey_course": {
+        "track": "東京",
+        "jyo_code": "05",
+        "starts": 516,
+        "wins": 44,
+        "seconds": 39,
+        "thirds": 44,
+        "win_rate": 8.5,
+        "place_rate": 24.6,
+        "period": "通算"
+      }
     },
     {
       "number": 16,
@@ -352,7 +517,18 @@
       "index_avg5": 117.0,
       "runs_indexed": 5,
       "index_rank_in_race": 3,
-      "agyo": "S"
+      "agyo": "S",
+      "jockey_course": {
+        "track": "東京",
+        "jyo_code": "05",
+        "starts": 4693,
+        "wins": 664,
+        "seconds": 593,
+        "thirds": 513,
+        "win_rate": 14.1,
+        "place_rate": 37.7,
+        "period": "通算"
+      }
     },
     {
       "number": 17,
@@ -376,7 +552,18 @@
       "index_avg2": 105.2,
       "index_avg5": 105.2,
       "runs_indexed": 1,
-      "index_rank_in_race": 9
+      "index_rank_in_race": 9,
+      "jockey_course": {
+        "track": "東京",
+        "jyo_code": "05",
+        "starts": 119,
+        "wins": 20,
+        "seconds": 17,
+        "thirds": 14,
+        "win_rate": 16.8,
+        "place_rate": 42.9,
+        "period": "通算"
+      }
     },
     {
       "number": 18,
@@ -386,7 +573,18 @@
       "prev_race": null,
       "index_avg2": null,
       "index_avg5": null,
-      "runs_indexed": 0
+      "runs_indexed": 0,
+      "jockey_course": {
+        "track": "東京",
+        "jyo_code": "05",
+        "starts": 525,
+        "wins": 47,
+        "seconds": 53,
+        "thirds": 47,
+        "win_rate": 9.0,
+        "place_rate": 28.0,
+        "period": "通算"
+      }
     }
   ]
 }
