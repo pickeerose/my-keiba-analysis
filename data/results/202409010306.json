@@ -1,0 +1,134 @@
+{
+  "race_id": "202409010306",
+  "race_name": "３歳１勝クラス",
+  "date": "2024-03-02",
+  "track": "阪神",
+  "race_number": 6,
+  "course": null,
+  "weather": null,
+  "going": null,
+  "source": "https://race.netkeiba.com/race/result.html?race_id=202409010306",
+  "fetched_at": "2026-12-04T18:28:24+09:00",
+  "fetched_via": "browser.open text (netkeiba direct 403)",
+  "corner_passing": {
+    "1コーナー": [
+      4,
+      6,
+      5,
+      2,
+      3,
+      1
+    ],
+    "2コーナー": [
+      6,
+      4,
+      2,
+      5,
+      3,
+      1
+    ],
+    "3コーナー": [
+      6,
+      4,
+      2,
+      5,
+      3,
+      1
+    ],
+    "4コーナー": [
+      6,
+      4,
+      2,
+      5,
+      3,
+      1
+    ]
+  },
+  "final_corner": "4コーナー",
+  "runners": [
+    {
+      "rank": 1,
+      "status": null,
+      "bracket": 5,
+      "number": 5,
+      "name": "ハビレ",
+      "burden": 57.0,
+      "jockey": "ルメー",
+      "time": "1:52.5",
+      "popularity": 1,
+      "win_odds": 1.8,
+      "last3f": 37.8,
+      "final_corner_pos": 4
+    },
+    {
+      "rank": 2,
+      "status": null,
+      "bracket": 6,
+      "number": 6,
+      "name": "ポルポラジール",
+      "burden": 57.0,
+      "jockey": "藤岡佑",
+      "time": "1:52.6",
+      "popularity": 6,
+      "win_odds": 27.1,
+      "last3f": 38.5,
+      "final_corner_pos": 1
+    },
+    {
+      "rank": 3,
+      "status": null,
+      "bracket": 3,
+      "number": 3,
+      "name": "テンカジョウ",
+      "burden": 55.0,
+      "jockey": "国分優",
+      "time": "1:53.0",
+      "popularity": 5,
+      "win_odds": 13.8,
+      "last3f": 38.1,
+      "final_corner_pos": 5
+    },
+    {
+      "rank": 4,
+      "status": null,
+      "bracket": 1,
+      "number": 1,
+      "name": "ホルトバージ",
+      "burden": 54.0,
+      "jockey": "▲今村",
+      "time": "1:54.3",
+      "popularity": 4,
+      "win_odds": 9.6,
+      "last3f": 39.1,
+      "final_corner_pos": 6
+    },
+    {
+      "rank": 5,
+      "status": null,
+      "bracket": 4,
+      "number": 4,
+      "name": "メイショウカシワデ",
+      "burden": 56.0,
+      "jockey": "☆角田河",
+      "time": "1:54.9",
+      "popularity": 2,
+      "win_odds": 3.1,
+      "last3f": 40.4,
+      "final_corner_pos": 2
+    },
+    {
+      "rank": 6,
+      "status": null,
+      "bracket": 2,
+      "number": 2,
+      "name": "ヘルモーズ",
+      "burden": 57.0,
+      "jockey": "ムルザ",
+      "time": "1:55.4",
+      "popularity": 3,
+      "win_odds": 5.8,
+      "last3f": 40.8,
+      "final_corner_pos": 3
+    }
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "race_id": "202609050111",
+  "race_name": "鳴尾記念",
+  "date": "2026-12-05",
+  "track": "阪神",
+  "race_number": 11,
+  "course": "芝1800m",
+  "source": "https://race.netkeiba.com/race/shutuba.html?race_id=202609050111",
+  "fetched_at": "2026-12-04T18:07:22+09:00",
+  "fetched_via": "browser-read 2026-12-04 (netkeiba direct 403)",
+  "runners": [
+    {
+      "bracket": 1,
+      "number": 1,
+      "name": "ホウオウビスケッツ",
+      "burden": 57.0,
+      "jockey": "岩田康",
+      "win_odds": 15.1,
+      "popularity": 7
+    },
+    {
+      "bracket": 1,
+      "number": 2,
+      "name": "センツブラッド",
+      "burden": 57.0,
+      "jockey": "川田",
+      "win_odds": 36.0,
+      "popularity": 13
+    },
+    {
+      "bracket": 2,
+      "number": 3,
+      "name": "ファーヴェント",
+      "burden": 57.0,
+      "jockey": "Ｃデムーロ",
+      "win_odds": 17.6,
+      "popularity": 8
+    },
+    {
+      "bracket": 2,
+      "number": 4,
+      "name": "メイショウハチコウ",
+      "burden": 56.0,
+      "jockey": "菱田",
+      "win_odds": 25.2,
+      "popularity": 10
+    },
+    {
+      "bracket": 3,
+      "number": 5,
+      "name": "レディネス",
+      "burden": 57.0,
+      "jockey": "横山典",
+      "win_odds": 11.1,
+      "popularity": 4
+    },
+    {
+      "bracket": 3,
+      "number": 6,
+      "name": "レガーロデルシエロ",
+      "burden": 57.0,
+      "jockey": "幸",
+      "win_odds": 31.8,
+      "popularity": 11
+    },
+    {
+      "bracket": 4,
+      "number": 7,
+      "name": "キープカルム",
+      "burden": 57.0,
+      "jockey": "坂井",
+      "win_odds": 24.6,
+      "popularity": 9
+    },
+    {
+      "bracket": 4,
+      "number": 8,
+      "name": "ブエナオンダ",
+      "burden": 58.0,
+      "jockey": "田山",
+      "win_odds": 154.6,
+      "popularity": 17
+    },
+    {
+      "bracket": 5,
+      "number": 9,
+      "name": "デビットバローズ",
+      "burden": 58.0,
+      "jockey": "池添",
+      "win_odds": 13.9,
+      "popularity": 6
+    },
+    {
+      "bracket": 5,
+      "number": 10,
+      "name": "ヤマニンブークリエ",
+      "burden": 57.0,
+      "jockey": "角田和",
+      "win_odds": 111.4,
+      "popularity": 15
+    },
+    {
+      "bracket": 6,
+      "number": 11,
+      "name": "ガイアメンテ",
+      "burden": 57.0,
+      "jockey": "武豊",
+      "win_odds": 8.9,
+      "popularity": 3
+    },
+    {
+      "bracket": 6,
+      "number": 12,
+      "name": "ロングラン",
+      "burden": 58.0,
+      "jockey": "高倉",
+      "win_odds": 144.9,
+      "popularity": 16
+    },
+    {
+      "bracket": 7,
+      "number": 13,
+      "name": "ゾロアストロ",
+      "burden": 57.0,
+      "jockey": "岩田望",
+      "win_odds": 3.6,
+      "popularity": 1
+    },
+    {
+      "bracket": 7,
+      "number": 14,
+      "name": "ロードデルレイ",
+      "burden": 58.0,
+      "jockey": "マーカンド",
+      "win_odds": 13.0,
+      "popularity": 5
+    },
+    {
+      "bracket": 7,
+      "number": 15,
+      "name": "サトノシャイニング",
+      "burden": 57.0,
+      "jockey": "西村淳",
+      "win_odds": 3.7,
+      "popularity": 2
+    },
+    {
+      "bracket": 8,
+      "number": 16,
+      "name": "ショウナンマグマ",
+      "burden": 57.0,
+      "jockey": "吉村",
+      "win_odds": 171.5,
+      "popularity": 18
+    },
+    {
+      "bracket": 8,
+      "number": 17,
+      "name": "ゴンバデカーブース",
+      "burden": 57.0,
+      "jockey": "飛田愛",
+      "win_odds": 42.2,
+      "popularity": 14
+    },
+    {
+      "bracket": 8,
+      "number": 18,
+      "name": "サフィラ",
+      "burden": 55.0,
+      "jockey": "松山",
+      "win_odds": 34.4,
+      "popularity": 12
+    }
+  ]
+}
