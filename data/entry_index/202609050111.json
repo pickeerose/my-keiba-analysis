@@ -25,7 +25,8 @@
       "index_avg2": 98.6,
       "index_avg5": 91.5,
       "runs_indexed": 8,
-      "index_rank_in_race": 14
+      "index_rank_in_race": 14,
+      "agyo": "B"
     },
     {
       "number": 2,
@@ -49,7 +50,8 @@
       "index_avg2": 92.4,
       "index_avg5": 99.6,
       "runs_indexed": 7,
-      "index_rank_in_race": 15
+      "index_rank_in_race": 15,
+      "agyo": "B"
     },
     {
       "number": 3,
@@ -73,7 +75,8 @@
       "index_avg2": 115.5,
       "index_avg5": 110.1,
       "runs_indexed": 6,
-      "index_rank_in_race": 6
+      "index_rank_in_race": 6,
+      "agyo": "B"
     },
     {
       "number": 4,
@@ -97,7 +100,8 @@
       "index_avg2": 102.4,
       "index_avg5": 108.7,
       "runs_indexed": 5,
-      "index_rank_in_race": 2
+      "index_rank_in_race": 2,
+      "agyo": "B"
     },
     {
       "number": 5,
@@ -121,7 +125,8 @@
       "index_avg2": 89.8,
       "index_avg5": 99.6,
       "runs_indexed": 6,
-      "index_rank_in_race": 18
+      "index_rank_in_race": 18,
+      "agyo": "A"
     },
     {
       "number": 6,
@@ -145,7 +150,8 @@
       "index_avg2": 100.2,
       "index_avg5": 105.7,
       "runs_indexed": 5,
-      "index_rank_in_race": 11
+      "index_rank_in_race": 11,
+      "agyo": "S"
     },
     {
       "number": 7,
@@ -169,7 +175,8 @@
       "index_avg2": 102.0,
       "index_avg5": 104.6,
       "runs_indexed": 7,
-      "index_rank_in_race": 9
+      "index_rank_in_race": 9,
+      "agyo": "B"
     },
     {
       "number": 8,
@@ -193,7 +200,8 @@
       "index_avg2": 102.3,
       "index_avg5": 107.2,
       "runs_indexed": 7,
-      "index_rank_in_race": 8
+      "index_rank_in_race": 8,
+      "agyo": "A"
     },
     {
       "number": 9,
@@ -217,7 +225,8 @@
       "index_avg2": 107.5,
       "index_avg5": 109.1,
       "runs_indexed": 5,
-      "index_rank_in_race": 1
+      "index_rank_in_race": 1,
+      "agyo": "B"
     },
     {
       "number": 10,
@@ -241,7 +250,8 @@
       "index_avg2": 101.8,
       "index_avg5": 98.1,
       "runs_indexed": 6,
-      "index_rank_in_race": 16
+      "index_rank_in_race": 16,
+      "agyo": "A"
     },
     {
       "number": 11,
@@ -265,7 +275,8 @@
       "index_avg2": 108.4,
       "index_avg5": 121.6,
       "runs_indexed": 7,
-      "index_rank_in_race": 4
+      "index_rank_in_race": 4,
+      "agyo": "A"
     },
     {
       "number": 12,
@@ -289,7 +300,8 @@
       "index_avg2": 94.2,
       "index_avg5": 91.9,
       "runs_indexed": 6,
-      "index_rank_in_race": 12
+      "index_rank_in_race": 12,
+      "agyo": "A"
     },
     {
       "number": 13,
@@ -313,7 +325,8 @@
       "index_avg2": 99.3,
       "index_avg5": 103.8,
       "runs_indexed": 5,
-      "index_rank_in_race": 10
+      "index_rank_in_race": 10,
+      "agyo": "S"
     },
     {
       "number": 14,
@@ -337,7 +350,8 @@
       "index_avg2": 106.4,
       "index_avg5": 115.4,
       "runs_indexed": 5,
-      "index_rank_in_race": 5
+      "index_rank_in_race": 5,
+      "agyo": "A"
     },
     {
       "number": 15,
@@ -361,7 +375,8 @@
       "index_avg2": 106.2,
       "index_avg5": 107.6,
       "runs_indexed": 5,
-      "index_rank_in_race": 7
+      "index_rank_in_race": 7,
+      "agyo": "A"
     },
     {
       "number": 16,
@@ -385,7 +400,8 @@
       "index_avg2": 86.3,
       "index_avg5": 91.8,
       "runs_indexed": 6,
-      "index_rank_in_race": 17
+      "index_rank_in_race": 17,
+      "agyo": "B"
     },
     {
       "number": 17,
@@ -409,7 +425,8 @@
       "index_avg2": 105.2,
       "index_avg5": 99.4,
       "runs_indexed": 5,
-      "index_rank_in_race": 3
+      "index_rank_in_race": 3,
+      "agyo": "A"
     },
     {
       "number": 18,
@@ -433,7 +450,8 @@
       "index_avg2": 97.6,
       "index_avg5": 97.3,
       "runs_indexed": 5,
-      "index_rank_in_race": 13
+      "index_rank_in_race": 13,
+      "agyo": "B"
     }
   ]
 }
