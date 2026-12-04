@@ -6,8 +6,7 @@
   "race_number": 11,
   "course": "芝3600m",
   "source": "https://race.netkeiba.com/race/shutuba.html?race_id=202606050111",
-  "fetched_at": "2026-12-04T18:02:33+09:00",
-  "fetched_via": "browser-read 2026-12-04 (netkeiba direct 403)",
+  "fetched_at": "2026-12-04T19:20:29+09:00",
   "runners": [
     {
       "bracket": 1,
@@ -15,8 +14,8 @@
       "name": "ゴールデンスナップ",
       "burden": 55.0,
       "jockey": "浜中",
-      "win_odds": 22.0,
-      "popularity": 8
+      "win_odds": null,
+      "popularity": null
     },
     {
       "bracket": 2,
@@ -24,8 +23,8 @@
       "name": "シルブロン",
       "burden": 57.0,
       "jockey": "武藤",
-      "win_odds": 262.5,
-      "popularity": 14
+      "win_odds": null,
+      "popularity": null
     },
     {
       "bracket": 2,
@@ -33,8 +32,8 @@
       "name": "ミラージュナイト",
       "burden": 57.0,
       "jockey": "丹内",
-      "win_odds": 6.8,
-      "popularity": 3
+      "win_odds": null,
+      "popularity": null
     },
     {
       "bracket": 3,
@@ -42,8 +41,8 @@
       "name": "マイネルカンパーナ",
       "burden": 57.0,
       "jockey": "津村",
-      "win_odds": 43.9,
-      "popularity": 10
+      "win_odds": null,
+      "popularity": null
     },
     {
       "bracket": 3,
@@ -51,8 +50,8 @@
       "name": "メリオーレム",
       "burden": 57.0,
       "jockey": "杉原",
-      "win_odds": 60.3,
-      "popularity": 11
+      "win_odds": null,
+      "popularity": null
     },
     {
       "bracket": 4,
@@ -60,8 +59,8 @@
       "name": "ヴェルミセル",
       "burden": 55.0,
       "jockey": "菅原明",
-      "win_odds": 33.9,
-      "popularity": 9
+      "win_odds": null,
+      "popularity": null
     },
     {
       "bracket": 4,
@@ -69,8 +68,8 @@
       "name": "メイショウブレゲ",
       "burden": 57.0,
       "jockey": "石橋脩",
-      "win_odds": 115.1,
-      "popularity": 13
+      "win_odds": null,
+      "popularity": null
     },
     {
       "bracket": 5,
@@ -78,8 +77,8 @@
       "name": "チャックネイト",
       "burden": 57.0,
       "jockey": "ムーア",
-      "win_odds": 21.6,
-      "popularity": 7
+      "win_odds": null,
+      "popularity": null
     },
     {
       "bracket": 5,
@@ -87,8 +86,8 @@
       "name": "ローシャムパーク",
       "burden": 57.0,
       "jockey": "ルメール",
-      "win_odds": 6.1,
-      "popularity": 2
+      "win_odds": null,
+      "popularity": null
     },
     {
       "bracket": 6,
@@ -96,8 +95,8 @@
       "name": "ブレイヴロッカー",
       "burden": 57.0,
       "jockey": "荻野極",
-      "win_odds": 66.2,
-      "popularity": 12
+      "win_odds": null,
+      "popularity": null
     },
     {
       "bracket": 6,
@@ -105,8 +104,8 @@
       "name": "コーチェラバレー",
       "burden": 57.0,
       "jockey": "横山和",
-      "win_odds": 6.9,
-      "popularity": 4
+      "win_odds": null,
+      "popularity": null
     },
     {
       "bracket": 7,
@@ -114,8 +113,8 @@
       "name": "パンジャ",
       "burden": 57.0,
       "jockey": "田辺",
-      "win_odds": 17.9,
-      "popularity": 6
+      "win_odds": null,
+      "popularity": null
     },
     {
       "bracket": 7,
@@ -123,8 +122,8 @@
       "name": "ホーエリート",
       "burden": 56.0,
       "jockey": "戸崎圭",
-      "win_odds": 2.5,
-      "popularity": 1
+      "win_odds": null,
+      "popularity": null
     },
     {
       "bracket": 8,
@@ -132,8 +131,8 @@
       "name": "ショウナンラプンタ",
       "burden": 57.0,
       "jockey": "プーシャン",
-      "win_odds": 7.1,
-      "popularity": 5
+      "win_odds": null,
+      "popularity": null
     },
     {
       "bracket": 8,
@@ -141,8 +140,8 @@
       "name": "コスモブッドレア",
       "burden": 57.0,
       "jockey": "菊沢",
-      "win_odds": 280.1,
-      "popularity": 15
+      "win_odds": null,
+      "popularity": null
     }
   ]
 }

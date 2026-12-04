@@ -1,55 +1,41 @@
 {
   "race_name": "ステイヤーズＳ",
-  "source": "repo/data/entries/202606050111.json",
+  "source": "data/entries/202606050111.json",
   "index_version": "0.2",
   "horses": [
     {
       "number": 1,
       "name": "ゴールデンスナップ",
       "jockey": "浜中",
-      "index": 117.6,
-      "prev_race": {
-        "race_id": "202601020611",
-        "race_name": "丹頂Ｓ",
-        "date": "2026-09-06",
-        "track": "札幌",
-        "course": null,
-        "going": null,
-        "rank": 2,
-        "index": 117.6,
-        "index_rank": 2,
-        "popularity": 2,
-        "win_odds": 5.8,
-        "value_gap": 0
-      },
-      "index_avg2": 109.2,
-      "index_avg5": 115.9,
-      "runs_indexed": 5,
-      "index_rank_in_race": 3
+      "index": null,
+      "prev_race": null,
+      "index_avg2": null,
+      "index_avg5": null,
+      "runs_indexed": 0
     },
     {
       "number": 2,
       "name": "シルブロン",
       "jockey": "武藤",
-      "index": 98.6,
+      "index": 99.7,
       "prev_race": {
-        "race_id": "202605040511",
-        "race_name": "オクトーバーＳ",
-        "date": "2026-10-12",
+        "race_id": "202605010711",
+        "race_name": "ダイヤモンドＳ",
+        "date": "2026-02-21",
         "track": "東京",
-        "course": null,
-        "going": null,
-        "rank": 12,
-        "index": 98.6,
-        "index_rank": 12,
-        "popularity": 17,
-        "win_odds": 207.6,
-        "value_gap": 5
+        "course": "芝3400m",
+        "going": "良",
+        "rank": 11,
+        "index": 99.7,
+        "index_rank": 10,
+        "popularity": 13,
+        "win_odds": 78.2,
+        "value_gap": 3
       },
-      "index_avg2": 99.2,
-      "index_avg5": 101.0,
-      "runs_indexed": 6,
-      "index_rank_in_race": 12
+      "index_avg2": 102.2,
+      "index_avg5": 101.6,
+      "runs_indexed": 3,
+      "index_rank_in_race": 7
     },
     {
       "number": 3,
@@ -70,10 +56,10 @@
         "win_odds": 5.7,
         "value_gap": -5
       },
-      "index_avg2": 109.2,
-      "index_avg5": 108.5,
-      "runs_indexed": 6,
-      "index_rank_in_race": 7
+      "index_avg2": 105.8,
+      "index_avg5": 108.4,
+      "runs_indexed": 3,
+      "index_rank_in_race": 5
     },
     {
       "number": 4,
@@ -94,57 +80,43 @@
         "win_odds": 128.8,
         "value_gap": 2
       },
-      "index_avg2": 98.3,
-      "index_avg5": 102.7,
-      "runs_indexed": 7,
-      "index_rank_in_race": 15
+      "index_avg2": 89.7,
+      "index_avg5": 100.0,
+      "runs_indexed": 4,
+      "index_rank_in_race": 13
     },
     {
       "number": 5,
       "name": "メリオーレム",
       "jockey": "杉原",
-      "index": 108.6,
-      "prev_race": {
-        "race_id": "202605040511",
-        "race_name": "オクトーバーＳ",
-        "date": "2026-10-12",
-        "track": "東京",
-        "course": null,
-        "going": null,
-        "rank": 6,
-        "index": 108.6,
-        "index_rank": 6,
-        "popularity": 13,
-        "win_odds": 33.0,
-        "value_gap": 7
-      },
-      "index_avg2": 34.8,
-      "index_avg5": 75.5,
-      "runs_indexed": 6,
-      "index_rank_in_race": 6
+      "index": null,
+      "prev_race": null,
+      "index_avg2": null,
+      "index_avg5": null,
+      "runs_indexed": 0
     },
     {
       "number": 6,
       "name": "ヴェルミセル",
       "jockey": "菅原明",
-      "index": 102.2,
+      "index": 91.6,
       "prev_race": {
-        "race_id": "202604040211",
-        "race_name": "新潟牝馬Ｓ",
-        "date": "2026-10-18",
-        "track": "新潟",
-        "course": null,
-        "going": null,
-        "rank": 6,
-        "index": 102.2,
-        "index_rank": 6,
-        "popularity": 7,
-        "win_odds": 16.6,
-        "value_gap": 1
+        "race_id": "202608040211",
+        "race_name": "京都大賞典",
+        "date": "2026-10-04",
+        "track": "京都",
+        "course": "芝2400m",
+        "going": "稍",
+        "rank": 13,
+        "index": 91.6,
+        "index_rank": 16,
+        "popularity": 16,
+        "win_odds": 94.2,
+        "value_gap": 0
       },
-      "index_avg2": 96.9,
-      "index_avg5": 96.3,
-      "runs_indexed": 8,
+      "index_avg2": 90.8,
+      "index_avg5": 96.9,
+      "runs_indexed": 7,
       "index_rank_in_race": 11
     },
     {
@@ -166,34 +138,34 @@
         "win_odds": 138.0,
         "value_gap": 4
       },
-      "index_avg2": 100.6,
-      "index_avg5": 95.8,
-      "runs_indexed": 11,
-      "index_rank_in_race": 13
+      "index_avg2": 91.3,
+      "index_avg5": 96.1,
+      "runs_indexed": 5,
+      "index_rank_in_race": 10
     },
     {
       "number": 8,
       "name": "チャックネイト",
       "jockey": "ムーア",
-      "index": 104.5,
+      "index": 106.9,
       "prev_race": {
-        "race_id": "202602010611",
-        "race_name": "函館記念",
-        "date": "2026-06-28",
-        "track": "函館",
-        "course": null,
-        "going": null,
-        "rank": 7,
-        "index": 104.5,
-        "index_rank": 5,
-        "popularity": 14,
-        "win_odds": 60.9,
-        "value_gap": 9
+        "race_id": "202606030111",
+        "race_name": "日経賞",
+        "date": "2026-03-28",
+        "track": "中山",
+        "course": "芝2500m",
+        "going": "良",
+        "rank": 8,
+        "index": 106.9,
+        "index_rank": 7,
+        "popularity": 8,
+        "win_odds": 27.8,
+        "value_gap": 1
       },
-      "index_avg2": 105.7,
-      "index_avg5": 104.7,
-      "runs_indexed": 6,
-      "index_rank_in_race": 10
+      "index_avg2": 106.6,
+      "index_avg5": 107.7,
+      "runs_indexed": 4,
+      "index_rank_in_race": 6
     },
     {
       "number": 9,
@@ -215,57 +187,58 @@
         "value_gap": 5
       },
       "index_avg2": 114.2,
-      "index_avg5": 105.0,
-      "runs_indexed": 5,
-      "index_rank_in_race": 4
+      "index_avg5": 103.4,
+      "runs_indexed": 3,
+      "index_rank_in_race": 3,
+      "agyo": "A"
     },
     {
       "number": 10,
       "name": "ブレイヴロッカー",
       "jockey": "荻野極",
-      "index": 105.7,
+      "index": 86.9,
       "prev_race": {
-        "race_id": "202605040511",
-        "race_name": "オクトーバーＳ",
-        "date": "2026-10-12",
-        "track": "東京",
-        "course": null,
-        "going": null,
-        "rank": 7,
-        "index": 105.7,
-        "index_rank": 7,
-        "popularity": 15,
-        "win_odds": 134.8,
-        "value_gap": 8
+        "race_id": "202606030111",
+        "race_name": "日経賞",
+        "date": "2026-03-28",
+        "track": "中山",
+        "course": "芝2500m",
+        "going": "良",
+        "rank": 12,
+        "index": 86.9,
+        "index_rank": 13,
+        "popularity": 13,
+        "win_odds": 66.8,
+        "value_gap": 0
       },
-      "index_avg2": 90.2,
-      "index_avg5": 98.4,
-      "runs_indexed": 7,
-      "index_rank_in_race": 8
+      "index_avg2": 100.3,
+      "index_avg5": 100.9,
+      "runs_indexed": 5,
+      "index_rank_in_race": 12
     },
     {
       "number": 11,
       "name": "コーチェラバレー",
       "jockey": "横山和",
-      "index": 133.6,
+      "index": 112.3,
       "prev_race": {
-        "race_id": "202601020611",
-        "race_name": "丹頂Ｓ",
-        "date": "2026-09-06",
-        "track": "札幌",
-        "course": null,
-        "going": null,
-        "rank": 1,
-        "index": 133.6,
-        "index_rank": 1,
-        "popularity": 5,
-        "win_odds": 10.4,
-        "value_gap": 4
+        "race_id": "202508030911",
+        "race_name": "菊花賞",
+        "date": "2025-10-26",
+        "track": "京都",
+        "course": "芝3000m",
+        "going": "稍",
+        "rank": 7,
+        "index": 112.3,
+        "index_rank": 8,
+        "popularity": 15,
+        "win_odds": 107.0,
+        "value_gap": 7
       },
-      "index_avg2": 117.2,
-      "index_avg5": 111.4,
-      "runs_indexed": 6,
-      "index_rank_in_race": 1
+      "index_avg2": 112.3,
+      "index_avg5": 112.3,
+      "runs_indexed": 1,
+      "index_rank_in_race": 2
     },
     {
       "number": 12,
@@ -286,10 +259,10 @@
         "win_odds": 17.2,
         "value_gap": 1
       },
-      "index_avg2": 117.9,
-      "index_avg5": 110.3,
-      "runs_indexed": 5,
-      "index_rank_in_race": 2
+      "index_avg2": 123.9,
+      "index_avg5": 123.9,
+      "runs_indexed": 1,
+      "index_rank_in_race": 1
     },
     {
       "number": 13,
@@ -311,57 +284,59 @@
         "value_gap": 11
       },
       "index_avg2": 94.6,
-      "index_avg5": 103.0,
-      "runs_indexed": 5,
-      "index_rank_in_race": 5
+      "index_avg5": 102.6,
+      "runs_indexed": 4,
+      "index_rank_in_race": 4,
+      "agyo": "B"
     },
     {
       "number": 14,
       "name": "ショウナンラプンタ",
       "jockey": "プーシャン",
-      "index": 104.9,
+      "index": 98.2,
       "prev_race": {
-        "race_id": "202608050310",
-        "race_name": "アンドロメダＳ",
-        "date": "2026-11-14",
+        "race_id": "202608040211",
+        "race_name": "京都大賞典",
+        "date": "2026-10-04",
         "track": "京都",
-        "course": null,
-        "going": null,
-        "rank": 9,
-        "index": 104.9,
-        "index_rank": 7,
-        "popularity": 1,
-        "win_odds": 3.7,
-        "value_gap": -6
+        "course": "芝2400m",
+        "going": "稍",
+        "rank": 10,
+        "index": 98.2,
+        "index_rank": 10,
+        "popularity": 13,
+        "win_odds": 30.6,
+        "value_gap": 3
       },
-      "index_avg2": 101.6,
-      "index_avg5": 111.2,
-      "runs_indexed": 7,
-      "index_rank_in_race": 9
+      "index_avg2": 102.9,
+      "index_avg5": 112.8,
+      "runs_indexed": 4,
+      "index_rank_in_race": 9,
+      "agyo": "A"
     },
     {
       "number": 15,
       "name": "コスモブッドレア",
       "jockey": "菊沢",
-      "index": 89.0,
+      "index": 98.4,
       "prev_race": {
-        "race_id": "202608050310",
-        "race_name": "アンドロメダＳ",
-        "date": "2026-11-14",
-        "track": "京都",
-        "course": null,
-        "going": null,
-        "rank": 12,
-        "index": 89.0,
-        "index_rank": 11,
+        "race_id": "202606040611",
+        "race_name": "オールカマー",
+        "date": "2026-09-20",
+        "track": "中山",
+        "course": "芝2200m",
+        "going": "重",
+        "rank": 8,
+        "index": 98.4,
+        "index_rank": 8,
         "popularity": 13,
-        "win_odds": 248.5,
-        "value_gap": 2
+        "win_odds": 161.2,
+        "value_gap": 5
       },
-      "index_avg2": 93.3,
-      "index_avg5": 90.8,
-      "runs_indexed": 6,
-      "index_rank_in_race": 14
+      "index_avg2": 98.4,
+      "index_avg5": 98.4,
+      "runs_indexed": 1,
+      "index_rank_in_race": 8
     }
   ]
 }
