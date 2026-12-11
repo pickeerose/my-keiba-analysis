@@ -1,0 +1,238 @@
+{
+  "race_name": "カペラステークス",
+  "source": "repo/data/entries/202606050411.json",
+  "index_version": "0.2",
+  "horses": [
+    {
+      "number": 1,
+      "name": "ナムラフランク",
+      "jockey": "原優介",
+      "index": null,
+      "prev_race": null,
+      "index_avg2": null,
+      "index_avg5": null,
+      "runs_indexed": 0
+    },
+    {
+      "number": 2,
+      "name": "サンライズアムール",
+      "jockey": "古川吉洋",
+      "index": null,
+      "prev_race": null,
+      "index_avg2": null,
+      "index_avg5": null,
+      "runs_indexed": 0
+    },
+    {
+      "number": 3,
+      "name": "ドラゴンウェルズ",
+      "jockey": "戸崎圭太",
+      "index": null,
+      "prev_race": null,
+      "index_avg2": null,
+      "index_avg5": null,
+      "runs_indexed": 0
+    },
+    {
+      "number": 4,
+      "name": "クラスペディア",
+      "jockey": "川又賢治",
+      "index": 107.2,
+      "prev_race": {
+        "race_id": "202608050812",
+        "race_name": "京阪杯",
+        "date": "2026-11-29",
+        "track": "京都",
+        "course": "芝1200m",
+        "going": "良",
+        "rank": 5,
+        "index": 107.2,
+        "index_rank": 3,
+        "popularity": 8,
+        "win_odds": 15.6,
+        "value_gap": 5
+      },
+      "index_avg2": 107.1,
+      "index_avg5": 107.6,
+      "runs_indexed": 8,
+      "index_rank_in_race": 2
+    },
+    {
+      "number": 5,
+      "name": "ガビーズシスター",
+      "jockey": "吉田隼人",
+      "index": null,
+      "prev_race": null,
+      "index_avg2": null,
+      "index_avg5": null,
+      "runs_indexed": 0
+    },
+    {
+      "number": 6,
+      "name": "ジョーローリット",
+      "jockey": "菅原明良",
+      "index": null,
+      "prev_race": null,
+      "index_avg2": null,
+      "index_avg5": null,
+      "runs_indexed": 0
+    },
+    {
+      "number": 7,
+      "name": "ブレーザー",
+      "jockey": "田辺裕信",
+      "index": null,
+      "prev_race": null,
+      "index_avg2": null,
+      "index_avg5": null,
+      "runs_indexed": 0
+    },
+    {
+      "number": 8,
+      "name": "ヤマニンチェルキ",
+      "jockey": "横山武史",
+      "index": null,
+      "prev_race": null,
+      "index_avg2": null,
+      "index_avg5": null,
+      "runs_indexed": 0
+    },
+    {
+      "number": 9,
+      "name": "マーゴットゲイン",
+      "jockey": "木幡巧也",
+      "index": null,
+      "prev_race": null,
+      "index_avg2": null,
+      "index_avg5": null,
+      "runs_indexed": 0
+    },
+    {
+      "number": 10,
+      "name": "エコロレーヴ",
+      "jockey": "T.マーカンド",
+      "index": null,
+      "prev_race": null,
+      "index_avg2": null,
+      "index_avg5": null,
+      "runs_indexed": 0,
+      "agyo": "A"
+    },
+    {
+      "number": 11,
+      "name": "インビンシブルパパ",
+      "jockey": "小沢大仁",
+      "index": 107.1,
+      "prev_race": {
+        "race_id": "202608050812",
+        "race_name": "京阪杯",
+        "date": "2026-11-29",
+        "track": "京都",
+        "course": "芝1200m",
+        "going": "良",
+        "rank": 4,
+        "index": 107.1,
+        "index_rank": 4,
+        "popularity": 6,
+        "win_odds": 13.6,
+        "value_gap": 2
+      },
+      "index_avg2": 102.8,
+      "index_avg5": 97.7,
+      "runs_indexed": 6,
+      "index_rank_in_race": 3
+    },
+    {
+      "number": 12,
+      "name": "クロジシジョー",
+      "jockey": "菱田裕二",
+      "index": 120.3,
+      "prev_race": {
+        "race_id": "202608030811",
+        "race_name": "栗東Ｓ",
+        "date": "2026-05-17",
+        "track": "京都",
+        "course": null,
+        "going": "良",
+        "rank": 5,
+        "index": 120.3,
+        "index_rank": 4,
+        "popularity": 9,
+        "win_odds": 30.5,
+        "value_gap": 5
+      },
+      "index_avg2": 116.9,
+      "index_avg5": 116.9,
+      "runs_indexed": 2,
+      "index_rank_in_race": 1
+    },
+    {
+      "number": 13,
+      "name": "モンドプリューム",
+      "jockey": "武藤雅",
+      "index": 86.6,
+      "prev_race": {
+        "race_id": "202607020207",
+        "race_name": "東海Ｓ",
+        "date": "2026-07-26",
+        "track": "中京",
+        "course": null,
+        "going": null,
+        "rank": 11,
+        "index": 86.6,
+        "index_rank": 11,
+        "popularity": 12,
+        "win_odds": 266.6,
+        "value_gap": 1
+      },
+      "index_avg2": 86.6,
+      "index_avg5": 86.6,
+      "runs_indexed": 1,
+      "index_rank_in_race": 5
+    },
+    {
+      "number": 14,
+      "name": "ベストグリーン",
+      "jockey": "横山和生",
+      "index": null,
+      "prev_race": null,
+      "index_avg2": null,
+      "index_avg5": null,
+      "runs_indexed": 0
+    },
+    {
+      "number": 15,
+      "name": "モズナナスター",
+      "jockey": "柴田大知",
+      "index": 92.2,
+      "prev_race": {
+        "race_id": "202608050812",
+        "race_name": "京阪杯",
+        "date": "2026-11-29",
+        "track": "京都",
+        "course": "芝1200m",
+        "going": "良",
+        "rank": 16,
+        "index": 92.2,
+        "index_rank": 15,
+        "popularity": 14,
+        "win_odds": 87.1,
+        "value_gap": -1
+      },
+      "index_avg2": 102.7,
+      "index_avg5": 99.9,
+      "runs_indexed": 7,
+      "index_rank_in_race": 4
+    },
+    {
+      "number": 16,
+      "name": "ドンアミティエ",
+      "jockey": "荻野極",
+      "index": null,
+      "prev_race": null,
+      "index_avg2": null,
+      "index_avg5": null,
+      "runs_indexed": 0
+    }
+  ]
+}

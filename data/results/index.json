@@ -28,6 +28,13 @@
     "race_number": 12
   },
   {
+    "race_id": "202608050809",
+    "race_name": "白菊賞",
+    "date": "2026-11-29",
+    "track": "京都",
+    "race_number": 9
+  },
+  {
     "race_id": "202605050812",
     "race_name": "ジャパンＣ",
     "date": "2026-11-29",
@@ -56,6 +63,13 @@
     "race_number": 11
   },
   {
+    "race_id": "202605050509",
+    "race_name": "赤松賞",
+    "date": "2026-11-22",
+    "track": "東京",
+    "race_number": 9
+  },
+  {
     "race_id": "202608050511",
     "race_name": "シトリンＳ",
     "date": "2026-11-21",
@@ -67,6 +81,13 @@
     "race_name": "福島記念",
     "date": "2026-11-21",
     "track": "福島",
+    "race_number": 11
+  },
+  {
+    "race_id": "202608050411",
+    "race_name": "エリザベス女王杯",
+    "date": "2026-11-15",
+    "track": "京都",
     "race_number": 11
   },
   {
@@ -140,6 +161,13 @@
     "race_number": 11
   },
   {
+    "race_id": "202608041011",
+    "race_name": "ファンタジーＳ",
+    "date": "2026-10-31",
+    "track": "京都",
+    "race_number": 11
+  },
+  {
     "race_id": "202604040411",
     "race_name": "ルミエールＡＤ",
     "date": "2026-10-25",
@@ -159,6 +187,20 @@
     "date": "2026-10-24",
     "track": "京都",
     "race_number": 2
+  },
+  {
+    "race_id": "202605040811",
+    "race_name": "アルテミスＳ",
+    "date": "2026-10-24",
+    "track": "東京",
+    "race_number": 11
+  },
+  {
+    "race_id": "202605040803",
+    "race_name": "２歳未勝利",
+    "date": "2026-10-24",
+    "track": "東京",
+    "race_number": 3
   },
   {
     "race_id": "202604040302",
@@ -182,6 +224,13 @@
     "race_number": 11
   },
   {
+    "race_id": "202604040205",
+    "race_name": "２歳新馬",
+    "date": "2026-10-18",
+    "track": "新潟",
+    "race_number": 5
+  },
+  {
     "race_id": "202605040611",
     "race_name": "富士Ｓ",
     "date": "2026-10-17",
@@ -203,6 +252,13 @@
     "race_number": 11
   },
   {
+    "race_id": "202605040411",
+    "race_name": "アイルランドＴ",
+    "date": "2026-10-11",
+    "track": "東京",
+    "race_number": 11
+  },
+  {
     "race_id": "202608040308",
     "race_name": "紫菊賞",
     "date": "2026-10-10",
@@ -215,6 +271,13 @@
     "date": "2026-10-04",
     "track": "京都",
     "race_number": 11
+  },
+  {
+    "race_id": "202608040202",
+    "race_name": "２歳未勝利",
+    "date": "2026-10-04",
+    "track": "京都",
+    "race_number": 2
   },
   {
     "race_id": "202605040211",
@@ -231,6 +294,13 @@
     "race_number": 11
   },
   {
+    "race_id": "202608040109",
+    "race_name": "りんどう賞",
+    "date": "2026-10-03",
+    "track": "京都",
+    "race_number": 9
+  },
+  {
     "race_id": "202605040111",
     "race_name": "グリーンチャンネルＣ",
     "date": "2026-10-03",
@@ -245,11 +315,25 @@
     "race_number": 10
   },
   {
+    "race_id": "202605040103",
+    "race_name": "２歳新馬",
+    "date": "2026-10-03",
+    "track": "東京",
+    "race_number": 3
+  },
+  {
     "race_id": "202606040911",
     "race_name": "スプリンターズS",
     "date": "2026-09-27",
     "track": "中山",
     "race_number": 11
+  },
+  {
+    "race_id": "202606040909",
+    "race_name": "サフラン賞",
+    "date": "2026-09-27",
+    "track": "中山",
+    "race_number": 9
   },
   {
     "race_id": "202609040811",
@@ -273,6 +357,13 @@
     "race_number": 5
   },
   {
+    "race_id": "202606040705",
+    "race_name": "２歳新馬",
+    "date": "2026-09-22",
+    "track": "中山",
+    "race_number": 5
+  },
+  {
     "race_id": "202609040611",
     "race_name": "道頓堀Ｓ",
     "date": "2026-09-20",
@@ -290,6 +381,41 @@
     "race_id": "202606040611",
     "race_name": "オールカマー",
     "date": "2026-09-20",
+    "track": "中山",
+    "race_number": 11
+  },
+  {
+    "race_id": "202606040605",
+    "race_name": "２歳新馬",
+    "date": "2026-09-20",
+    "track": "中山",
+    "race_number": 5
+  },
+  {
+    "race_id": "202609040508",
+    "race_name": "野路菊Ｓ",
+    "date": "2026-09-19",
+    "track": "阪神",
+    "race_number": 8
+  },
+  {
+    "race_id": "202606040505",
+    "race_name": "２歳新馬",
+    "date": "2026-09-19",
+    "track": "中山",
+    "race_number": 5
+  },
+  {
+    "race_id": "202609040402",
+    "race_name": "２歳未勝利",
+    "date": "2026-09-13",
+    "track": "阪神",
+    "race_number": 2
+  },
+  {
+    "race_id": "202606040411",
+    "race_name": "セントライト記念",
+    "date": "2026-09-13",
     "track": "中山",
     "race_number": 11
   },
@@ -322,6 +448,20 @@
     "race_number": 11
   },
   {
+    "race_id": "202601020511",
+    "race_name": "札幌２歳Ｓ",
+    "date": "2026-09-05",
+    "track": "札幌",
+    "race_number": 11
+  },
+  {
+    "race_id": "202607030407",
+    "race_name": "中京２歳Ｓ",
+    "date": "2026-08-30",
+    "track": "中京",
+    "race_number": 7
+  },
+  {
     "race_id": "202604030408",
     "race_name": "新潟記念",
     "date": "2026-08-30",
@@ -341,6 +481,13 @@
     "date": "2026-08-29",
     "track": "新潟",
     "race_number": 8
+  },
+  {
+    "race_id": "202601020302",
+    "race_name": "２歳未勝利",
+    "date": "2026-08-29",
+    "track": "札幌",
+    "race_number": 2
   },
   {
     "race_id": "202607030207",
@@ -364,6 +511,13 @@
     "race_number": 7
   },
   {
+    "race_id": "202601020105",
+    "race_name": "２歳新馬",
+    "date": "2026-08-22",
+    "track": "札幌",
+    "race_number": 5
+  },
+  {
     "race_id": "202607020807",
     "race_name": "中京記念",
     "date": "2026-08-16",
@@ -378,11 +532,25 @@
     "race_number": 11
   },
   {
+    "race_id": "202601010805",
+    "race_name": "２歳新馬",
+    "date": "2026-08-16",
+    "track": "札幌",
+    "race_number": 5
+  },
+  {
     "race_id": "202607020706",
     "race_name": "知多特別",
     "date": "2026-08-15",
     "track": "中京",
     "race_number": 6
+  },
+  {
+    "race_id": "202601010709",
+    "race_name": "コスモス賞",
+    "date": "2026-08-15",
+    "track": "札幌",
+    "race_number": 9
   },
   {
     "race_id": "202607020607",
@@ -399,11 +567,25 @@
     "race_number": 7
   },
   {
+    "race_id": "202604020606",
+    "race_name": "佐渡Ｓ",
+    "date": "2026-08-09",
+    "track": "新潟",
+    "race_number": 6
+  },
+  {
     "race_id": "202601010611",
     "race_name": "ＵＨＢ賞",
     "date": "2026-08-09",
     "track": "札幌",
     "race_number": 11
+  },
+  {
+    "race_id": "202604020508",
+    "race_name": "ダリア賞",
+    "date": "2026-08-08",
+    "track": "新潟",
+    "race_number": 8
   },
   {
     "race_id": "202604020507",
@@ -420,6 +602,13 @@
     "race_number": 11
   },
   {
+    "race_id": "202601010505",
+    "race_name": "２歳新馬",
+    "date": "2026-08-08",
+    "track": "札幌",
+    "race_number": 5
+  },
+  {
     "race_id": "202604020407",
     "race_name": "アイビスＳＤ",
     "date": "2026-08-02",
@@ -427,11 +616,25 @@
     "race_number": 7
   },
   {
+    "race_id": "202607020302",
+    "race_name": "２歳新馬",
+    "date": "2026-08-01",
+    "track": "中京",
+    "race_number": 2
+  },
+  {
     "race_id": "202607020207",
     "race_name": "東海Ｓ",
     "date": "2026-07-26",
     "track": "中京",
     "race_number": 7
+  },
+  {
+    "race_id": "202607020206",
+    "race_name": "木曽川特別",
+    "date": "2026-07-26",
+    "track": "中京",
+    "race_number": 6
   },
   {
     "race_id": "202604020207",
@@ -462,11 +665,39 @@
     "race_number": 11
   },
   {
+    "race_id": "202610020805",
+    "race_name": "２歳新馬",
+    "date": "2026-07-19",
+    "track": "小倉",
+    "race_number": 5
+  },
+  {
+    "race_id": "202602011211",
+    "race_name": "函館２歳Ｓ",
+    "date": "2026-07-19",
+    "track": "函館",
+    "race_number": 11
+  },
+  {
+    "race_id": "202603020702",
+    "race_name": "２歳未勝利",
+    "date": "2026-07-18",
+    "track": "福島",
+    "race_number": 2
+  },
+  {
     "race_id": "202603020611",
     "race_name": "七夕賞",
     "date": "2026-07-12",
     "track": "福島",
     "race_number": 11
+  },
+  {
+    "race_id": "202603020605",
+    "race_name": "２歳新馬",
+    "date": "2026-07-12",
+    "track": "福島",
+    "race_number": 5
   },
   {
     "race_id": "202602011011",
@@ -504,6 +735,27 @@
     "race_number": 1
   },
   {
+    "race_id": "202603020301",
+    "race_name": "２歳未勝利",
+    "date": "2026-07-04",
+    "track": "福島",
+    "race_number": 1
+  },
+  {
+    "race_id": "202603020205",
+    "race_name": "２歳新馬",
+    "date": "2026-06-28",
+    "track": "福島",
+    "race_number": 5
+  },
+  {
+    "race_id": "202603020204",
+    "race_name": "２歳新馬",
+    "date": "2026-06-28",
+    "track": "福島",
+    "race_number": 4
+  },
+  {
     "race_id": "202602010611",
     "race_name": "函館記念",
     "date": "2026-06-28",
@@ -518,6 +770,13 @@
     "race_number": 10
   },
   {
+    "race_id": "202610020109",
+    "race_name": "八代特別",
+    "date": "2026-06-27",
+    "track": "小倉",
+    "race_number": 9
+  },
+  {
     "race_id": "202602010511",
     "race_name": "青函ステークス",
     "date": "2026-06-27",
@@ -530,6 +789,34 @@
     "date": "2026-06-21",
     "track": "阪神",
     "race_number": 11
+  },
+  {
+    "race_id": "202605030611",
+    "race_name": "府中牝馬Ｓ",
+    "date": "2026-06-21",
+    "track": "東京",
+    "race_number": 11
+  },
+  {
+    "race_id": "202602010405",
+    "race_name": "２歳新馬",
+    "date": "2026-06-21",
+    "track": "函館",
+    "race_number": 5
+  },
+  {
+    "race_id": "202605030504",
+    "race_name": "２歳新馬",
+    "date": "2026-06-20",
+    "track": "東京",
+    "race_number": 4
+  },
+  {
+    "race_id": "202602010305",
+    "race_name": "２歳新馬",
+    "date": "2026-06-20",
+    "track": "函館",
+    "race_number": 5
   },
   {
     "race_id": "202609030411",
@@ -558,6 +845,13 @@
     "date": "2026-06-13",
     "track": "東京",
     "race_number": 10
+  },
+  {
+    "race_id": "202605030305",
+    "race_name": "２歳新馬",
+    "date": "2026-06-13",
+    "track": "東京",
+    "race_number": 5
   },
   {
     "race_id": "202602010111",
@@ -679,6 +973,13 @@
     "race_number": 12
   },
   {
+    "race_id": "202608030511",
+    "race_name": "京都新聞杯",
+    "date": "2026-05-09",
+    "track": "京都",
+    "race_number": 11
+  },
+  {
     "race_id": "202605020511",
     "race_name": "エプソムＣ",
     "date": "2026-05-09",
@@ -774,6 +1075,13 @@
     "race_name": "皐月賞",
     "date": "2026-04-19",
     "track": "中山",
+    "race_number": 11
+  },
+  {
+    "race_id": "202603010411",
+    "race_name": "福島牝馬Ｓ",
+    "date": "2026-04-19",
+    "track": "福島",
     "race_number": 11
   },
   {
@@ -896,6 +1204,13 @@
     "race_number": 11
   },
   {
+    "race_id": "202609010911",
+    "race_name": "若葉Ｓ",
+    "date": "2026-03-21",
+    "track": "阪神",
+    "race_number": 11
+  },
+  {
     "race_id": "202607010311",
     "race_name": "ファルコンＳ",
     "date": "2026-03-21",
@@ -938,10 +1253,24 @@
     "race_number": 11
   },
   {
+    "race_id": "202606020411",
+    "race_name": "弥生賞ディープ記念",
+    "date": "2026-03-08",
+    "track": "中山",
+    "race_number": 11
+  },
+  {
     "race_id": "202609010511",
     "race_name": "フィリーズレビュー",
     "date": "2026-03-07",
     "track": "阪神",
+    "race_number": 11
+  },
+  {
+    "race_id": "202606020311",
+    "race_name": "中山牝馬Ｓ",
+    "date": "2026-03-07",
+    "track": "中山",
     "race_number": 11
   },
   {
@@ -1295,6 +1624,13 @@
     "race_number": 11
   },
   {
+    "race_id": "202505040510",
+    "race_name": "昇仙峡Ｓ",
+    "date": "2025-10-13",
+    "track": "東京",
+    "race_number": 10
+  },
+  {
     "race_id": "202505040311",
     "race_name": "サウジアラビアＲＣ",
     "date": "2025-10-11",
@@ -1328,6 +1664,13 @@
     "date": "2025-10-04",
     "track": "京都",
     "race_number": 11
+  },
+  {
+    "race_id": "202509040710",
+    "race_name": "ムーンライトＨＣ",
+    "date": "2025-09-21",
+    "track": "阪神",
+    "race_number": 10
   },
   {
     "race_id": "202506040611",
@@ -1400,6 +1743,13 @@
     "race_number": 11
   },
   {
+    "race_id": "202505021212",
+    "race_name": "目黒記念",
+    "date": "2025-06-01",
+    "track": "東京",
+    "race_number": 12
+  },
+  {
     "race_id": "202505021211",
     "race_name": "日本ダービー",
     "date": "2025-06-01",
@@ -1467,6 +1817,13 @@
     "race_name": "阪神大賞典",
     "date": "2025-03-23",
     "track": "阪神",
+    "race_number": 11
+  },
+  {
+    "race_id": "202507020211",
+    "race_name": "金鯱賞",
+    "date": "2025-03-16",
+    "track": "中京",
     "race_number": 11
   },
   {

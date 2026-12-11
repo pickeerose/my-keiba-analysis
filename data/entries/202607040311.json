@@ -1,0 +1,290 @@
+{
+  "race_id": "202607040311",
+  "race_name": "中日新聞杯",
+  "date": "2026-12-12",
+  "track": "中京",
+  "race_number": 11,
+  "course": "芝2000m",
+  "grade": "G3",
+  "post_time": "15:45",
+  "source": "https://race.netkeiba.com/race/shutuba.html?race_id=202607040311",
+  "fetched_at": "2026-12-11T17:59:00+09:00",
+  "fetched_via": "browser.open text + news cross-check 2026-12-11 (netkeiba direct 403)",
+  "odds_note": "予想オッズ(netkeiba AI・12/8時点、登録21頭時点)",
+  "runners": [
+    {
+      "bracket": 1,
+      "number": 1,
+      "name": "レディーヴァリュー",
+      "burden": 54.0,
+      "jockey": "田山旺佑",
+      "win_odds": 62.6,
+      "popularity": 17,
+      "jockey_course": {
+        "rides": 142,
+        "wins": 9,
+        "win_rate": 0.063,
+        "show_rate": 0.232,
+        "source": "JRA公式2026年当該場リーディング(2026-12-06時点、通算ではない)"
+      }
+    },
+    {
+      "bracket": 1,
+      "number": 2,
+      "name": "ミッキーゴールド",
+      "burden": 55.0,
+      "jockey": "浜中俊",
+      "win_odds": 20.4,
+      "popularity": 6,
+      "jockey_course": {
+        "rides": 37,
+        "wins": 2,
+        "win_rate": 0.054,
+        "show_rate": 0.243,
+        "source": "JRA公式2026年当該場リーディング(2026-12-06時点、通算ではない)"
+      }
+    },
+    {
+      "bracket": 2,
+      "number": 3,
+      "name": "グランディア",
+      "burden": 58.0,
+      "jockey": "西村淳也",
+      "win_odds": 24.2,
+      "popularity": 8,
+      "jockey_course": {
+        "rides": 95,
+        "wins": 11,
+        "win_rate": 0.116,
+        "show_rate": 0.389,
+        "source": "JRA公式2026年当該場リーディング(2026-12-06時点、通算ではない)"
+      }
+    },
+    {
+      "bracket": 2,
+      "number": 4,
+      "name": "バルナバ",
+      "burden": 54.0,
+      "jockey": "斎藤新",
+      "win_odds": 124.1,
+      "popularity": 18,
+      "jockey_course": {
+        "rides": 36,
+        "wins": 1,
+        "win_rate": 0.028,
+        "show_rate": 0.139,
+        "source": "JRA公式2026年当該場リーディング(2026-12-06時点、通算ではない)"
+      }
+    },
+    {
+      "bracket": 3,
+      "number": 5,
+      "name": "アスクセクシーモア",
+      "burden": 56.0,
+      "jockey": "岩田康誠",
+      "win_odds": 11.6,
+      "popularity": 5,
+      "jockey_course": {
+        "rides": 15,
+        "wins": 1,
+        "win_rate": 0.067,
+        "show_rate": 0.2,
+        "source": "JRA公式2026年当該場リーディング(2026-12-06時点、通算ではない)"
+      }
+    },
+    {
+      "bracket": 3,
+      "number": 6,
+      "name": "ジーティーアダマン",
+      "burden": 57.0,
+      "jockey": "岩田望来",
+      "win_odds": 8.8,
+      "popularity": 4,
+      "jockey_course": {
+        "rides": 79,
+        "wins": 19,
+        "win_rate": 0.241,
+        "show_rate": 0.443,
+        "source": "JRA公式2026年当該場リーディング(2026-12-06時点、通算ではない)"
+      }
+    },
+    {
+      "bracket": 4,
+      "number": 7,
+      "name": "サクラファレル",
+      "burden": 57.0,
+      "jockey": "R.キング",
+      "win_odds": 7.2,
+      "popularity": 3
+    },
+    {
+      "bracket": 4,
+      "number": 8,
+      "name": "アラタマフェーヴル",
+      "burden": 55.0,
+      "jockey": "菊沢一樹",
+      "win_odds": 43.0,
+      "popularity": 13,
+      "jockey_course": {
+        "rides": 11,
+        "wins": 0,
+        "win_rate": 0.0,
+        "show_rate": 0.0,
+        "source": "JRA公式2026年当該場リーディング(2026-12-06時点、通算ではない)"
+      }
+    },
+    {
+      "bracket": 5,
+      "number": 9,
+      "name": "キングスコール",
+      "burden": 55.0,
+      "jockey": "小沢大仁",
+      "win_odds": 40.3,
+      "popularity": 11,
+      "jockey_course": {
+        "rides": 37,
+        "wins": 4,
+        "win_rate": 0.108,
+        "show_rate": 0.243,
+        "source": "JRA公式2026年当該場リーディング(2026-12-06時点、通算ではない)"
+      }
+    },
+    {
+      "bracket": 5,
+      "number": 10,
+      "name": "キングズパレス",
+      "burden": 57.0,
+      "jockey": "松岡正海",
+      "win_odds": 40.3,
+      "popularity": 10
+    },
+    {
+      "bracket": 6,
+      "number": 11,
+      "name": "セキトバイースト",
+      "burden": 57.0,
+      "jockey": "横山和生",
+      "win_odds": 22.8,
+      "popularity": 7,
+      "jockey_course": {
+        "rides": 6,
+        "wins": 0,
+        "win_rate": 0.0,
+        "show_rate": 0.167,
+        "source": "JRA公式2026年当該場リーディング(2026-12-06時点、通算ではない)"
+      }
+    },
+    {
+      "bracket": 6,
+      "number": 12,
+      "name": "ライヒスアドラー",
+      "burden": 56.5,
+      "jockey": "C.ルメール",
+      "win_odds": 3.2,
+      "popularity": 1,
+      "jockey_course": {
+        "rides": 14,
+        "wins": 4,
+        "win_rate": 0.286,
+        "show_rate": 0.5,
+        "source": "JRA公式2026年当該場リーディング(2026-12-06時点、通算ではない)"
+      }
+    },
+    {
+      "bracket": 7,
+      "number": 13,
+      "name": "マテンロウレオ",
+      "burden": 58.0,
+      "jockey": "横山典弘",
+      "win_odds": 56.7,
+      "popularity": 15,
+      "jockey_course": {
+        "rides": 14,
+        "wins": 0,
+        "win_rate": 0.0,
+        "show_rate": 0.071,
+        "source": "JRA公式2026年当該場リーディング(2026-12-06時点、通算ではない)"
+      }
+    },
+    {
+      "bracket": 7,
+      "number": 14,
+      "name": "ヴェローチェエラ",
+      "burden": 57.5,
+      "jockey": "佐々木大輔",
+      "win_odds": 43.1,
+      "popularity": 14,
+      "jockey_course": {
+        "rides": 19,
+        "wins": 2,
+        "win_rate": 0.105,
+        "show_rate": 0.105,
+        "source": "JRA公式2026年当該場リーディング(2026-12-06時点、通算ではない)"
+      }
+    },
+    {
+      "bracket": 7,
+      "number": 15,
+      "name": "シャイニングソード",
+      "burden": 56.0,
+      "jockey": "吉村誠之助",
+      "win_odds": 24.3,
+      "popularity": 9,
+      "jockey_course": {
+        "rides": 117,
+        "wins": 12,
+        "win_rate": 0.103,
+        "show_rate": 0.342,
+        "source": "JRA公式2026年当該場リーディング(2026-12-06時点、通算ではない)"
+      }
+    },
+    {
+      "bracket": 8,
+      "number": 16,
+      "name": "ナムラエイハブ",
+      "burden": 55.0,
+      "jockey": "松本大輝",
+      "win_odds": 97.5,
+      "popularity": 16,
+      "jockey_course": {
+        "rides": 12,
+        "wins": 0,
+        "win_rate": 0.0,
+        "show_rate": 0.0,
+        "source": "JRA公式2026年当該場リーディング(2026-12-06時点、通算ではない)"
+      }
+    },
+    {
+      "bracket": 8,
+      "number": 17,
+      "name": "サヴォアフェール",
+      "burden": 56.0,
+      "jockey": "松山弘平",
+      "win_odds": 4.9,
+      "popularity": 2,
+      "jockey_course": {
+        "rides": 80,
+        "wins": 14,
+        "win_rate": 0.175,
+        "show_rate": 0.488,
+        "source": "JRA公式2026年当該場リーディング(2026-12-06時点、通算ではない)"
+      }
+    },
+    {
+      "bracket": 8,
+      "number": 18,
+      "name": "レーゼドラマ",
+      "burden": 55.5,
+      "jockey": "酒井学",
+      "win_odds": 42.8,
+      "popularity": 12,
+      "jockey_course": {
+        "rides": 53,
+        "wins": 1,
+        "win_rate": 0.019,
+        "show_rate": 0.094,
+        "source": "JRA公式2026年当該場リーディング(2026-12-06時点、通算ではない)"
+      }
+    }
+  ]
+}

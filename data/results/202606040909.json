@@ -1,0 +1,143 @@
+{
+  "race_id": "202606040909",
+  "race_name": "サフラン賞",
+  "date": "2026-09-27",
+  "track": "中山",
+  "race_number": 9,
+  "course": null,
+  "weather": null,
+  "going": null,
+  "source": "https://race.netkeiba.com/race/result.html?race_id=202606040909",
+  "fetched_at": "2026-12-11T17:53:31+09:00",
+  "fetched_via": "browser.open text (netkeiba direct 403)",
+  "corner_passing": {
+    "2コーナー": [
+      3,
+      2,
+      5,
+      6,
+      1,
+      7,
+      4
+    ],
+    "3コーナー": [
+      3,
+      5,
+      6,
+      2,
+      7,
+      1,
+      4
+    ],
+    "4コーナー": [
+      3,
+      2,
+      5,
+      6,
+      7,
+      1,
+      4
+    ]
+  },
+  "final_corner": "4コーナー",
+  "runners": [
+    {
+      "rank": 1,
+      "status": null,
+      "bracket": 3,
+      "number": 3,
+      "name": "シルバーウィル",
+      "burden": 55.0,
+      "jockey": "武豊",
+      "time": "1:35.9",
+      "popularity": 2,
+      "win_odds": 6.4,
+      "last3f": 35.7,
+      "final_corner_pos": 1
+    },
+    {
+      "rank": 2,
+      "status": null,
+      "bracket": 7,
+      "number": 7,
+      "name": "リサナウト",
+      "burden": 55.0,
+      "jockey": "ルメー",
+      "time": "1:36.1",
+      "popularity": 1,
+      "win_odds": 1.5,
+      "last3f": 35.6,
+      "final_corner_pos": 5
+    },
+    {
+      "rank": 3,
+      "status": null,
+      "bracket": 2,
+      "number": 2,
+      "name": "シルクドマルス",
+      "burden": 55.0,
+      "jockey": "坂井",
+      "time": "1:36.2",
+      "popularity": 3,
+      "win_odds": 7.0,
+      "last3f": 35.7,
+      "final_corner_pos": 2
+    },
+    {
+      "rank": 4,
+      "status": null,
+      "bracket": 1,
+      "number": 1,
+      "name": "リリカルフレア",
+      "burden": 55.0,
+      "jockey": "戸崎圭",
+      "time": "1:36.6",
+      "popularity": 6,
+      "win_odds": 17.2,
+      "last3f": 35.8,
+      "final_corner_pos": 6
+    },
+    {
+      "rank": 5,
+      "status": null,
+      "bracket": 4,
+      "number": 4,
+      "name": "シュヴァルツペルレ",
+      "burden": 55.0,
+      "jockey": "浜中",
+      "time": "1:37.4",
+      "popularity": 5,
+      "win_odds": 14.8,
+      "last3f": 36.6,
+      "final_corner_pos": 7
+    },
+    {
+      "rank": 6,
+      "status": null,
+      "bracket": 5,
+      "number": 5,
+      "name": "セプタードアイル",
+      "burden": 55.0,
+      "jockey": "荻野極",
+      "time": "1:37.5",
+      "popularity": 4,
+      "win_odds": 7.9,
+      "last3f": 37.2,
+      "final_corner_pos": 3
+    },
+    {
+      "rank": 7,
+      "status": null,
+      "bracket": 6,
+      "number": 6,
+      "name": "ユーダブルワン",
+      "burden": 55.0,
+      "jockey": "松山",
+      "time": "1:38.8",
+      "popularity": 7,
+      "win_odds": 28.8,
+      "last3f": 38.5,
+      "final_corner_pos": 4
+    }
+  ]
+}
