@@ -69,7 +69,7 @@
       "jockey": "池添謙一",
       "time": "1:20.9",
       "popularity": 10,
-      "win_odds": null,
+      "win_odds": 48.0,
       "last3f": 33.5,
       "final_corner_pos": 8
     },
@@ -83,7 +83,7 @@
       "jockey": "武豊",
       "time": "1:20.9",
       "popularity": 3,
-      "win_odds": null,
+      "win_odds": 5.8,
       "last3f": 33.2,
       "final_corner_pos": 10
     },
@@ -97,7 +97,7 @@
       "jockey": "浜中俊",
       "time": "1:21.0",
       "popularity": 2,
-      "win_odds": null,
+      "win_odds": 4.3,
       "last3f": 33.8,
       "final_corner_pos": 4
     },
@@ -111,7 +111,7 @@
       "jockey": "丹内祐次",
       "time": "1:21.1",
       "popularity": 4,
-      "win_odds": null,
+      "win_odds": 7.3,
       "last3f": 33.6,
       "final_corner_pos": 7
     },
@@ -125,7 +125,7 @@
       "jockey": "横山典弘",
       "time": "1:21.1",
       "popularity": 5,
-      "win_odds": null,
+      "win_odds": 7.8,
       "last3f": 32.8,
       "final_corner_pos": 11
     },
@@ -139,7 +139,7 @@
       "jockey": "亀田温心",
       "time": "1:21.5",
       "popularity": 6,
-      "win_odds": null,
+      "win_odds": 12.0,
       "last3f": 34.4,
       "final_corner_pos": 5
     },
@@ -153,7 +153,7 @@
       "jockey": "北村友一",
       "time": "1:21.5",
       "popularity": 12,
-      "win_odds": null,
+      "win_odds": 107.5,
       "last3f": 33.9,
       "final_corner_pos": 6
     },
@@ -167,7 +167,7 @@
       "jockey": "酒井学",
       "time": "1:21.7",
       "popularity": 7,
-      "win_odds": null,
+      "win_odds": 24.8,
       "last3f": 34.8,
       "final_corner_pos": 1
     },
@@ -181,7 +181,7 @@
       "jockey": "田口貫太",
       "time": "1:21.7",
       "popularity": 8,
-      "win_odds": null,
+      "win_odds": 24.9,
       "last3f": 34.8,
       "final_corner_pos": 2
     },
@@ -195,7 +195,7 @@
       "jockey": "吉村誠之助",
       "time": "1:22.3",
       "popularity": 9,
-      "win_odds": null,
+      "win_odds": 46.6,
       "last3f": 35.3,
       "final_corner_pos": 3
     },
@@ -209,7 +209,7 @@
       "jockey": "西村淳也",
       "time": "1:23.5",
       "popularity": 11,
-      "win_odds": null,
+      "win_odds": 56.6,
       "last3f": 34.7,
       "final_corner_pos": 12
     }

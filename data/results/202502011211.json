@@ -69,7 +69,7 @@
       "jockey": "浜中俊",
       "time": "1:08.7",
       "popularity": 1,
-      "win_odds": null,
+      "win_odds": 2.5,
       "last3f": 34.1,
       "final_corner_pos": 2
     },
@@ -83,7 +83,7 @@
       "jockey": "池添謙一",
       "time": "1:09.0",
       "popularity": 2,
-      "win_odds": null,
+      "win_odds": 2.6,
       "last3f": 34.2,
       "final_corner_pos": 3
     },
@@ -97,7 +97,7 @@
       "jockey": "斎藤新",
       "time": "1:09.1",
       "popularity": 3,
-      "win_odds": null,
+      "win_odds": 7.8,
       "last3f": 34.3,
       "final_corner_pos": 5
     },
@@ -111,7 +111,7 @@
       "jockey": "古川奈穂",
       "time": "1:09.4",
       "popularity": 7,
-      "win_odds": null,
+      "win_odds": 18.4,
       "last3f": 34.5,
       "final_corner_pos": 7
     },
@@ -125,7 +125,7 @@
       "jockey": "横山武史",
       "time": "1:09.5",
       "popularity": 4,
-      "win_odds": null,
+      "win_odds": 12.7,
       "last3f": 34.4,
       "final_corner_pos": 8
     },
@@ -139,7 +139,7 @@
       "jockey": "鮫島克駿",
       "time": "1:09.6",
       "popularity": 5,
-      "win_odds": null,
+      "win_odds": 14.6,
       "last3f": 34.3,
       "final_corner_pos": 11
     },
@@ -153,7 +153,7 @@
       "jockey": "川又賢治",
       "time": "1:09.7",
       "popularity": 11,
-      "win_odds": null,
+      "win_odds": 65.5,
       "last3f": 34.7,
       "final_corner_pos": 9
     },
@@ -167,7 +167,7 @@
       "jockey": "黛弘人",
       "time": "1:09.7",
       "popularity": 12,
-      "win_odds": null,
+      "win_odds": 156.6,
       "last3f": 34.2,
       "final_corner_pos": 12
     },
@@ -181,7 +181,7 @@
       "jockey": "落合玄太",
       "time": "1:10.0",
       "popularity": 10,
-      "win_odds": null,
+      "win_odds": 49.1,
       "last3f": 35.3,
       "final_corner_pos": 4
     },
@@ -195,7 +195,7 @@
       "jockey": "丹内祐次",
       "time": "1:10.0",
       "popularity": 6,
-      "win_odds": null,
+      "win_odds": 18.3,
       "last3f": 34.7,
       "final_corner_pos": 10
     },
@@ -209,7 +209,7 @@
       "jockey": "佐々木大輔",
       "time": "1:10.3",
       "popularity": 8,
-      "win_odds": null,
+      "win_odds": 20.7,
       "last3f": 35.5,
       "final_corner_pos": 6
     }

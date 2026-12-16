@@ -65,7 +65,7 @@
       "jockey": "M.デムーロ",
       "time": "1:47.5",
       "popularity": 3,
-      "win_odds": null,
+      "win_odds": 6.8,
       "last3f": 35.9,
       "final_corner_pos": 3
     },
@@ -79,7 +79,7 @@
       "jockey": "吉村誠之助",
       "time": "1:47.5",
       "popularity": 4,
-      "win_odds": null,
+      "win_odds": 6.9,
       "last3f": 35.6,
       "final_corner_pos": 7
     },
@@ -93,7 +93,7 @@
       "jockey": "川田将雅",
       "time": "1:48.0",
       "popularity": 2,
-      "win_odds": null,
+      "win_odds": 3.2,
       "last3f": 36.3,
       "final_corner_pos": 5
     },
@@ -107,7 +107,7 @@
       "jockey": "岩田康誠",
       "time": "1:48.0",
       "popularity": 9,
-      "win_odds": null,
+      "win_odds": 44.6,
       "last3f": 35.8,
       "final_corner_pos": 9
     },
@@ -121,7 +121,7 @@
       "jockey": "松山弘平",
       "time": "1:48.4",
       "popularity": 5,
-      "win_odds": null,
+      "win_odds": 11.3,
       "last3f": 35.9,
       "final_corner_pos": 10
     },
@@ -135,7 +135,7 @@
       "jockey": "坂井瑠星",
       "time": "1:48.5",
       "popularity": 10,
-      "win_odds": null,
+      "win_odds": 76.8,
       "last3f": 36.8,
       "final_corner_pos": 4
     },
@@ -149,7 +149,7 @@
       "jockey": "鮫島克駿",
       "time": "1:49.0",
       "popularity": 6,
-      "win_odds": null,
+      "win_odds": 11.9,
       "last3f": 37.2,
       "final_corner_pos": 6
     },
@@ -163,7 +163,7 @@
       "jockey": "丹内祐次",
       "time": "1:49.1",
       "popularity": 7,
-      "win_odds": null,
+      "win_odds": 22.1,
       "last3f": 37.8,
       "final_corner_pos": 1
     },
@@ -177,7 +177,7 @@
       "jockey": "団野大成",
       "time": "1:49.1",
       "popularity": 8,
-      "win_odds": null,
+      "win_odds": 32.8,
       "last3f": 37.6,
       "final_corner_pos": 2
     }

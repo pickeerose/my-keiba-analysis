@@ -97,7 +97,7 @@
       "jockey": "松岡正海",
       "time": "1:51.5",
       "popularity": 7,
-      "win_odds": null,
+      "win_odds": 13.0,
       "last3f": 37.6,
       "final_corner_pos": 5
     },
@@ -111,7 +111,7 @@
       "jockey": "藤岡佑介",
       "time": "1:51.8",
       "popularity": 1,
-      "win_odds": null,
+      "win_odds": 3.8,
       "last3f": 38.1,
       "final_corner_pos": 4
     },
@@ -125,7 +125,7 @@
       "jockey": "横山典弘",
       "time": "1:51.9",
       "popularity": 4,
-      "win_odds": null,
+      "win_odds": 5.7,
       "last3f": 37.8,
       "final_corner_pos": 8
     },
@@ -139,7 +139,7 @@
       "jockey": "田辺裕信",
       "time": "1:52.0",
       "popularity": 8,
-      "win_odds": null,
+      "win_odds": 21.9,
       "last3f": 37.5,
       "final_corner_pos": 10
     },
@@ -153,7 +153,7 @@
       "jockey": "菅原明良",
       "time": "1:52.1",
       "popularity": 11,
-      "win_odds": null,
+      "win_odds": 70.8,
       "last3f": 38.0,
       "final_corner_pos": 9
     },
@@ -167,7 +167,7 @@
       "jockey": "C.ルメール",
       "time": "1:52.1",
       "popularity": 5,
-      "win_odds": null,
+      "win_odds": 10.4,
       "last3f": 37.4,
       "final_corner_pos": 12
     },
@@ -181,7 +181,7 @@
       "jockey": "津村明秀",
       "time": "1:52.1",
       "popularity": 6,
-      "win_odds": null,
+      "win_odds": 12.1,
       "last3f": 38.0,
       "final_corner_pos": 7
     },
@@ -195,7 +195,7 @@
       "jockey": "小沢大仁",
       "time": "1:52.2",
       "popularity": 10,
-      "win_odds": null,
+      "win_odds": 38.5,
       "last3f": 38.4,
       "final_corner_pos": 6
     },
@@ -209,7 +209,7 @@
       "jockey": "戸崎圭太",
       "time": "1:52.3",
       "popularity": 3,
-      "win_odds": null,
+      "win_odds": 5.3,
       "last3f": 38.9,
       "final_corner_pos": 1
     },
@@ -223,7 +223,7 @@
       "jockey": "原優介",
       "time": "1:52.4",
       "popularity": 12,
-      "win_odds": null,
+      "win_odds": 217.3,
       "last3f": 37.9,
       "final_corner_pos": 11
     },
@@ -237,7 +237,7 @@
       "jockey": "横山和生",
       "time": "1:54.0",
       "popularity": 9,
-      "win_odds": null,
+      "win_odds": 24.0,
       "last3f": 40.3,
       "final_corner_pos": 3
     }

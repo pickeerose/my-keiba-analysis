@@ -69,7 +69,7 @@
       "jockey": "川田将雅",
       "time": "1:18.5",
       "popularity": 1,
-      "win_odds": null,
+      "win_odds": 2.9,
       "last3f": 33.1,
       "final_corner_pos": 4
     },
@@ -83,7 +83,7 @@
       "jockey": "松山弘平",
       "time": "1:18.7",
       "popularity": 3,
-      "win_odds": null,
+      "win_odds": 6.1,
       "last3f": 32.7,
       "final_corner_pos": 7
     },
@@ -97,7 +97,7 @@
       "jockey": "M.ディー",
       "time": "1:18.9",
       "popularity": 4,
-      "win_odds": null,
+      "win_odds": 6.5,
       "last3f": 32.4,
       "final_corner_pos": 12
     },
@@ -111,7 +111,7 @@
       "jockey": "戸崎圭太",
       "time": "1:19.1",
       "popularity": 6,
-      "win_odds": null,
+      "win_odds": 10.2,
       "last3f": 33.2,
       "final_corner_pos": 6
     },
@@ -125,7 +125,7 @@
       "jockey": "三浦皇成",
       "time": "1:19.1",
       "popularity": 10,
-      "win_odds": null,
+      "win_odds": 119.3,
       "last3f": 32.6,
       "final_corner_pos": 11
     },
@@ -139,7 +139,7 @@
       "jockey": "幸英明",
       "time": "1:19.2",
       "popularity": 7,
-      "win_odds": null,
+      "win_odds": 14.7,
       "last3f": 33.0,
       "final_corner_pos": 9
     },
@@ -153,7 +153,7 @@
       "jockey": "松岡正海",
       "time": "1:19.3",
       "popularity": 9,
-      "win_odds": null,
+      "win_odds": 66.5,
       "last3f": 34.1,
       "final_corner_pos": 2
     },
@@ -167,7 +167,7 @@
       "jockey": "横山和生",
       "time": "1:19.4",
       "popularity": 5,
-      "win_odds": null,
+      "win_odds": 9.7,
       "last3f": 34.3,
       "final_corner_pos": 1
     },
@@ -181,7 +181,7 @@
       "jockey": "M.デムーロ",
       "time": "1:19.4",
       "popularity": 12,
-      "win_odds": null,
+      "win_odds": 153.3,
       "last3f": 34.0,
       "final_corner_pos": 3
     },
@@ -195,7 +195,7 @@
       "jockey": "菅原明良",
       "time": "1:19.8",
       "popularity": 11,
-      "win_odds": null,
+      "win_odds": 120.9,
       "last3f": 33.5,
       "final_corner_pos": 8
     },
@@ -209,7 +209,7 @@
       "jockey": "津村明秀",
       "time": "1:19.8",
       "popularity": 8,
-      "win_odds": null,
+      "win_odds": 22.0,
       "last3f": 33.4,
       "final_corner_pos": 10
     }
