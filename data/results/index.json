@@ -2429,11 +2429,88 @@
     "race_number": 11
   },
   {
+    "race_id": "202508020212",
+    "race_name": "４歳以上２勝クラス",
+    "date": "2025-04-27",
+    "track": "京都",
+    "race_number": 12
+  },
+  {
     "race_id": "202508020211",
     "race_name": "マイラーズC",
     "date": "2025-04-27",
     "track": "京都",
     "race_number": 11
+  },
+  {
+    "race_id": "202508020210",
+    "race_name": "センテニアルパークＳ(3勝クラス)",
+    "date": "2025-04-27",
+    "track": "京都",
+    "race_number": 10
+  },
+  {
+    "race_id": "202508020209",
+    "race_name": "比良山特別(2勝クラス)",
+    "date": "2025-04-27",
+    "track": "京都",
+    "race_number": 9
+  },
+  {
+    "race_id": "202508020208",
+    "race_name": "４歳以上１勝クラス",
+    "date": "2025-04-27",
+    "track": "京都",
+    "race_number": 8
+  },
+  {
+    "race_id": "202508020207",
+    "race_name": "４歳以上１勝クラス",
+    "date": "2025-04-27",
+    "track": "京都",
+    "race_number": 7
+  },
+  {
+    "race_id": "202508020206",
+    "race_name": "３歳１勝クラス",
+    "date": "2025-04-27",
+    "track": "京都",
+    "race_number": 6
+  },
+  {
+    "race_id": "202508020205",
+    "race_name": "３歳未勝利",
+    "date": "2025-04-27",
+    "track": "京都",
+    "race_number": 5
+  },
+  {
+    "race_id": "202508020203",
+    "race_name": "３歳未勝利",
+    "date": "2025-04-27",
+    "track": "京都",
+    "race_number": 3
+  },
+  {
+    "race_id": "202508020202",
+    "race_name": "３歳未勝利",
+    "date": "2025-04-27",
+    "track": "京都",
+    "race_number": 2
+  },
+  {
+    "race_id": "202508020201",
+    "race_name": "３歳未勝利",
+    "date": "2025-04-27",
+    "track": "京都",
+    "race_number": 1
+  },
+  {
+    "race_id": "202505020212",
+    "race_name": "４歳以上２勝クラス",
+    "date": "2025-04-27",
+    "track": "東京",
+    "race_number": 12
   },
   {
     "race_id": "202505020211",
@@ -2443,11 +2520,487 @@
     "race_number": 11
   },
   {
+    "race_id": "202505020210",
+    "race_name": "オアシスステークス(L)",
+    "date": "2025-04-27",
+    "track": "東京",
+    "race_number": 10
+  },
+  {
+    "race_id": "202505020209",
+    "race_name": "湘南ステークス(3勝クラス)",
+    "date": "2025-04-27",
+    "track": "東京",
+    "race_number": 9
+  },
+  {
+    "race_id": "202505020208",
+    "race_name": "４歳以上２勝クラス",
+    "date": "2025-04-27",
+    "track": "東京",
+    "race_number": 8
+  },
+  {
+    "race_id": "202505020207",
+    "race_name": "４歳以上１勝クラス",
+    "date": "2025-04-27",
+    "track": "東京",
+    "race_number": 7
+  },
+  {
+    "race_id": "202505020206",
+    "race_name": "３歳１勝クラス",
+    "date": "2025-04-27",
+    "track": "東京",
+    "race_number": 6
+  },
+  {
+    "race_id": "202505020205",
+    "race_name": "３歳未勝利",
+    "date": "2025-04-27",
+    "track": "東京",
+    "race_number": 5
+  },
+  {
+    "race_id": "202505020204",
+    "race_name": "３歳未勝利",
+    "date": "2025-04-27",
+    "track": "東京",
+    "race_number": 4
+  },
+  {
+    "race_id": "202505020203",
+    "race_name": "３歳未勝利",
+    "date": "2025-04-27",
+    "track": "東京",
+    "race_number": 3
+  },
+  {
+    "race_id": "202505020202",
+    "race_name": "３歳未勝利",
+    "date": "2025-04-27",
+    "track": "東京",
+    "race_number": 2
+  },
+  {
+    "race_id": "202505020201",
+    "race_name": "３歳未勝利",
+    "date": "2025-04-27",
+    "track": "東京",
+    "race_number": 1
+  },
+  {
+    "race_id": "202503010612",
+    "race_name": "４歳以上１勝クラス",
+    "date": "2025-04-27",
+    "track": "福島",
+    "race_number": 12
+  },
+  {
+    "race_id": "202503010611",
+    "race_name": "モルガナイトＳ(OP)",
+    "date": "2025-04-27",
+    "track": "福島",
+    "race_number": 11
+  },
+  {
+    "race_id": "202503010610",
+    "race_name": "尾瀬特別(2勝クラス)",
+    "date": "2025-04-27",
+    "track": "福島",
+    "race_number": 10
+  },
+  {
+    "race_id": "202503010609",
+    "race_name": "燧ヶ岳特別(1勝クラス)",
+    "date": "2025-04-27",
+    "track": "福島",
+    "race_number": 9
+  },
+  {
+    "race_id": "202503010608",
+    "race_name": "４歳以上１勝クラス",
+    "date": "2025-04-27",
+    "track": "福島",
+    "race_number": 8
+  },
+  {
+    "race_id": "202503010607",
+    "race_name": "４歳以上１勝クラス",
+    "date": "2025-04-27",
+    "track": "福島",
+    "race_number": 7
+  },
+  {
+    "race_id": "202503010606",
+    "race_name": "４歳以上１勝クラス",
+    "date": "2025-04-27",
+    "track": "福島",
+    "race_number": 6
+  },
+  {
+    "race_id": "202503010605",
+    "race_name": "３歳未勝利",
+    "date": "2025-04-27",
+    "track": "福島",
+    "race_number": 5
+  },
+  {
+    "race_id": "202503010604",
+    "race_name": "３歳未勝利",
+    "date": "2025-04-27",
+    "track": "福島",
+    "race_number": 4
+  },
+  {
+    "race_id": "202503010603",
+    "race_name": "３歳未勝利",
+    "date": "2025-04-27",
+    "track": "福島",
+    "race_number": 3
+  },
+  {
+    "race_id": "202503010602",
+    "race_name": "３歳未勝利",
+    "date": "2025-04-27",
+    "track": "福島",
+    "race_number": 2
+  },
+  {
+    "race_id": "202503010601",
+    "race_name": "３歳未勝利",
+    "date": "2025-04-27",
+    "track": "福島",
+    "race_number": 1
+  },
+  {
+    "race_id": "202508020112",
+    "race_name": "４歳以上２勝クラス",
+    "date": "2025-04-26",
+    "track": "京都",
+    "race_number": 12
+  },
+  {
+    "race_id": "202508020111",
+    "race_name": "天王山ステークス(OP)",
+    "date": "2025-04-26",
+    "track": "京都",
+    "race_number": 11
+  },
+  {
+    "race_id": "202508020110",
+    "race_name": "観月橋ステークス(3勝クラス)",
+    "date": "2025-04-26",
+    "track": "京都",
+    "race_number": 10
+  },
+  {
+    "race_id": "202508020109",
+    "race_name": "４歳以上１勝クラス",
+    "date": "2025-04-26",
+    "track": "京都",
+    "race_number": 9
+  },
+  {
+    "race_id": "202508020108",
+    "race_name": "あやめ賞(1勝クラス)",
+    "date": "2025-04-26",
+    "track": "京都",
+    "race_number": 8
+  },
+  {
+    "race_id": "202508020107",
+    "race_name": "３歳１勝クラス",
+    "date": "2025-04-26",
+    "track": "京都",
+    "race_number": 7
+  },
+  {
+    "race_id": "202508020106",
+    "race_name": "３歳未勝利",
+    "date": "2025-04-26",
+    "track": "京都",
+    "race_number": 6
+  },
+  {
+    "race_id": "202508020105",
+    "race_name": "３歳未勝利",
+    "date": "2025-04-26",
+    "track": "京都",
+    "race_number": 5
+  },
+  {
+    "race_id": "202508020103",
+    "race_name": "３歳未勝利",
+    "date": "2025-04-26",
+    "track": "京都",
+    "race_number": 3
+  },
+  {
+    "race_id": "202508020102",
+    "race_name": "３歳未勝利",
+    "date": "2025-04-26",
+    "track": "京都",
+    "race_number": 2
+  },
+  {
+    "race_id": "202508020101",
+    "race_name": "３歳未勝利",
+    "date": "2025-04-26",
+    "track": "京都",
+    "race_number": 1
+  },
+  {
+    "race_id": "202505020112",
+    "race_name": "４歳以上２勝クラス",
+    "date": "2025-04-26",
+    "track": "東京",
+    "race_number": 12
+  },
+  {
     "race_id": "202505020111",
     "race_name": "青葉賞",
     "date": "2025-04-26",
     "track": "東京",
     "race_number": 11
+  },
+  {
+    "race_id": "202505020110",
+    "race_name": "鎌倉ステークス(3勝クラス)",
+    "date": "2025-04-26",
+    "track": "東京",
+    "race_number": 10
+  },
+  {
+    "race_id": "202505020109",
+    "race_name": "石和特別(2勝クラス)",
+    "date": "2025-04-26",
+    "track": "東京",
+    "race_number": 9
+  },
+  {
+    "race_id": "202505020108",
+    "race_name": "４歳以上１勝クラス",
+    "date": "2025-04-26",
+    "track": "東京",
+    "race_number": 8
+  },
+  {
+    "race_id": "202505020107",
+    "race_name": "４歳以上１勝クラス",
+    "date": "2025-04-26",
+    "track": "東京",
+    "race_number": 7
+  },
+  {
+    "race_id": "202505020106",
+    "race_name": "３歳１勝クラス",
+    "date": "2025-04-26",
+    "track": "東京",
+    "race_number": 6
+  },
+  {
+    "race_id": "202505020105",
+    "race_name": "３歳未勝利",
+    "date": "2025-04-26",
+    "track": "東京",
+    "race_number": 5
+  },
+  {
+    "race_id": "202505020104",
+    "race_name": "３歳未勝利",
+    "date": "2025-04-26",
+    "track": "東京",
+    "race_number": 4
+  },
+  {
+    "race_id": "202505020103",
+    "race_name": "３歳未勝利",
+    "date": "2025-04-26",
+    "track": "東京",
+    "race_number": 3
+  },
+  {
+    "race_id": "202505020102",
+    "race_name": "３歳未勝利",
+    "date": "2025-04-26",
+    "track": "東京",
+    "race_number": 2
+  },
+  {
+    "race_id": "202505020101",
+    "race_name": "３歳未勝利",
+    "date": "2025-04-26",
+    "track": "東京",
+    "race_number": 1
+  },
+  {
+    "race_id": "202503010512",
+    "race_name": "４歳以上１勝クラス",
+    "date": "2025-04-26",
+    "track": "福島",
+    "race_number": 12
+  },
+  {
+    "race_id": "202503010511",
+    "race_name": "福島中央テレビ杯(2勝クラス)",
+    "date": "2025-04-26",
+    "track": "福島",
+    "race_number": 11
+  },
+  {
+    "race_id": "202503010510",
+    "race_name": "飯盛山特別(1勝クラス)",
+    "date": "2025-04-26",
+    "track": "福島",
+    "race_number": 10
+  },
+  {
+    "race_id": "202503010509",
+    "race_name": "雪うさぎ賞(1勝クラス)",
+    "date": "2025-04-26",
+    "track": "福島",
+    "race_number": 9
+  },
+  {
+    "race_id": "202503010508",
+    "race_name": "４歳以上１勝クラス",
+    "date": "2025-04-26",
+    "track": "福島",
+    "race_number": 8
+  },
+  {
+    "race_id": "202503010507",
+    "race_name": "４歳以上１勝クラス",
+    "date": "2025-04-26",
+    "track": "福島",
+    "race_number": 7
+  },
+  {
+    "race_id": "202503010506",
+    "race_name": "３歳未勝利",
+    "date": "2025-04-26",
+    "track": "福島",
+    "race_number": 6
+  },
+  {
+    "race_id": "202503010505",
+    "race_name": "３歳未勝利",
+    "date": "2025-04-26",
+    "track": "福島",
+    "race_number": 5
+  },
+  {
+    "race_id": "202503010504",
+    "race_name": "３歳未勝利",
+    "date": "2025-04-26",
+    "track": "福島",
+    "race_number": 4
+  },
+  {
+    "race_id": "202503010503",
+    "race_name": "３歳未勝利",
+    "date": "2025-04-26",
+    "track": "福島",
+    "race_number": 3
+  },
+  {
+    "race_id": "202503010502",
+    "race_name": "３歳未勝利",
+    "date": "2025-04-26",
+    "track": "福島",
+    "race_number": 2
+  },
+  {
+    "race_id": "202503010501",
+    "race_name": "３歳未勝利",
+    "date": "2025-04-26",
+    "track": "福島",
+    "race_number": 1
+  },
+  {
+    "race_id": "202509020812",
+    "race_name": "４歳以上２勝クラス",
+    "date": "2025-04-20",
+    "track": "阪神",
+    "race_number": 12
+  },
+  {
+    "race_id": "202509020811",
+    "race_name": "心斎橋ステークス(3勝クラス)",
+    "date": "2025-04-20",
+    "track": "阪神",
+    "race_number": 11
+  },
+  {
+    "race_id": "202509020810",
+    "race_name": "天満橋ステークス(3勝クラス)",
+    "date": "2025-04-20",
+    "track": "阪神",
+    "race_number": 10
+  },
+  {
+    "race_id": "202509020809",
+    "race_name": "蓬莱峡特別(2勝クラス)",
+    "date": "2025-04-20",
+    "track": "阪神",
+    "race_number": 9
+  },
+  {
+    "race_id": "202509020808",
+    "race_name": "４歳以上１勝クラス",
+    "date": "2025-04-20",
+    "track": "阪神",
+    "race_number": 8
+  },
+  {
+    "race_id": "202509020807",
+    "race_name": "３歳１勝クラス",
+    "date": "2025-04-20",
+    "track": "阪神",
+    "race_number": 7
+  },
+  {
+    "race_id": "202509020806",
+    "race_name": "３歳１勝クラス",
+    "date": "2025-04-20",
+    "track": "阪神",
+    "race_number": 6
+  },
+  {
+    "race_id": "202509020805",
+    "race_name": "３歳未勝利",
+    "date": "2025-04-20",
+    "track": "阪神",
+    "race_number": 5
+  },
+  {
+    "race_id": "202509020803",
+    "race_name": "３歳未勝利",
+    "date": "2025-04-20",
+    "track": "阪神",
+    "race_number": 3
+  },
+  {
+    "race_id": "202509020802",
+    "race_name": "３歳未勝利",
+    "date": "2025-04-20",
+    "track": "阪神",
+    "race_number": 2
+  },
+  {
+    "race_id": "202509020801",
+    "race_name": "３歳未勝利",
+    "date": "2025-04-20",
+    "track": "阪神",
+    "race_number": 1
+  },
+  {
+    "race_id": "202506030812",
+    "race_name": "サンシャインＳ(3勝クラス)",
+    "date": "2025-04-20",
+    "track": "中山",
+    "race_number": 12
   },
   {
     "race_id": "202506030811",
@@ -2457,11 +3010,165 @@
     "race_number": 11
   },
   {
+    "race_id": "202506030810",
+    "race_name": "京葉ステークス(L)",
+    "date": "2025-04-20",
+    "track": "中山",
+    "race_number": 10
+  },
+  {
+    "race_id": "202506030809",
+    "race_name": "野島崎特別(2勝クラス)",
+    "date": "2025-04-20",
+    "track": "中山",
+    "race_number": 9
+  },
+  {
+    "race_id": "202506030808",
+    "race_name": "利根川特別(2勝クラス)",
+    "date": "2025-04-20",
+    "track": "中山",
+    "race_number": 8
+  },
+  {
+    "race_id": "202506030807",
+    "race_name": "４歳以上１勝クラス",
+    "date": "2025-04-20",
+    "track": "中山",
+    "race_number": 7
+  },
+  {
+    "race_id": "202506030806",
+    "race_name": "３歳１勝クラス",
+    "date": "2025-04-20",
+    "track": "中山",
+    "race_number": 6
+  },
+  {
+    "race_id": "202506030805",
+    "race_name": "３歳１勝クラス",
+    "date": "2025-04-20",
+    "track": "中山",
+    "race_number": 5
+  },
+  {
+    "race_id": "202506030804",
+    "race_name": "３歳未勝利",
+    "date": "2025-04-20",
+    "track": "中山",
+    "race_number": 4
+  },
+  {
+    "race_id": "202506030803",
+    "race_name": "３歳未勝利",
+    "date": "2025-04-20",
+    "track": "中山",
+    "race_number": 3
+  },
+  {
+    "race_id": "202506030802",
+    "race_name": "３歳未勝利",
+    "date": "2025-04-20",
+    "track": "中山",
+    "race_number": 2
+  },
+  {
+    "race_id": "202506030801",
+    "race_name": "３歳未勝利",
+    "date": "2025-04-20",
+    "track": "中山",
+    "race_number": 1
+  },
+  {
+    "race_id": "202503010412",
+    "race_name": "４歳以上１勝クラス",
+    "date": "2025-04-20",
+    "track": "福島",
+    "race_number": 12
+  },
+  {
     "race_id": "202503010411",
     "race_name": "福島牝馬S",
     "date": "2025-04-20",
     "track": "福島",
     "race_number": 11
+  },
+  {
+    "race_id": "202503010410",
+    "race_name": "奥の細道特別(2勝クラス)",
+    "date": "2025-04-20",
+    "track": "福島",
+    "race_number": 10
+  },
+  {
+    "race_id": "202503010409",
+    "race_name": "医王寺特別(1勝クラス)",
+    "date": "2025-04-20",
+    "track": "福島",
+    "race_number": 9
+  },
+  {
+    "race_id": "202503010408",
+    "race_name": "４歳以上１勝クラス",
+    "date": "2025-04-20",
+    "track": "福島",
+    "race_number": 8
+  },
+  {
+    "race_id": "202503010407",
+    "race_name": "４歳以上１勝クラス",
+    "date": "2025-04-20",
+    "track": "福島",
+    "race_number": 7
+  },
+  {
+    "race_id": "202503010406",
+    "race_name": "３歳未勝利",
+    "date": "2025-04-20",
+    "track": "福島",
+    "race_number": 6
+  },
+  {
+    "race_id": "202503010405",
+    "race_name": "３歳未勝利",
+    "date": "2025-04-20",
+    "track": "福島",
+    "race_number": 5
+  },
+  {
+    "race_id": "202503010404",
+    "race_name": "３歳未勝利",
+    "date": "2025-04-20",
+    "track": "福島",
+    "race_number": 4
+  },
+  {
+    "race_id": "202503010403",
+    "race_name": "３歳未勝利",
+    "date": "2025-04-20",
+    "track": "福島",
+    "race_number": 3
+  },
+  {
+    "race_id": "202503010402",
+    "race_name": "３歳未勝利",
+    "date": "2025-04-20",
+    "track": "福島",
+    "race_number": 2
+  },
+  {
+    "race_id": "202503010401",
+    "race_name": "３歳未勝利",
+    "date": "2025-04-20",
+    "track": "福島",
+    "race_number": 1
+  },
+  {
+    "race_id": "202509020712",
+    "race_name": "４歳以上１勝クラス",
+    "date": "2025-04-19",
+    "track": "阪神",
+    "race_number": 12
   },
   {
     "race_id": "202509020711",
@@ -2471,11 +3178,487 @@
     "race_number": 11
   },
   {
+    "race_id": "202509020710",
+    "race_name": "丹波特別(2勝クラス)",
+    "date": "2025-04-19",
+    "track": "阪神",
+    "race_number": 10
+  },
+  {
+    "race_id": "202509020709",
+    "race_name": "吹田特別(2勝クラス)",
+    "date": "2025-04-19",
+    "track": "阪神",
+    "race_number": 9
+  },
+  {
+    "race_id": "202509020708",
+    "race_name": "４歳以上１勝クラス",
+    "date": "2025-04-19",
+    "track": "阪神",
+    "race_number": 8
+  },
+  {
+    "race_id": "202509020707",
+    "race_name": "４歳以上１勝クラス",
+    "date": "2025-04-19",
+    "track": "阪神",
+    "race_number": 7
+  },
+  {
+    "race_id": "202509020706",
+    "race_name": "３歳１勝クラス",
+    "date": "2025-04-19",
+    "track": "阪神",
+    "race_number": 6
+  },
+  {
+    "race_id": "202509020705",
+    "race_name": "３歳１勝クラス",
+    "date": "2025-04-19",
+    "track": "阪神",
+    "race_number": 5
+  },
+  {
+    "race_id": "202509020704",
+    "race_name": "３歳未勝利",
+    "date": "2025-04-19",
+    "track": "阪神",
+    "race_number": 4
+  },
+  {
+    "race_id": "202509020703",
+    "race_name": "３歳未勝利",
+    "date": "2025-04-19",
+    "track": "阪神",
+    "race_number": 3
+  },
+  {
+    "race_id": "202509020702",
+    "race_name": "３歳未勝利",
+    "date": "2025-04-19",
+    "track": "阪神",
+    "race_number": 2
+  },
+  {
+    "race_id": "202509020701",
+    "race_name": "３歳未勝利",
+    "date": "2025-04-19",
+    "track": "阪神",
+    "race_number": 1
+  },
+  {
+    "race_id": "202506030712",
+    "race_name": "葛飾特別(2勝クラス)",
+    "date": "2025-04-19",
+    "track": "中山",
+    "race_number": 12
+  },
+  {
+    "race_id": "202506030710",
+    "race_name": "下総ステークス(3勝クラス)",
+    "date": "2025-04-19",
+    "track": "中山",
+    "race_number": 10
+  },
+  {
+    "race_id": "202506030709",
+    "race_name": "袖ケ浦特別(2勝クラス)",
+    "date": "2025-04-19",
+    "track": "中山",
+    "race_number": 9
+  },
+  {
+    "race_id": "202506030708",
+    "race_name": "４歳以上１勝クラス",
+    "date": "2025-04-19",
+    "track": "中山",
+    "race_number": 8
+  },
+  {
+    "race_id": "202506030707",
+    "race_name": "４歳以上１勝クラス",
+    "date": "2025-04-19",
+    "track": "中山",
+    "race_number": 7
+  },
+  {
+    "race_id": "202506030706",
+    "race_name": "３歳１勝クラス",
+    "date": "2025-04-19",
+    "track": "中山",
+    "race_number": 6
+  },
+  {
+    "race_id": "202506030705",
+    "race_name": "３歳未勝利",
+    "date": "2025-04-19",
+    "track": "中山",
+    "race_number": 5
+  },
+  {
+    "race_id": "202506030704",
+    "race_name": "３歳未勝利",
+    "date": "2025-04-19",
+    "track": "中山",
+    "race_number": 4
+  },
+  {
+    "race_id": "202506030703",
+    "race_name": "３歳未勝利",
+    "date": "2025-04-19",
+    "track": "中山",
+    "race_number": 3
+  },
+  {
+    "race_id": "202506030702",
+    "race_name": "３歳未勝利",
+    "date": "2025-04-19",
+    "track": "中山",
+    "race_number": 2
+  },
+  {
+    "race_id": "202506030701",
+    "race_name": "３歳未勝利",
+    "date": "2025-04-19",
+    "track": "中山",
+    "race_number": 1
+  },
+  {
+    "race_id": "202503010312",
+    "race_name": "４歳以上１勝クラス",
+    "date": "2025-04-19",
+    "track": "福島",
+    "race_number": 12
+  },
+  {
+    "race_id": "202503010311",
+    "race_name": "ラジオ福島賞(2勝クラス)",
+    "date": "2025-04-19",
+    "track": "福島",
+    "race_number": 11
+  },
+  {
+    "race_id": "202503010310",
+    "race_name": "桑折特別(1勝クラス)",
+    "date": "2025-04-19",
+    "track": "福島",
+    "race_number": 10
+  },
+  {
+    "race_id": "202503010309",
+    "race_name": "ひめさゆり賞(1勝クラス)",
+    "date": "2025-04-19",
+    "track": "福島",
+    "race_number": 9
+  },
+  {
+    "race_id": "202503010308",
+    "race_name": "４歳以上１勝クラス",
+    "date": "2025-04-19",
+    "track": "福島",
+    "race_number": 8
+  },
+  {
+    "race_id": "202503010307",
+    "race_name": "４歳以上１勝クラス",
+    "date": "2025-04-19",
+    "track": "福島",
+    "race_number": 7
+  },
+  {
+    "race_id": "202503010306",
+    "race_name": "３歳未勝利",
+    "date": "2025-04-19",
+    "track": "福島",
+    "race_number": 6
+  },
+  {
+    "race_id": "202503010305",
+    "race_name": "３歳未勝利",
+    "date": "2025-04-19",
+    "track": "福島",
+    "race_number": 5
+  },
+  {
+    "race_id": "202503010304",
+    "race_name": "３歳未勝利",
+    "date": "2025-04-19",
+    "track": "福島",
+    "race_number": 4
+  },
+  {
+    "race_id": "202503010303",
+    "race_name": "３歳未勝利",
+    "date": "2025-04-19",
+    "track": "福島",
+    "race_number": 3
+  },
+  {
+    "race_id": "202503010302",
+    "race_name": "３歳未勝利",
+    "date": "2025-04-19",
+    "track": "福島",
+    "race_number": 2
+  },
+  {
+    "race_id": "202503010301",
+    "race_name": "３歳未勝利",
+    "date": "2025-04-19",
+    "track": "福島",
+    "race_number": 1
+  },
+  {
+    "race_id": "202509020612",
+    "race_name": "梅田Ｓ(3勝クラス)",
+    "date": "2025-04-13",
+    "track": "阪神",
+    "race_number": 12
+  },
+  {
     "race_id": "202509020611",
     "race_name": "桜花賞",
     "date": "2025-04-13",
     "track": "阪神",
     "race_number": 11
+  },
+  {
+    "race_id": "202509020610",
+    "race_name": "大阪-ハンブルクＣ(OP)",
+    "date": "2025-04-13",
+    "track": "阪神",
+    "race_number": 10
+  },
+  {
+    "race_id": "202509020609",
+    "race_name": "忘れな草賞(L)",
+    "date": "2025-04-13",
+    "track": "阪神",
+    "race_number": 9
+  },
+  {
+    "race_id": "202509020608",
+    "race_name": "天神橋特別(2勝クラス)",
+    "date": "2025-04-13",
+    "track": "阪神",
+    "race_number": 8
+  },
+  {
+    "race_id": "202509020607",
+    "race_name": "４歳以上２勝クラス",
+    "date": "2025-04-13",
+    "track": "阪神",
+    "race_number": 7
+  },
+  {
+    "race_id": "202509020606",
+    "race_name": "４歳以上１勝クラス",
+    "date": "2025-04-13",
+    "track": "阪神",
+    "race_number": 6
+  },
+  {
+    "race_id": "202509020605",
+    "race_name": "３歳１勝クラス",
+    "date": "2025-04-13",
+    "track": "阪神",
+    "race_number": 5
+  },
+  {
+    "race_id": "202509020604",
+    "race_name": "３歳未勝利",
+    "date": "2025-04-13",
+    "track": "阪神",
+    "race_number": 4
+  },
+  {
+    "race_id": "202509020603",
+    "race_name": "３歳未勝利",
+    "date": "2025-04-13",
+    "track": "阪神",
+    "race_number": 3
+  },
+  {
+    "race_id": "202509020602",
+    "race_name": "３歳未勝利",
+    "date": "2025-04-13",
+    "track": "阪神",
+    "race_number": 2
+  },
+  {
+    "race_id": "202509020601",
+    "race_name": "３歳未勝利",
+    "date": "2025-04-13",
+    "track": "阪神",
+    "race_number": 1
+  },
+  {
+    "race_id": "202506030612",
+    "race_name": "４歳以上１勝クラス",
+    "date": "2025-04-13",
+    "track": "中山",
+    "race_number": 12
+  },
+  {
+    "race_id": "202506030611",
+    "race_name": "春雷Ｓ(L)",
+    "date": "2025-04-13",
+    "track": "中山",
+    "race_number": 11
+  },
+  {
+    "race_id": "202506030610",
+    "race_name": "鹿野山特別(2勝クラス)",
+    "date": "2025-04-13",
+    "track": "中山",
+    "race_number": 10
+  },
+  {
+    "race_id": "202506030609",
+    "race_name": "印西特別(2勝クラス)",
+    "date": "2025-04-13",
+    "track": "中山",
+    "race_number": 9
+  },
+  {
+    "race_id": "202506030608",
+    "race_name": "３歳１勝クラス",
+    "date": "2025-04-13",
+    "track": "中山",
+    "race_number": 8
+  },
+  {
+    "race_id": "202506030607",
+    "race_name": "３歳１勝クラス",
+    "date": "2025-04-13",
+    "track": "中山",
+    "race_number": 7
+  },
+  {
+    "race_id": "202506030606",
+    "race_name": "３歳未勝利",
+    "date": "2025-04-13",
+    "track": "中山",
+    "race_number": 6
+  },
+  {
+    "race_id": "202506030605",
+    "race_name": "３歳未勝利",
+    "date": "2025-04-13",
+    "track": "中山",
+    "race_number": 5
+  },
+  {
+    "race_id": "202506030603",
+    "race_name": "３歳未勝利",
+    "date": "2025-04-13",
+    "track": "中山",
+    "race_number": 3
+  },
+  {
+    "race_id": "202506030602",
+    "race_name": "３歳未勝利",
+    "date": "2025-04-13",
+    "track": "中山",
+    "race_number": 2
+  },
+  {
+    "race_id": "202506030601",
+    "race_name": "３歳未勝利",
+    "date": "2025-04-13",
+    "track": "中山",
+    "race_number": 1
+  },
+  {
+    "race_id": "202503010212",
+    "race_name": "４歳以上１勝クラス",
+    "date": "2025-04-13",
+    "track": "福島",
+    "race_number": 12
+  },
+  {
+    "race_id": "202503010211",
+    "race_name": "福島民報杯(L)",
+    "date": "2025-04-13",
+    "track": "福島",
+    "race_number": 11
+  },
+  {
+    "race_id": "202503010210",
+    "race_name": "やまびこＳ(3勝クラス)",
+    "date": "2025-04-13",
+    "track": "福島",
+    "race_number": 10
+  },
+  {
+    "race_id": "202503010209",
+    "race_name": "花見山特別(2勝クラス)",
+    "date": "2025-04-13",
+    "track": "福島",
+    "race_number": 9
+  },
+  {
+    "race_id": "202503010208",
+    "race_name": "４歳以上１勝クラス",
+    "date": "2025-04-13",
+    "track": "福島",
+    "race_number": 8
+  },
+  {
+    "race_id": "202503010207",
+    "race_name": "４歳以上１勝クラス",
+    "date": "2025-04-13",
+    "track": "福島",
+    "race_number": 7
+  },
+  {
+    "race_id": "202503010206",
+    "race_name": "４歳以上１勝クラス",
+    "date": "2025-04-13",
+    "track": "福島",
+    "race_number": 6
+  },
+  {
+    "race_id": "202503010205",
+    "race_name": "３歳未勝利",
+    "date": "2025-04-13",
+    "track": "福島",
+    "race_number": 5
+  },
+  {
+    "race_id": "202503010204",
+    "race_name": "３歳未勝利",
+    "date": "2025-04-13",
+    "track": "福島",
+    "race_number": 4
+  },
+  {
+    "race_id": "202503010203",
+    "race_name": "３歳未勝利",
+    "date": "2025-04-13",
+    "track": "福島",
+    "race_number": 3
+  },
+  {
+    "race_id": "202503010202",
+    "race_name": "３歳未勝利",
+    "date": "2025-04-13",
+    "track": "福島",
+    "race_number": 2
+  },
+  {
+    "race_id": "202503010201",
+    "race_name": "３歳未勝利",
+    "date": "2025-04-13",
+    "track": "福島",
+    "race_number": 1
+  },
+  {
+    "race_id": "202509020512",
+    "race_name": "４歳以上２勝クラス",
+    "date": "2025-04-12",
+    "track": "阪神",
+    "race_number": 12
   },
   {
     "race_id": "202509020511",
@@ -2485,11 +3668,242 @@
     "race_number": 11
   },
   {
+    "race_id": "202509020510",
+    "race_name": "京橋Ｓ(3勝クラス)",
+    "date": "2025-04-12",
+    "track": "阪神",
+    "race_number": 10
+  },
+  {
+    "race_id": "202509020509",
+    "race_name": "明石特別(2勝クラス)",
+    "date": "2025-04-12",
+    "track": "阪神",
+    "race_number": 9
+  },
+  {
+    "race_id": "202509020508",
+    "race_name": "４歳以上１勝クラス",
+    "date": "2025-04-12",
+    "track": "阪神",
+    "race_number": 8
+  },
+  {
+    "race_id": "202509020507",
+    "race_name": "４歳以上１勝クラス",
+    "date": "2025-04-12",
+    "track": "阪神",
+    "race_number": 7
+  },
+  {
+    "race_id": "202509020506",
+    "race_name": "３歳１勝クラス",
+    "date": "2025-04-12",
+    "track": "阪神",
+    "race_number": 6
+  },
+  {
+    "race_id": "202509020505",
+    "race_name": "３歳１勝クラス",
+    "date": "2025-04-12",
+    "track": "阪神",
+    "race_number": 5
+  },
+  {
+    "race_id": "202509020504",
+    "race_name": "３歳未勝利",
+    "date": "2025-04-12",
+    "track": "阪神",
+    "race_number": 4
+  },
+  {
+    "race_id": "202509020503",
+    "race_name": "３歳未勝利",
+    "date": "2025-04-12",
+    "track": "阪神",
+    "race_number": 3
+  },
+  {
+    "race_id": "202509020502",
+    "race_name": "３歳未勝利",
+    "date": "2025-04-12",
+    "track": "阪神",
+    "race_number": 2
+  },
+  {
+    "race_id": "202509020501",
+    "race_name": "３歳未勝利",
+    "date": "2025-04-12",
+    "track": "阪神",
+    "race_number": 1
+  },
+  {
+    "race_id": "202506030512",
+    "race_name": "４歳以上２勝クラス",
+    "date": "2025-04-12",
+    "track": "中山",
+    "race_number": 12
+  },
+  {
     "race_id": "202506030511",
     "race_name": "ニュージーランドT",
     "date": "2025-04-12",
     "track": "中山",
     "race_number": 11
+  },
+  {
+    "race_id": "202506030510",
+    "race_name": "あけぼのＳ(3勝クラス)",
+    "date": "2025-04-12",
+    "track": "中山",
+    "race_number": 10
+  },
+  {
+    "race_id": "202506030509",
+    "race_name": "山藤賞(1勝クラス)",
+    "date": "2025-04-12",
+    "track": "中山",
+    "race_number": 9
+  },
+  {
+    "race_id": "202506030508",
+    "race_name": "４歳以上１勝クラス",
+    "date": "2025-04-12",
+    "track": "中山",
+    "race_number": 8
+  },
+  {
+    "race_id": "202506030507",
+    "race_name": "４歳以上１勝クラス",
+    "date": "2025-04-12",
+    "track": "中山",
+    "race_number": 7
+  },
+  {
+    "race_id": "202506030506",
+    "race_name": "３歳未勝利",
+    "date": "2025-04-12",
+    "track": "中山",
+    "race_number": 6
+  },
+  {
+    "race_id": "202506030505",
+    "race_name": "３歳未勝利",
+    "date": "2025-04-12",
+    "track": "中山",
+    "race_number": 5
+  },
+  {
+    "race_id": "202506030503",
+    "race_name": "３歳未勝利",
+    "date": "2025-04-12",
+    "track": "中山",
+    "race_number": 3
+  },
+  {
+    "race_id": "202506030502",
+    "race_name": "３歳未勝利",
+    "date": "2025-04-12",
+    "track": "中山",
+    "race_number": 2
+  },
+  {
+    "race_id": "202506030501",
+    "race_name": "３歳未勝利",
+    "date": "2025-04-12",
+    "track": "中山",
+    "race_number": 1
+  },
+  {
+    "race_id": "202503010112",
+    "race_name": "４歳以上１勝クラス",
+    "date": "2025-04-12",
+    "track": "福島",
+    "race_number": 12
+  },
+  {
+    "race_id": "202503010111",
+    "race_name": "吾妻小富士Ｓ(OP)",
+    "date": "2025-04-12",
+    "track": "福島",
+    "race_number": 11
+  },
+  {
+    "race_id": "202503010110",
+    "race_name": "喜多方特別(2勝クラス)",
+    "date": "2025-04-12",
+    "track": "福島",
+    "race_number": 10
+  },
+  {
+    "race_id": "202503010109",
+    "race_name": "浄土平特別(1勝クラス)",
+    "date": "2025-04-12",
+    "track": "福島",
+    "race_number": 9
+  },
+  {
+    "race_id": "202503010108",
+    "race_name": "４歳以上１勝クラス",
+    "date": "2025-04-12",
+    "track": "福島",
+    "race_number": 8
+  },
+  {
+    "race_id": "202503010107",
+    "race_name": "４歳以上１勝クラス",
+    "date": "2025-04-12",
+    "track": "福島",
+    "race_number": 7
+  },
+  {
+    "race_id": "202503010106",
+    "race_name": "３歳未勝利",
+    "date": "2025-04-12",
+    "track": "福島",
+    "race_number": 6
+  },
+  {
+    "race_id": "202503010105",
+    "race_name": "３歳未勝利",
+    "date": "2025-04-12",
+    "track": "福島",
+    "race_number": 5
+  },
+  {
+    "race_id": "202503010104",
+    "race_name": "３歳未勝利",
+    "date": "2025-04-12",
+    "track": "福島",
+    "race_number": 4
+  },
+  {
+    "race_id": "202503010103",
+    "race_name": "３歳未勝利",
+    "date": "2025-04-12",
+    "track": "福島",
+    "race_number": 3
+  },
+  {
+    "race_id": "202503010102",
+    "race_name": "３歳未勝利",
+    "date": "2025-04-12",
+    "track": "福島",
+    "race_number": 2
+  },
+  {
+    "race_id": "202503010101",
+    "race_name": "３歳未勝利",
+    "date": "2025-04-12",
+    "track": "福島",
+    "race_number": 1
+  },
+  {
+    "race_id": "202509020412",
+    "race_name": "陽春ステークス(3勝クラス)",
+    "date": "2025-04-06",
+    "track": "阪神",
+    "race_number": 12
   },
   {
     "race_id": "202509020411",
@@ -2499,6 +3913,160 @@
     "race_number": 11
   },
   {
+    "race_id": "202509020410",
+    "race_name": "夢洲ステークス(3勝クラス)",
+    "date": "2025-04-06",
+    "track": "阪神",
+    "race_number": 10
+  },
+  {
+    "race_id": "202509020409",
+    "race_name": "バイオレットＳ(OP)",
+    "date": "2025-04-06",
+    "track": "阪神",
+    "race_number": 9
+  },
+  {
+    "race_id": "202509020408",
+    "race_name": "４歳以上２勝クラス",
+    "date": "2025-04-06",
+    "track": "阪神",
+    "race_number": 8
+  },
+  {
+    "race_id": "202509020407",
+    "race_name": "４歳以上２勝クラス",
+    "date": "2025-04-06",
+    "track": "阪神",
+    "race_number": 7
+  },
+  {
+    "race_id": "202509020406",
+    "race_name": "４歳以上１勝クラス",
+    "date": "2025-04-06",
+    "track": "阪神",
+    "race_number": 6
+  },
+  {
+    "race_id": "202509020405",
+    "race_name": "３歳１勝クラス",
+    "date": "2025-04-06",
+    "track": "阪神",
+    "race_number": 5
+  },
+  {
+    "race_id": "202509020404",
+    "race_name": "３歳未勝利",
+    "date": "2025-04-06",
+    "track": "阪神",
+    "race_number": 4
+  },
+  {
+    "race_id": "202509020403",
+    "race_name": "３歳未勝利",
+    "date": "2025-04-06",
+    "track": "阪神",
+    "race_number": 3
+  },
+  {
+    "race_id": "202509020402",
+    "race_name": "３歳未勝利",
+    "date": "2025-04-06",
+    "track": "阪神",
+    "race_number": 2
+  },
+  {
+    "race_id": "202509020401",
+    "race_name": "３歳未勝利",
+    "date": "2025-04-06",
+    "track": "阪神",
+    "race_number": 1
+  },
+  {
+    "race_id": "202506030412",
+    "race_name": "４歳以上２勝クラス",
+    "date": "2025-04-06",
+    "track": "中山",
+    "race_number": 12
+  },
+  {
+    "race_id": "202506030411",
+    "race_name": "美浦ステークス(3勝クラス)",
+    "date": "2025-04-06",
+    "track": "中山",
+    "race_number": 11
+  },
+  {
+    "race_id": "202506030410",
+    "race_name": "アリエスステークス(3勝クラス)",
+    "date": "2025-04-06",
+    "track": "中山",
+    "race_number": 10
+  },
+  {
+    "race_id": "202506030409",
+    "race_name": "安房特別(2勝クラス)",
+    "date": "2025-04-06",
+    "track": "中山",
+    "race_number": 9
+  },
+  {
+    "race_id": "202506030408",
+    "race_name": "４歳以上１勝クラス",
+    "date": "2025-04-06",
+    "track": "中山",
+    "race_number": 8
+  },
+  {
+    "race_id": "202506030407",
+    "race_name": "３歳１勝クラス",
+    "date": "2025-04-06",
+    "track": "中山",
+    "race_number": 7
+  },
+  {
+    "race_id": "202506030406",
+    "race_name": "３歳１勝クラス",
+    "date": "2025-04-06",
+    "track": "中山",
+    "race_number": 6
+  },
+  {
+    "race_id": "202506030405",
+    "race_name": "３歳未勝利",
+    "date": "2025-04-06",
+    "track": "中山",
+    "race_number": 5
+  },
+  {
+    "race_id": "202506030403",
+    "race_name": "３歳未勝利",
+    "date": "2025-04-06",
+    "track": "中山",
+    "race_number": 3
+  },
+  {
+    "race_id": "202506030402",
+    "race_name": "３歳未勝利",
+    "date": "2025-04-06",
+    "track": "中山",
+    "race_number": 2
+  },
+  {
+    "race_id": "202506030401",
+    "race_name": "３歳未勝利",
+    "date": "2025-04-06",
+    "track": "中山",
+    "race_number": 1
+  },
+  {
+    "race_id": "202509020312",
+    "race_name": "４歳以上２勝クラス",
+    "date": "2025-04-05",
+    "track": "阪神",
+    "race_number": 12
+  },
+  {
     "race_id": "202509020311",
     "race_name": "チャーチルダウンズC",
     "date": "2025-04-05",
@@ -2506,11 +4074,151 @@
     "race_number": 11
   },
   {
+    "race_id": "202509020310",
+    "race_name": "ポラリスＳ(OP)",
+    "date": "2025-04-05",
+    "track": "阪神",
+    "race_number": 10
+  },
+  {
+    "race_id": "202509020309",
+    "race_name": "アザレア賞(1勝クラス)",
+    "date": "2025-04-05",
+    "track": "阪神",
+    "race_number": 9
+  },
+  {
+    "race_id": "202509020308",
+    "race_name": "４歳以上２勝クラス",
+    "date": "2025-04-05",
+    "track": "阪神",
+    "race_number": 8
+  },
+  {
+    "race_id": "202509020307",
+    "race_name": "４歳以上１勝クラス",
+    "date": "2025-04-05",
+    "track": "阪神",
+    "race_number": 7
+  },
+  {
+    "race_id": "202509020306",
+    "race_name": "４歳以上１勝クラス",
+    "date": "2025-04-05",
+    "track": "阪神",
+    "race_number": 6
+  },
+  {
+    "race_id": "202509020305",
+    "race_name": "３歳未勝利",
+    "date": "2025-04-05",
+    "track": "阪神",
+    "race_number": 5
+  },
+  {
+    "race_id": "202509020304",
+    "race_name": "３歳未勝利",
+    "date": "2025-04-05",
+    "track": "阪神",
+    "race_number": 4
+  },
+  {
+    "race_id": "202509020303",
+    "race_name": "３歳未勝利",
+    "date": "2025-04-05",
+    "track": "阪神",
+    "race_number": 3
+  },
+  {
+    "race_id": "202509020302",
+    "race_name": "３歳未勝利",
+    "date": "2025-04-05",
+    "track": "阪神",
+    "race_number": 2
+  },
+  {
+    "race_id": "202509020301",
+    "race_name": "３歳未勝利",
+    "date": "2025-04-05",
+    "track": "阪神",
+    "race_number": 1
+  },
+  {
+    "race_id": "202506030312",
+    "race_name": "４歳以上１勝クラス",
+    "date": "2025-04-05",
+    "track": "中山",
+    "race_number": 12
+  },
+  {
     "race_id": "202506030311",
     "race_name": "ダービー卿チャレンジT",
     "date": "2025-04-05",
     "track": "中山",
     "race_number": 11
+  },
+  {
+    "race_id": "202506030310",
+    "race_name": "千葉日報杯(2勝クラス)",
+    "date": "2025-04-05",
+    "track": "中山",
+    "race_number": 10
+  },
+  {
+    "race_id": "202506030309",
+    "race_name": "山吹賞(1勝クラス)",
+    "date": "2025-04-05",
+    "track": "中山",
+    "race_number": 9
+  },
+  {
+    "race_id": "202506030308",
+    "race_name": "４歳以上２勝クラス",
+    "date": "2025-04-05",
+    "track": "中山",
+    "race_number": 8
+  },
+  {
+    "race_id": "202506030307",
+    "race_name": "４歳以上１勝クラス",
+    "date": "2025-04-05",
+    "track": "中山",
+    "race_number": 7
+  },
+  {
+    "race_id": "202506030306",
+    "race_name": "３歳未勝利",
+    "date": "2025-04-05",
+    "track": "中山",
+    "race_number": 6
+  },
+  {
+    "race_id": "202506030305",
+    "race_name": "３歳未勝利",
+    "date": "2025-04-05",
+    "track": "中山",
+    "race_number": 5
+  },
+  {
+    "race_id": "202506030303",
+    "race_name": "３歳未勝利",
+    "date": "2025-04-05",
+    "track": "中山",
+    "race_number": 3
+  },
+  {
+    "race_id": "202506030302",
+    "race_name": "３歳未勝利",
+    "date": "2025-04-05",
+    "track": "中山",
+    "race_number": 2
+  },
+  {
+    "race_id": "202506030301",
+    "race_name": "３歳未勝利",
+    "date": "2025-04-05",
+    "track": "中山",
+    "race_number": 1
   },
   {
     "race_id": "202509020212",
