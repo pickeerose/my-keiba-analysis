@@ -1,0 +1,268 @@
+{
+  "race_id": "202606050511",
+  "race_name": "ターコイズステークス",
+  "date": "2026-12-19",
+  "track": "中山",
+  "race_number": 11,
+  "course": "芝1600m",
+  "grade": "G3",
+  "post_time": "15:45",
+  "source": "https://race.netkeiba.com/race/shutuba.html?race_id=202606050511",
+  "fetched_at": "2026-12-18T18:44:41+09:00",
+  "fetched_via": "browser.open text 2026-12-18 (netkeiba direct 403)",
+  "odds_note": "金曜18時時点で出馬表ページに人気・オッズ数値なし（確定オッズはレース当日）",
+  "runners": [
+    {
+      "bracket": 1,
+      "number": 1,
+      "name": "ミアネーロ",
+      "burden": 55.0,
+      "jockey": "T.マーカンド",
+      "win_odds": null,
+      "popularity": null,
+      "jockey_course": {
+        "rides": 8,
+        "wins": 4,
+        "win_rate": 0.5,
+        "show_rate": 0.625,
+        "source": "JRA公式2026年当該場リーディング(2026-12-06時点、通算ではない)"
+      },
+      "agyo": "A"
+    },
+    {
+      "bracket": 1,
+      "number": 2,
+      "name": "エリカエクスプレス",
+      "burden": 56.0,
+      "jockey": "武豊",
+      "win_odds": null,
+      "popularity": null,
+      "jockey_course": {
+        "rides": 26,
+        "wins": 3,
+        "win_rate": 0.115,
+        "show_rate": 0.231,
+        "source": "JRA公式2026年当該場リーディング(2026-12-06時点、通算ではない)"
+      }
+    },
+    {
+      "bracket": 2,
+      "number": 3,
+      "name": "ワイドラトゥール",
+      "burden": 55.0,
+      "jockey": "荻野極",
+      "win_odds": null,
+      "popularity": null,
+      "jockey_course": {
+        "rides": 137,
+        "wins": 15,
+        "win_rate": 0.109,
+        "show_rate": 0.299,
+        "source": "JRA公式2026年当該場リーディング(2026-12-06時点、通算ではない)"
+      }
+    },
+    {
+      "bracket": 2,
+      "number": 4,
+      "name": "タイセイボーグ",
+      "burden": 54.0,
+      "jockey": "西村淳也",
+      "win_odds": null,
+      "popularity": null,
+      "jockey_course": {
+        "rides": 40,
+        "wins": 7,
+        "win_rate": 0.175,
+        "show_rate": 0.4,
+        "source": "JRA公式2026年当該場リーディング(2026-12-06時点、通算ではない)"
+      },
+      "agyo": "A"
+    },
+    {
+      "bracket": 3,
+      "number": 5,
+      "name": "ランフォーヴァウ",
+      "burden": 54.0,
+      "jockey": "石川裕紀人",
+      "win_odds": null,
+      "popularity": null,
+      "jockey_course": {
+        "rides": 70,
+        "wins": 6,
+        "win_rate": 0.086,
+        "show_rate": 0.214,
+        "source": "JRA公式2026年当該場リーディング(2026-12-06時点、通算ではない)"
+      },
+      "agyo": "A"
+    },
+    {
+      "bracket": 3,
+      "number": 6,
+      "name": "リラボニート",
+      "burden": 54.0,
+      "jockey": "丹内祐次",
+      "win_odds": null,
+      "popularity": null,
+      "jockey_course": {
+        "rides": 215,
+        "wins": 19,
+        "win_rate": 0.088,
+        "show_rate": 0.256,
+        "source": "JRA公式2026年当該場リーディング(2026-12-06時点、通算ではない)"
+      },
+      "agyo": "S"
+    },
+    {
+      "bracket": 4,
+      "number": 7,
+      "name": "サキドリトッケン",
+      "burden": 51.0,
+      "jockey": "永野猛蔵",
+      "win_odds": null,
+      "popularity": null
+    },
+    {
+      "bracket": 4,
+      "number": 8,
+      "name": "セフィロ",
+      "burden": 55.0,
+      "jockey": "三浦皇成",
+      "win_odds": null,
+      "popularity": null,
+      "jockey_course": {
+        "rides": 159,
+        "wins": 19,
+        "win_rate": 0.119,
+        "show_rate": 0.283,
+        "source": "JRA公式2026年当該場リーディング(2026-12-06時点、通算ではない)"
+      },
+      "agyo": "A"
+    },
+    {
+      "bracket": 5,
+      "number": 9,
+      "name": "ナムラコスモス",
+      "burden": 53.0,
+      "jockey": "田口貫太",
+      "win_odds": null,
+      "popularity": null,
+      "agyo": "A"
+    },
+    {
+      "bracket": 5,
+      "number": 10,
+      "name": "マピュース",
+      "burden": 55.0,
+      "jockey": "戸崎圭太",
+      "win_odds": null,
+      "popularity": null,
+      "jockey_course": {
+        "rides": 181,
+        "wins": 28,
+        "win_rate": 0.155,
+        "show_rate": 0.459,
+        "source": "JRA公式2026年当該場リーディング(2026-12-06時点、通算ではない)"
+      }
+    },
+    {
+      "bracket": 6,
+      "number": 11,
+      "name": "ウイントワイライト",
+      "burden": 53.0,
+      "jockey": "横山典弘",
+      "win_odds": null,
+      "popularity": null,
+      "jockey_course": {
+        "rides": 42,
+        "wins": 5,
+        "win_rate": 0.119,
+        "show_rate": 0.31,
+        "source": "JRA公式2026年当該場リーディング(2026-12-06時点、通算ではない)"
+      }
+    },
+    {
+      "bracket": 6,
+      "number": 12,
+      "name": "ジョイフルニュース",
+      "burden": 55.0,
+      "jockey": "C.ルメール",
+      "win_odds": null,
+      "popularity": null,
+      "jockey_course": {
+        "rides": 154,
+        "wins": 42,
+        "win_rate": 0.273,
+        "show_rate": 0.649,
+        "source": "JRA公式2026年当該場リーディング(2026-12-06時点、通算ではない)"
+      },
+      "agyo": "A"
+    },
+    {
+      "bracket": 7,
+      "number": 13,
+      "name": "ドロップオブライト",
+      "burden": 56.5,
+      "jockey": "岩田康誠",
+      "win_odds": null,
+      "popularity": null,
+      "jockey_course": {
+        "rides": 139,
+        "wins": 11,
+        "win_rate": 0.079,
+        "show_rate": 0.302,
+        "source": "JRA公式2026年当該場リーディング(2026-12-06時点、通算ではない)"
+      },
+      "agyo": "A"
+    },
+    {
+      "bracket": 7,
+      "number": 14,
+      "name": "マスターソアラ",
+      "burden": 54.0,
+      "jockey": "大野拓弥",
+      "win_odds": null,
+      "popularity": null,
+      "jockey_course": {
+        "rides": 161,
+        "wins": 8,
+        "win_rate": 0.05,
+        "show_rate": 0.193,
+        "source": "JRA公式2026年当該場リーディング(2026-12-06時点、通算ではない)"
+      }
+    },
+    {
+      "bracket": 8,
+      "number": 15,
+      "name": "ワタシマツワ",
+      "burden": 53.0,
+      "jockey": "小林美駒",
+      "win_odds": null,
+      "popularity": null,
+      "jockey_course": {
+        "rides": 60,
+        "wins": 4,
+        "win_rate": 0.067,
+        "show_rate": 0.167,
+        "source": "JRA公式2026年当該場リーディング(2026-12-06時点、通算ではない)"
+      }
+    },
+    {
+      "bracket": 8,
+      "number": 16,
+      "name": "ルージュソリテール",
+      "burden": 54.0,
+      "jockey": "横山武史",
+      "win_odds": null,
+      "popularity": null,
+      "jockey_course": {
+        "rides": 228,
+        "wins": 35,
+        "win_rate": 0.154,
+        "show_rate": 0.408,
+        "source": "JRA公式2026年当該場リーディング(2026-12-06時点、通算ではない)"
+      },
+      "agyo": "S"
+    }
+  ],
+  "agyo_source": "agyo-keiba.com turquoises2026-oikiri (2026-12-17公開)（S/Aのみ出馬表JSONに反映、B/×はシートに記載）"
+}
