@@ -1,0 +1,120 @@
+{
+ "race_id": "202505020607",
+ "race_name": "４歳以上２勝クラス",
+ "date": "2025-05-11",
+ "track": "東京",
+ "race_number": 7,
+ "course": "芝2000m",
+ "weather": null,
+ "going": null,
+ "source": "https://race.netkeiba.com/race/result.html?race_id=202505020607",
+ "fetched_at": "2026-12-17T22:37:32+09:00",
+ "fetched_via": "netkeiba result+shutuba text fetch (browser.open)",
+ "grade": null,
+ "corner_passing": {
+  "2コーナー": [
+   5,
+   1,
+   2,
+   4,
+   3
+  ],
+  "3コーナー": [
+   5,
+   1,
+   4,
+   2,
+   3
+  ],
+  "4コーナー": [
+   5,
+   1,
+   4,
+   3,
+   2
+  ]
+ },
+ "final_corner": "4コーナー",
+ "runners": [
+  {
+   "rank": 1,
+   "status": null,
+   "bracket": 1,
+   "number": 1,
+   "name": "シンハナーダ",
+   "sex_age": "牡4",
+   "burden": 58.0,
+   "jockey": "ルメー",
+   "time": "2:01.3",
+   "margin": null,
+   "popularity": 1,
+   "win_odds": 1.2,
+   "last3f": 33.3,
+   "final_corner_pos": 2
+  },
+  {
+   "rank": 2,
+   "status": null,
+   "bracket": 5,
+   "number": 5,
+   "name": "マイネルトルファン",
+   "sex_age": "牡6",
+   "burden": 58.0,
+   "jockey": "柴田大",
+   "time": "2:01.6",
+   "margin": "1.3/4",
+   "popularity": 4,
+   "win_odds": 21.1,
+   "last3f": 33.7,
+   "final_corner_pos": 1
+  },
+  {
+   "rank": 3,
+   "status": null,
+   "bracket": 4,
+   "number": 4,
+   "name": "ピンキープロミス",
+   "sex_age": "牡5",
+   "burden": 58.0,
+   "jockey": "木幡巧",
+   "time": "2:02.0",
+   "margin": "2.1/2",
+   "popularity": 3,
+   "win_odds": 8.3,
+   "last3f": 33.9,
+   "final_corner_pos": 3
+  },
+  {
+   "rank": 4,
+   "status": null,
+   "bracket": 3,
+   "number": 3,
+   "name": "アヴニールドブリエ",
+   "sex_age": "牡5",
+   "burden": 58.0,
+   "jockey": "横山武",
+   "time": "2:03.0",
+   "margin": "6",
+   "popularity": 2,
+   "win_odds": 3.4,
+   "last3f": 34.9,
+   "final_corner_pos": 4
+  },
+  {
+   "rank": 5,
+   "status": null,
+   "bracket": 2,
+   "number": 2,
+   "name": "コロンドール",
+   "sex_age": "セ8",
+   "burden": 58.0,
+   "jockey": "大野",
+   "time": "2:04.9",
+   "margin": "大",
+   "popularity": 5,
+   "win_odds": 66.8,
+   "last3f": 36.3,
+   "final_corner_pos": 5
+  }
+ ]
+}
