@@ -1,0 +1,113 @@
+{
+ "race_id": "202504020406",
+ "race_name": "月岡温泉特別(2勝クラス)",
+ "date": "2025-08-03",
+ "track": "新潟",
+ "race_number": 6,
+ "course": "芝2000m",
+ "weather": null,
+ "going": null,
+ "source": "https://race.netkeiba.com/race/result.html?race_id=202504020406",
+ "fetched_at": "2026-12-18T18:33:44+09:00",
+ "fetched_via": "netkeiba result+shutuba text fetch (browser.open)",
+ "grade": null,
+ "corner_passing": {
+  "3コーナー": [
+   4,
+   2,
+   1,
+   5,
+   3
+  ],
+  "4コーナー": [
+   4,
+   2,
+   1,
+   5,
+   3
+  ]
+ },
+ "final_corner": "4コーナー",
+ "runners": [
+  {
+   "rank": 1,
+   "status": null,
+   "bracket": 1,
+   "number": 1,
+   "name": "サダムオプシス",
+   "sex_age": "牡4",
+   "burden": 58.0,
+   "jockey": "藤懸",
+   "time": "2:01.1",
+   "margin": null,
+   "popularity": 1,
+   "win_odds": 2.0,
+   "last3f": 32.8,
+   "final_corner_pos": 3
+  },
+  {
+   "rank": 2,
+   "status": null,
+   "bracket": 4,
+   "number": 4,
+   "name": "フナデ",
+   "sex_age": "牡4",
+   "burden": 58.0,
+   "jockey": "津村",
+   "time": "2:01.1",
+   "margin": "クビ",
+   "popularity": 3,
+   "win_odds": 4.9,
+   "last3f": 33.0,
+   "final_corner_pos": 1
+  },
+  {
+   "rank": 3,
+   "status": null,
+   "bracket": 3,
+   "number": 3,
+   "name": "ナイトスラッガー",
+   "sex_age": "牡4",
+   "burden": 58.0,
+   "jockey": "戸崎圭",
+   "time": "2:01.2",
+   "margin": "クビ",
+   "popularity": 2,
+   "win_odds": 2.0,
+   "last3f": 32.7,
+   "final_corner_pos": 5
+  },
+  {
+   "rank": 4,
+   "status": null,
+   "bracket": 5,
+   "number": 5,
+   "name": "カフェアローロ",
+   "sex_age": "牝4",
+   "burden": 56.0,
+   "jockey": "菅原明",
+   "time": "2:01.5",
+   "margin": "2",
+   "popularity": 5,
+   "win_odds": 29.6,
+   "last3f": 33.1,
+   "final_corner_pos": 4
+  },
+  {
+   "rank": 5,
+   "status": null,
+   "bracket": 2,
+   "number": 2,
+   "name": "マーシャルポイント",
+   "sex_age": "セ4",
+   "burden": 58.0,
+   "jockey": "杉原",
+   "time": "2:01.9",
+   "margin": "2",
+   "popularity": 4,
+   "win_odds": 24.2,
+   "last3f": 33.6,
+   "final_corner_pos": 2
+  }
+ ]
+}
