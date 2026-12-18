@@ -1,0 +1,113 @@
+{
+ "race_id": "202509040208",
+ "race_name": "武田尾特別(2勝クラス)",
+ "date": "2025-09-07",
+ "track": "阪神",
+ "race_number": 8,
+ "course": "芝1800m",
+ "weather": null,
+ "going": null,
+ "source": "https://race.netkeiba.com/race/result.html?race_id=202509040208",
+ "fetched_at": "2026-12-18T22:07:49+09:00",
+ "fetched_via": "netkeiba result+shutuba text fetch (browser.open)",
+ "grade": null,
+ "corner_passing": {
+  "3コーナー": [
+   1,
+   3,
+   2,
+   4,
+   5
+  ],
+  "4コーナー": [
+   1,
+   3,
+   4,
+   2,
+   5
+  ]
+ },
+ "final_corner": "4コーナー",
+ "runners": [
+  {
+   "rank": 1,
+   "status": null,
+   "bracket": 3,
+   "number": 3,
+   "name": "インヴォーグ",
+   "sex_age": "牝3",
+   "burden": 53.0,
+   "jockey": "坂井",
+   "time": "1:45.6",
+   "margin": null,
+   "popularity": 2,
+   "win_odds": 2.2,
+   "last3f": 33.7,
+   "final_corner_pos": 2
+  },
+  {
+   "rank": 2,
+   "status": null,
+   "bracket": 4,
+   "number": 4,
+   "name": "ナイトスラッガー",
+   "sex_age": "牡4",
+   "burden": 58.0,
+   "jockey": "川田",
+   "time": "1:45.9",
+   "margin": "2",
+   "popularity": 1,
+   "win_odds": 1.6,
+   "last3f": 33.8,
+   "final_corner_pos": 3
+  },
+  {
+   "rank": 3,
+   "status": null,
+   "bracket": 1,
+   "number": 1,
+   "name": "レッドベルアーム",
+   "sex_age": "牡6",
+   "burden": 58.0,
+   "jockey": "酒井",
+   "time": "1:46.1",
+   "margin": "1.1/4",
+   "popularity": 3,
+   "win_odds": 9.2,
+   "last3f": 34.4,
+   "final_corner_pos": 1
+  },
+  {
+   "rank": 4,
+   "status": null,
+   "bracket": 5,
+   "number": 5,
+   "name": "ムガ",
+   "sex_age": "牝6",
+   "burden": 56.0,
+   "jockey": "団野",
+   "time": "1:46.4",
+   "margin": "1.1/2",
+   "popularity": 4,
+   "win_odds": 18.0,
+   "last3f": 34.1,
+   "final_corner_pos": 5
+  },
+  {
+   "rank": 5,
+   "status": null,
+   "bracket": 2,
+   "number": 2,
+   "name": "ユメハハテシナク",
+   "sex_age": "牡5",
+   "burden": 58.0,
+   "jockey": "高杉",
+   "time": "1:46.5",
+   "margin": "1/2",
+   "popularity": 5,
+   "win_odds": 21.0,
+   "last3f": 34.4,
+   "final_corner_pos": 4
+  }
+ ]
+}
