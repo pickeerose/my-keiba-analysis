@@ -1,0 +1,127 @@
+{
+ "race_id": "202510020301",
+ "race_name": "２歳未勝利",
+ "date": "2025-07-05",
+ "track": "小倉",
+ "race_number": 1,
+ "course": "芝1800m",
+ "weather": null,
+ "going": null,
+ "source": "https://race.netkeiba.com/race/result.html?race_id=202510020301",
+ "fetched_at": "2026-12-18T15:03:24+09:00",
+ "fetched_via": "netkeiba result+shutuba text fetch (browser.open)",
+ "grade": null,
+ "corner_passing": {
+  "1コーナー": [
+   5,
+   3,
+   1,
+   4,
+   2
+  ],
+  "2コーナー": [
+   5,
+   3,
+   1,
+   4,
+   2
+  ],
+  "3コーナー": [
+   5,
+   3,
+   1,
+   4,
+   2
+  ],
+  "4コーナー": [
+   5,
+   3,
+   1,
+   4,
+   2
+  ]
+ },
+ "final_corner": "4コーナー",
+ "runners": [
+  {
+   "rank": 1,
+   "status": null,
+   "bracket": 3,
+   "number": 3,
+   "name": "アスクエジンバラ",
+   "sex_age": "牡2",
+   "burden": 55.0,
+   "jockey": "川田",
+   "time": "1:53.2",
+   "margin": null,
+   "popularity": 1,
+   "win_odds": 1.1,
+   "last3f": 35.0,
+   "final_corner_pos": 2
+  },
+  {
+   "rank": 2,
+   "status": null,
+   "bracket": 1,
+   "number": 1,
+   "name": "リヒトミューレ",
+   "sex_age": "牡2",
+   "burden": 55.0,
+   "jockey": "幸",
+   "time": "1:53.8",
+   "margin": "3.1/2",
+   "popularity": 2,
+   "win_odds": 12.1,
+   "last3f": 35.4,
+   "final_corner_pos": 3
+  },
+  {
+   "rank": 3,
+   "status": null,
+   "bracket": 4,
+   "number": 4,
+   "name": "アクティングエリア",
+   "sex_age": "牝2",
+   "burden": 55.0,
+   "jockey": "菱田",
+   "time": "1:54.0",
+   "margin": "1.1/4",
+   "popularity": 3,
+   "win_odds": 23.3,
+   "last3f": 35.6,
+   "final_corner_pos": 4
+  },
+  {
+   "rank": 4,
+   "status": null,
+   "bracket": 5,
+   "number": 5,
+   "name": "シーキングザバース",
+   "sex_age": "牝2",
+   "burden": 53.0,
+   "jockey": "永島",
+   "time": "1:54.0",
+   "margin": "クビ",
+   "popularity": 4,
+   "win_odds": 77.3,
+   "last3f": 36.0,
+   "final_corner_pos": 1
+  },
+  {
+   "rank": 5,
+   "status": null,
+   "bracket": 2,
+   "number": 2,
+   "name": "テーオールーラー",
+   "sex_age": "牡2",
+   "burden": 54.0,
+   "jockey": "吉村",
+   "time": "1:54.7",
+   "margin": "4",
+   "popularity": 5,
+   "win_odds": 80.2,
+   "last3f": 35.9,
+   "final_corner_pos": 5
+  }
+ ]
+}
