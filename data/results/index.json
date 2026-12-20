@@ -539,11 +539,116 @@
     "race_number": 11
   },
   {
+    "race_id": "202607030412",
+    "race_name": "３歳以上１勝クラス",
+    "date": "2026-08-30",
+    "track": "中京",
+    "race_number": 12
+  },
+  {
+    "race_id": "202607030411",
+    "race_name": "３歳未勝利",
+    "date": "2026-08-30",
+    "track": "中京",
+    "race_number": 11
+  },
+  {
+    "race_id": "202607030410",
+    "race_name": "３歳以上１勝クラス",
+    "date": "2026-08-30",
+    "track": "中京",
+    "race_number": 10
+  },
+  {
+    "race_id": "202607030409",
+    "race_name": "３歳未勝利",
+    "date": "2026-08-30",
+    "track": "中京",
+    "race_number": 9
+  },
+  {
+    "race_id": "202607030408",
+    "race_name": "熊野特別(2勝クラス)",
+    "date": "2026-08-30",
+    "track": "中京",
+    "race_number": 8
+  },
+  {
     "race_id": "202607030407",
     "race_name": "中京２歳Ｓ",
     "date": "2026-08-30",
     "track": "中京",
     "race_number": 7
+  },
+  {
+    "race_id": "202607030406",
+    "race_name": "白川郷Ｓ(3勝クラス)",
+    "date": "2026-08-30",
+    "track": "中京",
+    "race_number": 6
+  },
+  {
+    "race_id": "202607030405",
+    "race_name": "３歳以上１勝クラス",
+    "date": "2026-08-30",
+    "track": "中京",
+    "race_number": 5
+  },
+  {
+    "race_id": "202607030404",
+    "race_name": "３歳未勝利",
+    "date": "2026-08-30",
+    "track": "中京",
+    "race_number": 4
+  },
+  {
+    "race_id": "202607030403",
+    "race_name": "２歳新馬",
+    "date": "2026-08-30",
+    "track": "中京",
+    "race_number": 3
+  },
+  {
+    "race_id": "202607030402",
+    "race_name": "２歳新馬",
+    "date": "2026-08-30",
+    "track": "中京",
+    "race_number": 2
+  },
+  {
+    "race_id": "202607030401",
+    "race_name": "２歳未勝利",
+    "date": "2026-08-30",
+    "track": "中京",
+    "race_number": 1
+  },
+  {
+    "race_id": "202604030412",
+    "race_name": "３歳以上１勝クラス",
+    "date": "2026-08-30",
+    "track": "新潟",
+    "race_number": 12
+  },
+  {
+    "race_id": "202604030411",
+    "race_name": "３歳以上１勝クラス",
+    "date": "2026-08-30",
+    "track": "新潟",
+    "race_number": 11
+  },
+  {
+    "race_id": "202604030410",
+    "race_name": "３歳未勝利",
+    "date": "2026-08-30",
+    "track": "新潟",
+    "race_number": 10
+  },
+  {
+    "race_id": "202604030409",
+    "race_name": "閃光特別(2勝クラス)",
+    "date": "2026-08-30",
+    "track": "新潟",
+    "race_number": 9
   },
   {
     "race_id": "202604030408",
@@ -553,11 +658,249 @@
     "race_number": 8
   },
   {
+    "race_id": "202604030407",
+    "race_name": "日本海Ｓ(3勝クラス)",
+    "date": "2026-08-30",
+    "track": "新潟",
+    "race_number": 7
+  },
+  {
+    "race_id": "202604030406",
+    "race_name": "両津湾特別(2勝クラス)",
+    "date": "2026-08-30",
+    "track": "新潟",
+    "race_number": 6
+  },
+  {
+    "race_id": "202604030405",
+    "race_name": "３歳未勝利",
+    "date": "2026-08-30",
+    "track": "新潟",
+    "race_number": 5
+  },
+  {
+    "race_id": "202604030404",
+    "race_name": "２歳新馬",
+    "date": "2026-08-30",
+    "track": "新潟",
+    "race_number": 4
+  },
+  {
+    "race_id": "202604030403",
+    "race_name": "２歳未勝利",
+    "date": "2026-08-30",
+    "track": "新潟",
+    "race_number": 3
+  },
+  {
+    "race_id": "202604030402",
+    "race_name": "２歳新馬",
+    "date": "2026-08-30",
+    "track": "新潟",
+    "race_number": 2
+  },
+  {
     "race_id": "202604030401",
     "race_name": "３歳以上障害未勝利",
     "date": "2026-08-30",
     "track": "新潟",
     "race_number": 1
+  },
+  {
+    "race_id": "202601020412",
+    "race_name": "北辰特別（1勝クラス）",
+    "date": "2026-08-30",
+    "track": "札幌",
+    "race_number": 12
+  },
+  {
+    "race_id": "202601020411",
+    "race_name": "日高Ｓ（3勝クラス）",
+    "date": "2026-08-30",
+    "track": "札幌",
+    "race_number": 11
+  },
+  {
+    "race_id": "202601020410",
+    "race_name": "ＨＢＣ賞（2勝クラス）",
+    "date": "2026-08-30",
+    "track": "札幌",
+    "race_number": 10
+  },
+  {
+    "race_id": "202601020409",
+    "race_name": "３歳以上１勝クラス",
+    "date": "2026-08-30",
+    "track": "札幌",
+    "race_number": 9
+  },
+  {
+    "race_id": "202601020408",
+    "race_name": "３歳以上１勝クラス",
+    "date": "2026-08-30",
+    "track": "札幌",
+    "race_number": 8
+  },
+  {
+    "race_id": "202601020407",
+    "race_name": "３歳以上１勝クラス",
+    "date": "2026-08-30",
+    "track": "札幌",
+    "race_number": 7
+  },
+  {
+    "race_id": "202601020406",
+    "race_name": "３歳以上１勝クラス",
+    "date": "2026-08-30",
+    "track": "札幌",
+    "race_number": 6
+  },
+  {
+    "race_id": "202601020405",
+    "race_name": "２歳新馬",
+    "date": "2026-08-30",
+    "track": "札幌",
+    "race_number": 5
+  },
+  {
+    "race_id": "202601020404",
+    "race_name": "３歳未勝利",
+    "date": "2026-08-30",
+    "track": "札幌",
+    "race_number": 4
+  },
+  {
+    "race_id": "202601020403",
+    "race_name": "３歳未勝利",
+    "date": "2026-08-30",
+    "track": "札幌",
+    "race_number": 3
+  },
+  {
+    "race_id": "202601020402",
+    "race_name": "２歳未勝利",
+    "date": "2026-08-30",
+    "track": "札幌",
+    "race_number": 2
+  },
+  {
+    "race_id": "202601020401",
+    "race_name": "３歳未勝利",
+    "date": "2026-08-30",
+    "track": "札幌",
+    "race_number": 1
+  },
+  {
+    "race_id": "202607030312",
+    "race_name": "３歳未勝利",
+    "date": "2026-08-29",
+    "track": "中京",
+    "race_number": 12
+  },
+  {
+    "race_id": "202607030311",
+    "race_name": "３歳以上１勝クラス",
+    "date": "2026-08-29",
+    "track": "中京",
+    "race_number": 11
+  },
+  {
+    "race_id": "202607030310",
+    "race_name": "３歳以上１勝クラス",
+    "date": "2026-08-29",
+    "track": "中京",
+    "race_number": 10
+  },
+  {
+    "race_id": "202607030309",
+    "race_name": "３歳以上１勝クラス",
+    "date": "2026-08-29",
+    "track": "中京",
+    "race_number": 9
+  },
+  {
+    "race_id": "202607030308",
+    "race_name": "桑名特別(2勝クラス)",
+    "date": "2026-08-29",
+    "track": "中京",
+    "race_number": 8
+  },
+  {
+    "race_id": "202607030307",
+    "race_name": "長篠ステークス(3勝クラス)",
+    "date": "2026-08-29",
+    "track": "中京",
+    "race_number": 7
+  },
+  {
+    "race_id": "202607030306",
+    "race_name": "清洲特別(2勝クラス)",
+    "date": "2026-08-29",
+    "track": "中京",
+    "race_number": 6
+  },
+  {
+    "race_id": "202607030305",
+    "race_name": "３歳未勝利",
+    "date": "2026-08-29",
+    "track": "中京",
+    "race_number": 5
+  },
+  {
+    "race_id": "202607030304",
+    "race_name": "３歳未勝利",
+    "date": "2026-08-29",
+    "track": "中京",
+    "race_number": 4
+  },
+  {
+    "race_id": "202607030303",
+    "race_name": "２歳新馬",
+    "date": "2026-08-29",
+    "track": "中京",
+    "race_number": 3
+  },
+  {
+    "race_id": "202607030302",
+    "race_name": "２歳未勝利",
+    "date": "2026-08-29",
+    "track": "中京",
+    "race_number": 2
+  },
+  {
+    "race_id": "202607030301",
+    "race_name": "２歳未勝利",
+    "date": "2026-08-29",
+    "track": "中京",
+    "race_number": 1
+  },
+  {
+    "race_id": "202604030312",
+    "race_name": "３歳未勝利",
+    "date": "2026-08-29",
+    "track": "新潟",
+    "race_number": 12
+  },
+  {
+    "race_id": "202604030311",
+    "race_name": "３歳未勝利",
+    "date": "2026-08-29",
+    "track": "新潟",
+    "race_number": 11
+  },
+  {
+    "race_id": "202604030310",
+    "race_name": "３歳以上１勝クラス",
+    "date": "2026-08-29",
+    "track": "新潟",
+    "race_number": 10
+  },
+  {
+    "race_id": "202604030309",
+    "race_name": "３歳以上１勝クラス",
+    "date": "2026-08-29",
+    "track": "新潟",
+    "race_number": 9
   },
   {
     "race_id": "202604030308",
@@ -567,11 +910,158 @@
     "race_number": 8
   },
   {
+    "race_id": "202604030307",
+    "race_name": "赤倉特別(2勝クラス)",
+    "date": "2026-08-29",
+    "track": "新潟",
+    "race_number": 7
+  },
+  {
+    "race_id": "202604030306",
+    "race_name": "新発田城特別(1勝クラス)",
+    "date": "2026-08-29",
+    "track": "新潟",
+    "race_number": 6
+  },
+  {
+    "race_id": "202604030305",
+    "race_name": "３歳未勝利",
+    "date": "2026-08-29",
+    "track": "新潟",
+    "race_number": 5
+  },
+  {
+    "race_id": "202604030304",
+    "race_name": "２歳新馬",
+    "date": "2026-08-29",
+    "track": "新潟",
+    "race_number": 4
+  },
+  {
+    "race_id": "202604030303",
+    "race_name": "２歳未勝利",
+    "date": "2026-08-29",
+    "track": "新潟",
+    "race_number": 3
+  },
+  {
+    "race_id": "202604030302",
+    "race_name": "３歳未勝利",
+    "date": "2026-08-29",
+    "track": "新潟",
+    "race_number": 2
+  },
+  {
+    "race_id": "202601020312",
+    "race_name": "千歳特別(2勝クラス)",
+    "date": "2026-08-29",
+    "track": "札幌",
+    "race_number": 12
+  },
+  {
+    "race_id": "202601020311",
+    "race_name": "札幌日刊スポーツ杯(2勝クラス)",
+    "date": "2026-08-29",
+    "track": "札幌",
+    "race_number": 11
+  },
+  {
+    "race_id": "202601020310",
+    "race_name": "すずらん賞(OP)",
+    "date": "2026-08-29",
+    "track": "札幌",
+    "race_number": 10
+  },
+  {
+    "race_id": "202601020309",
+    "race_name": "３歳以上１勝クラス",
+    "date": "2026-08-29",
+    "track": "札幌",
+    "race_number": 9
+  },
+  {
+    "race_id": "202601020308",
+    "race_name": "３歳以上１勝クラス",
+    "date": "2026-08-29",
+    "track": "札幌",
+    "race_number": 8
+  },
+  {
+    "race_id": "202601020307",
+    "race_name": "３歳以上１勝クラス",
+    "date": "2026-08-29",
+    "track": "札幌",
+    "race_number": 7
+  },
+  {
+    "race_id": "202601020306",
+    "race_name": "３歳未勝利",
+    "date": "2026-08-29",
+    "track": "札幌",
+    "race_number": 6
+  },
+  {
+    "race_id": "202601020305",
+    "race_name": "２歳新馬",
+    "date": "2026-08-29",
+    "track": "札幌",
+    "race_number": 5
+  },
+  {
+    "race_id": "202601020304",
+    "race_name": "３歳未勝利",
+    "date": "2026-08-29",
+    "track": "札幌",
+    "race_number": 4
+  },
+  {
+    "race_id": "202601020303",
+    "race_name": "２歳未勝利",
+    "date": "2026-08-29",
+    "track": "札幌",
+    "race_number": 3
+  },
+  {
     "race_id": "202601020302",
     "race_name": "２歳未勝利",
     "date": "2026-08-29",
     "track": "札幌",
     "race_number": 2
+  },
+  {
+    "race_id": "202601020301",
+    "race_name": "３歳未勝利",
+    "date": "2026-08-29",
+    "track": "札幌",
+    "race_number": 1
+  },
+  {
+    "race_id": "202607030212",
+    "race_name": "３歳未勝利",
+    "date": "2026-08-23",
+    "track": "中京",
+    "race_number": 12
+  },
+  {
+    "race_id": "202607030211",
+    "race_name": "３歳以上１勝クラス",
+    "date": "2026-08-23",
+    "track": "中京",
+    "race_number": 11
+  },
+  {
+    "race_id": "202607030210",
+    "race_name": "３歳未勝利",
+    "date": "2026-08-23",
+    "track": "中京",
+    "race_number": 10
+  },
+  {
+    "race_id": "202607030208",
+    "race_name": "豊川特別",
+    "date": "2026-08-23",
+    "track": "中京",
+    "race_number": 8
   },
   {
     "race_id": "202607030207",
@@ -581,11 +1071,137 @@
     "race_number": 7
   },
   {
+    "race_id": "202607030206",
+    "race_name": "有松特別",
+    "date": "2026-08-23",
+    "track": "中京",
+    "race_number": 6
+  },
+  {
+    "race_id": "202607030205",
+    "race_name": "３歳以上１勝クラス",
+    "date": "2026-08-23",
+    "track": "中京",
+    "race_number": 5
+  },
+  {
+    "race_id": "202607030204",
+    "race_name": "３歳未勝利",
+    "date": "2026-08-23",
+    "track": "中京",
+    "race_number": 4
+  },
+  {
+    "race_id": "202607030203",
+    "race_name": "２歳新馬",
+    "date": "2026-08-23",
+    "track": "中京",
+    "race_number": 3
+  },
+  {
+    "race_id": "202607030202",
+    "race_name": "２歳新馬",
+    "date": "2026-08-23",
+    "track": "中京",
+    "race_number": 2
+  },
+  {
+    "race_id": "202607030201",
+    "race_name": "２歳未勝利",
+    "date": "2026-08-23",
+    "track": "中京",
+    "race_number": 1
+  },
+  {
+    "race_id": "202604030212",
+    "race_name": "３歳未勝利",
+    "date": "2026-08-23",
+    "track": "新潟",
+    "race_number": 12
+  },
+  {
+    "race_id": "202604030211",
+    "race_name": "３歳以上１勝クラス",
+    "date": "2026-08-23",
+    "track": "新潟",
+    "race_number": 11
+  },
+  {
+    "race_id": "202604030210",
+    "race_name": "３歳以上１勝クラス",
+    "date": "2026-08-23",
+    "track": "新潟",
+    "race_number": 10
+  },
+  {
+    "race_id": "202604030209",
+    "race_name": "３歳以上１勝クラス",
+    "date": "2026-08-23",
+    "track": "新潟",
+    "race_number": 9
+  },
+  {
+    "race_id": "202604030208",
+    "race_name": "飯豊特別",
+    "date": "2026-08-23",
+    "track": "新潟",
+    "race_number": 8
+  },
+  {
     "race_id": "202604030207",
     "race_name": "新潟2歳S",
     "date": "2026-08-23",
     "track": "新潟",
     "race_number": 7
+  },
+  {
+    "race_id": "202604030206",
+    "race_name": "古町Ｓ",
+    "date": "2026-08-23",
+    "track": "新潟",
+    "race_number": 6
+  },
+  {
+    "race_id": "202604030205",
+    "race_name": "３歳未勝利",
+    "date": "2026-08-23",
+    "track": "新潟",
+    "race_number": 5
+  },
+  {
+    "race_id": "202604030204",
+    "race_name": "３歳未勝利",
+    "date": "2026-08-23",
+    "track": "新潟",
+    "race_number": 4
+  },
+  {
+    "race_id": "202604030203",
+    "race_name": "２歳新馬",
+    "date": "2026-08-23",
+    "track": "新潟",
+    "race_number": 3
+  },
+  {
+    "race_id": "202604030202",
+    "race_name": "２歳新馬",
+    "date": "2026-08-23",
+    "track": "新潟",
+    "race_number": 2
+  },
+  {
+    "race_id": "202604030201",
+    "race_name": "２歳未勝利",
+    "date": "2026-08-23",
+    "track": "新潟",
+    "race_number": 1
+  },
+  {
+    "race_id": "202601020212",
+    "race_name": "ＷＡＳＪ第４戦(2勝クラス)",
+    "date": "2026-08-23",
+    "track": "札幌",
+    "race_number": 12
   },
   {
     "race_id": "202601020211",
@@ -595,11 +1211,284 @@
     "race_number": 11
   },
   {
+    "race_id": "202601020210",
+    "race_name": "ＷＡＳＪ第３戦(2勝クラス)",
+    "date": "2026-08-23",
+    "track": "札幌",
+    "race_number": 10
+  },
+  {
+    "race_id": "202601020209",
+    "race_name": "ルスツ特別(1勝クラス)",
+    "date": "2026-08-23",
+    "track": "札幌",
+    "race_number": 9
+  },
+  {
+    "race_id": "202601020208",
+    "race_name": "３歳以上１勝クラス",
+    "date": "2026-08-23",
+    "track": "札幌",
+    "race_number": 8
+  },
+  {
+    "race_id": "202601020207",
+    "race_name": "３歳以上１勝クラス",
+    "date": "2026-08-23",
+    "track": "札幌",
+    "race_number": 7
+  },
+  {
+    "race_id": "202601020206",
+    "race_name": "３歳以上１勝クラス",
+    "date": "2026-08-23",
+    "track": "札幌",
+    "race_number": 6
+  },
+  {
+    "race_id": "202601020205",
+    "race_name": "２歳新馬",
+    "date": "2026-08-23",
+    "track": "札幌",
+    "race_number": 5
+  },
+  {
+    "race_id": "202601020204",
+    "race_name": "３歳未勝利",
+    "date": "2026-08-23",
+    "track": "札幌",
+    "race_number": 4
+  },
+  {
+    "race_id": "202601020203",
+    "race_name": "３歳未勝利",
+    "date": "2026-08-23",
+    "track": "札幌",
+    "race_number": 3
+  },
+  {
+    "race_id": "202601020202",
+    "race_name": "２歳未勝利",
+    "date": "2026-08-23",
+    "track": "札幌",
+    "race_number": 2
+  },
+  {
+    "race_id": "202601020201",
+    "race_name": "３歳未勝利",
+    "date": "2026-08-23",
+    "track": "札幌",
+    "race_number": 1
+  },
+  {
+    "race_id": "202607030112",
+    "race_name": "３歳未勝利",
+    "date": "2026-08-22",
+    "track": "中京",
+    "race_number": 12
+  },
+  {
+    "race_id": "202607030111",
+    "race_name": "３歳未勝利",
+    "date": "2026-08-22",
+    "track": "中京",
+    "race_number": 11
+  },
+  {
+    "race_id": "202607030110",
+    "race_name": "３歳以上１勝クラス",
+    "date": "2026-08-22",
+    "track": "中京",
+    "race_number": 10
+  },
+  {
+    "race_id": "202607030108",
+    "race_name": "瀬戸特別(1勝クラス)",
+    "date": "2026-08-22",
+    "track": "中京",
+    "race_number": 8
+  },
+  {
+    "race_id": "202607030107",
+    "race_name": "伊賀Ｓ(3勝クラス)",
+    "date": "2026-08-22",
+    "track": "中京",
+    "race_number": 7
+  },
+  {
+    "race_id": "202607030106",
+    "race_name": "大府特別(2勝クラス)",
+    "date": "2026-08-22",
+    "track": "中京",
+    "race_number": 6
+  },
+  {
+    "race_id": "202607030105",
+    "race_name": "３歳未勝利",
+    "date": "2026-08-22",
+    "track": "中京",
+    "race_number": 5
+  },
+  {
+    "race_id": "202607030104",
+    "race_name": "３歳未勝利",
+    "date": "2026-08-22",
+    "track": "中京",
+    "race_number": 4
+  },
+  {
+    "race_id": "202607030103",
+    "race_name": "３歳以上１勝クラス",
+    "date": "2026-08-22",
+    "track": "中京",
+    "race_number": 3
+  },
+  {
+    "race_id": "202607030102",
+    "race_name": "２歳新馬",
+    "date": "2026-08-22",
+    "track": "中京",
+    "race_number": 2
+  },
+  {
+    "race_id": "202607030101",
+    "race_name": "２歳未勝利",
+    "date": "2026-08-22",
+    "track": "中京",
+    "race_number": 1
+  },
+  {
+    "race_id": "202604030112",
+    "race_name": "３歳未勝利",
+    "date": "2026-08-22",
+    "track": "新潟",
+    "race_number": 12
+  },
+  {
+    "race_id": "202604030111",
+    "race_name": "３歳未勝利",
+    "date": "2026-08-22",
+    "track": "新潟",
+    "race_number": 11
+  },
+  {
+    "race_id": "202604030110",
+    "race_name": "３歳以上１勝クラス",
+    "date": "2026-08-22",
+    "track": "新潟",
+    "race_number": 10
+  },
+  {
+    "race_id": "202604030109",
+    "race_name": "３歳以上１勝クラス",
+    "date": "2026-08-22",
+    "track": "新潟",
+    "race_number": 9
+  },
+  {
+    "race_id": "202604030108",
+    "race_name": "岩室温泉特別(2勝クラス)",
+    "date": "2026-08-22",
+    "track": "新潟",
+    "race_number": 8
+  },
+  {
     "race_id": "202604030107",
     "race_name": "朱鷺Ｓ",
     "date": "2026-08-22",
     "track": "新潟",
     "race_number": 7
+  },
+  {
+    "race_id": "202604030106",
+    "race_name": "長岡Ｓ(3勝クラス)",
+    "date": "2026-08-22",
+    "track": "新潟",
+    "race_number": 6
+  },
+  {
+    "race_id": "202604030105",
+    "race_name": "３歳未勝利",
+    "date": "2026-08-22",
+    "track": "新潟",
+    "race_number": 5
+  },
+  {
+    "race_id": "202604030104",
+    "race_name": "３歳未勝利",
+    "date": "2026-08-22",
+    "track": "新潟",
+    "race_number": 4
+  },
+  {
+    "race_id": "202604030103",
+    "race_name": "２歳新馬",
+    "date": "2026-08-22",
+    "track": "新潟",
+    "race_number": 3
+  },
+  {
+    "race_id": "202604030102",
+    "race_name": "２歳未勝利",
+    "date": "2026-08-22",
+    "track": "新潟",
+    "race_number": 2
+  },
+  {
+    "race_id": "202604030101",
+    "race_name": "２歳未勝利",
+    "date": "2026-08-22",
+    "track": "新潟",
+    "race_number": 1
+  },
+  {
+    "race_id": "202601020112",
+    "race_name": "ニセコ特別(1勝クラス)",
+    "date": "2026-08-22",
+    "track": "札幌",
+    "race_number": 12
+  },
+  {
+    "race_id": "202601020111",
+    "race_name": "ＷＡＳＪ第２戦(3勝クラス)",
+    "date": "2026-08-22",
+    "track": "札幌",
+    "race_number": 11
+  },
+  {
+    "race_id": "202601020110",
+    "race_name": "ＷＡＳＪ第１戦(2勝クラス)",
+    "date": "2026-08-22",
+    "track": "札幌",
+    "race_number": 10
+  },
+  {
+    "race_id": "202601020109",
+    "race_name": "クローバー賞(OP)",
+    "date": "2026-08-22",
+    "track": "札幌",
+    "race_number": 9
+  },
+  {
+    "race_id": "202601020108",
+    "race_name": "３歳以上１勝クラス",
+    "date": "2026-08-22",
+    "track": "札幌",
+    "race_number": 8
+  },
+  {
+    "race_id": "202601020107",
+    "race_name": "３歳以上１勝クラス",
+    "date": "2026-08-22",
+    "track": "札幌",
+    "race_number": 7
+  },
+  {
+    "race_id": "202601020106",
+    "race_name": "３歳未勝利",
+    "date": "2026-08-22",
+    "track": "札幌",
+    "race_number": 6
   },
   {
     "race_id": "202601020105",
@@ -609,11 +1498,200 @@
     "race_number": 5
   },
   {
+    "race_id": "202601020104",
+    "race_name": "３歳未勝利",
+    "date": "2026-08-22",
+    "track": "札幌",
+    "race_number": 4
+  },
+  {
+    "race_id": "202601020103",
+    "race_name": "３歳未勝利",
+    "date": "2026-08-22",
+    "track": "札幌",
+    "race_number": 3
+  },
+  {
+    "race_id": "202601020102",
+    "race_name": "２歳未勝利",
+    "date": "2026-08-22",
+    "track": "札幌",
+    "race_number": 2
+  },
+  {
+    "race_id": "202601020101",
+    "race_name": "２歳未勝利",
+    "date": "2026-08-22",
+    "track": "札幌",
+    "race_number": 1
+  },
+  {
+    "race_id": "202607020812",
+    "race_name": "３歳未勝利",
+    "date": "2026-08-16",
+    "track": "中京",
+    "race_number": 12
+  },
+  {
+    "race_id": "202607020811",
+    "race_name": "３歳以上１勝クラス",
+    "date": "2026-08-16",
+    "track": "中京",
+    "race_number": 11
+  },
+  {
+    "race_id": "202607020810",
+    "race_name": "３歳以上１勝クラス",
+    "date": "2026-08-16",
+    "track": "中京",
+    "race_number": 10
+  },
+  {
+    "race_id": "202607020809",
+    "race_name": "３歳未勝利",
+    "date": "2026-08-16",
+    "track": "中京",
+    "race_number": 9
+  },
+  {
+    "race_id": "202607020808",
+    "race_name": "大垣特別(2勝クラス)",
+    "date": "2026-08-16",
+    "track": "中京",
+    "race_number": 8
+  },
+  {
     "race_id": "202607020807",
     "race_name": "中京記念",
     "date": "2026-08-16",
     "track": "中京",
     "race_number": 7
+  },
+  {
+    "race_id": "202607020806",
+    "race_name": "長久手特別(2勝クラス)",
+    "date": "2026-08-16",
+    "track": "中京",
+    "race_number": 6
+  },
+  {
+    "race_id": "202607020805",
+    "race_name": "３歳未勝利",
+    "date": "2026-08-16",
+    "track": "中京",
+    "race_number": 5
+  },
+  {
+    "race_id": "202607020804",
+    "race_name": "３歳未勝利",
+    "date": "2026-08-16",
+    "track": "中京",
+    "race_number": 4
+  },
+  {
+    "race_id": "202607020803",
+    "race_name": "２歳新馬",
+    "date": "2026-08-16",
+    "track": "中京",
+    "race_number": 3
+  },
+  {
+    "race_id": "202607020802",
+    "race_name": "２歳新馬",
+    "date": "2026-08-16",
+    "track": "中京",
+    "race_number": 2
+  },
+  {
+    "race_id": "202607020801",
+    "race_name": "２歳未勝利",
+    "date": "2026-08-16",
+    "track": "中京",
+    "race_number": 1
+  },
+  {
+    "race_id": "202604020812",
+    "race_name": "３歳未勝利",
+    "date": "2026-08-16",
+    "track": "新潟",
+    "race_number": 12
+  },
+  {
+    "race_id": "202604020811",
+    "race_name": "３歳以上１勝クラス",
+    "date": "2026-08-16",
+    "track": "新潟",
+    "race_number": 11
+  },
+  {
+    "race_id": "202604020810",
+    "race_name": "３歳未勝利",
+    "date": "2026-08-16",
+    "track": "新潟",
+    "race_number": 10
+  },
+  {
+    "race_id": "202604020808",
+    "race_name": "瀬波温泉特別(2勝クラス)",
+    "date": "2026-08-16",
+    "track": "新潟",
+    "race_number": 8
+  },
+  {
+    "race_id": "202604020807",
+    "race_name": "ＮＳＴ賞(OP)",
+    "date": "2026-08-16",
+    "track": "新潟",
+    "race_number": 7
+  },
+  {
+    "race_id": "202604020806",
+    "race_name": "稲妻Ｓ(3勝クラス)",
+    "date": "2026-08-16",
+    "track": "新潟",
+    "race_number": 6
+  },
+  {
+    "race_id": "202604020805",
+    "race_name": "３歳以上１勝クラス",
+    "date": "2026-08-16",
+    "track": "新潟",
+    "race_number": 5
+  },
+  {
+    "race_id": "202604020804",
+    "race_name": "２歳新馬",
+    "date": "2026-08-16",
+    "track": "新潟",
+    "race_number": 4
+  },
+  {
+    "race_id": "202604020803",
+    "race_name": "２歳未勝利",
+    "date": "2026-08-16",
+    "track": "新潟",
+    "race_number": 3
+  },
+  {
+    "race_id": "202604020802",
+    "race_name": "３歳未勝利",
+    "date": "2026-08-16",
+    "track": "新潟",
+    "race_number": 2
+  },
+  {
+    "race_id": "202604020801",
+    "race_name": "２歳未勝利",
+    "date": "2026-08-16",
+    "track": "新潟",
+    "race_number": 1
+  },
+  {
+    "race_id": "202601010812",
+    "race_name": "阿寒湖特別(2勝クラス)",
+    "date": "2026-08-16",
+    "track": "札幌",
+    "race_number": 12
   },
   {
     "race_id": "202601010811",
@@ -623,11 +1701,116 @@
     "race_number": 11
   },
   {
+    "race_id": "202601010810",
+    "race_name": "大通公園特別(2勝クラス)",
+    "date": "2026-08-16",
+    "track": "札幌",
+    "race_number": 10
+  },
+  {
+    "race_id": "202601010809",
+    "race_name": "小樽特別(1勝クラス)",
+    "date": "2026-08-16",
+    "track": "札幌",
+    "race_number": 9
+  },
+  {
+    "race_id": "202601010808",
+    "race_name": "３歳以上１勝クラス",
+    "date": "2026-08-16",
+    "track": "札幌",
+    "race_number": 8
+  },
+  {
+    "race_id": "202601010807",
+    "race_name": "３歳未勝利",
+    "date": "2026-08-16",
+    "track": "札幌",
+    "race_number": 7
+  },
+  {
+    "race_id": "202601010806",
+    "race_name": "３歳以上１勝クラス",
+    "date": "2026-08-16",
+    "track": "札幌",
+    "race_number": 6
+  },
+  {
     "race_id": "202601010805",
     "race_name": "２歳新馬",
     "date": "2026-08-16",
     "track": "札幌",
     "race_number": 5
+  },
+  {
+    "race_id": "202601010804",
+    "race_name": "３歳未勝利",
+    "date": "2026-08-16",
+    "track": "札幌",
+    "race_number": 4
+  },
+  {
+    "race_id": "202601010803",
+    "race_name": "３歳以上１勝クラス",
+    "date": "2026-08-16",
+    "track": "札幌",
+    "race_number": 3
+  },
+  {
+    "race_id": "202601010802",
+    "race_name": "２歳未勝利",
+    "date": "2026-08-16",
+    "track": "札幌",
+    "race_number": 2
+  },
+  {
+    "race_id": "202601010801",
+    "race_name": "３歳未勝利",
+    "date": "2026-08-16",
+    "track": "札幌",
+    "race_number": 1
+  },
+  {
+    "race_id": "202607020712",
+    "race_name": "３歳未勝利",
+    "date": "2026-08-15",
+    "track": "中京",
+    "race_number": 12
+  },
+  {
+    "race_id": "202607020711",
+    "race_name": "３歳以上１勝クラス",
+    "date": "2026-08-15",
+    "track": "中京",
+    "race_number": 11
+  },
+  {
+    "race_id": "202607020710",
+    "race_name": "３歳以上１勝クラス",
+    "date": "2026-08-15",
+    "track": "中京",
+    "race_number": 10
+  },
+  {
+    "race_id": "202607020709",
+    "race_name": "３歳以上１勝クラス",
+    "date": "2026-08-15",
+    "track": "中京",
+    "race_number": 9
+  },
+  {
+    "race_id": "202607020708",
+    "race_name": "常滑特別(1勝クラス)",
+    "date": "2026-08-15",
+    "track": "中京",
+    "race_number": 8
+  },
+  {
+    "race_id": "202607020707",
+    "race_name": "高山ステークス(3勝クラス)",
+    "date": "2026-08-15",
+    "track": "中京",
+    "race_number": 7
   },
   {
     "race_id": "202607020706",
@@ -637,6 +1820,139 @@
     "race_number": 6
   },
   {
+    "race_id": "202607020705",
+    "race_name": "３歳未勝利",
+    "date": "2026-08-15",
+    "track": "中京",
+    "race_number": 5
+  },
+  {
+    "race_id": "202607020704",
+    "race_name": "３歳未勝利",
+    "date": "2026-08-15",
+    "track": "中京",
+    "race_number": 4
+  },
+  {
+    "race_id": "202607020703",
+    "race_name": "２歳新馬",
+    "date": "2026-08-15",
+    "track": "中京",
+    "race_number": 3
+  },
+  {
+    "race_id": "202607020702",
+    "race_name": "３歳未勝利",
+    "date": "2026-08-15",
+    "track": "中京",
+    "race_number": 2
+  },
+  {
+    "race_id": "202607020701",
+    "race_name": "２歳未勝利",
+    "date": "2026-08-15",
+    "track": "中京",
+    "race_number": 1
+  },
+  {
+    "race_id": "202604020712",
+    "race_name": "３歳未勝利",
+    "date": "2026-08-15",
+    "track": "新潟",
+    "race_number": 12
+  },
+  {
+    "race_id": "202604020711",
+    "race_name": "３歳未勝利",
+    "date": "2026-08-15",
+    "track": "新潟",
+    "race_number": 11
+  },
+  {
+    "race_id": "202604020710",
+    "race_name": "３歳未勝利",
+    "date": "2026-08-15",
+    "track": "新潟",
+    "race_number": 10
+  },
+  {
+    "race_id": "202604020708",
+    "race_name": "三国特別(1勝クラス)",
+    "date": "2026-08-15",
+    "track": "新潟",
+    "race_number": 8
+  },
+  {
+    "race_id": "202604020707",
+    "race_name": "上越ステークス(3勝クラス)",
+    "date": "2026-08-15",
+    "track": "新潟",
+    "race_number": 7
+  },
+  {
+    "race_id": "202604020706",
+    "race_name": "阿賀野川特別(2勝クラス)",
+    "date": "2026-08-15",
+    "track": "新潟",
+    "race_number": 6
+  },
+  {
+    "race_id": "202604020705",
+    "race_name": "３歳以上１勝クラス",
+    "date": "2026-08-15",
+    "track": "新潟",
+    "race_number": 5
+  },
+  {
+    "race_id": "202604020704",
+    "race_name": "３歳未勝利",
+    "date": "2026-08-15",
+    "track": "新潟",
+    "race_number": 4
+  },
+  {
+    "race_id": "202604020703",
+    "race_name": "２歳新馬",
+    "date": "2026-08-15",
+    "track": "新潟",
+    "race_number": 3
+  },
+  {
+    "race_id": "202604020702",
+    "race_name": "２歳新馬",
+    "date": "2026-08-15",
+    "track": "新潟",
+    "race_number": 2
+  },
+  {
+    "race_id": "202604020701",
+    "race_name": "２歳未勝利",
+    "date": "2026-08-15",
+    "track": "新潟",
+    "race_number": 1
+  },
+  {
+    "race_id": "202601010712",
+    "race_name": "積丹特別(1勝クラス)",
+    "date": "2026-08-15",
+    "track": "札幌",
+    "race_number": 12
+  },
+  {
+    "race_id": "202601010711",
+    "race_name": "大雪HC(3勝クラス)",
+    "date": "2026-08-15",
+    "track": "札幌",
+    "race_number": 11
+  },
+  {
+    "race_id": "202601010710",
+    "race_name": "知床特別(2勝クラス)",
+    "date": "2026-08-15",
+    "track": "札幌",
+    "race_number": 10
+  },
+  {
     "race_id": "202601010709",
     "race_name": "コスモス賞",
     "date": "2026-08-15",
@@ -644,11 +1960,172 @@
     "race_number": 9
   },
   {
+    "race_id": "202601010708",
+    "race_name": "３歳以上１勝クラス",
+    "date": "2026-08-15",
+    "track": "札幌",
+    "race_number": 8
+  },
+  {
+    "race_id": "202601010707",
+    "race_name": "３歳以上１勝クラス",
+    "date": "2026-08-15",
+    "track": "札幌",
+    "race_number": 7
+  },
+  {
+    "race_id": "202601010706",
+    "race_name": "３歳未勝利",
+    "date": "2026-08-15",
+    "track": "札幌",
+    "race_number": 6
+  },
+  {
+    "race_id": "202601010705",
+    "race_name": "２歳新馬",
+    "date": "2026-08-15",
+    "track": "札幌",
+    "race_number": 5
+  },
+  {
+    "race_id": "202601010704",
+    "race_name": "３歳未勝利",
+    "date": "2026-08-15",
+    "track": "札幌",
+    "race_number": 4
+  },
+  {
+    "race_id": "202601010703",
+    "race_name": "３歳未勝利",
+    "date": "2026-08-15",
+    "track": "札幌",
+    "race_number": 3
+  },
+  {
+    "race_id": "202601010702",
+    "race_name": "２歳未勝利",
+    "date": "2026-08-15",
+    "track": "札幌",
+    "race_number": 2
+  },
+  {
+    "race_id": "202601010701",
+    "race_name": "３歳未勝利",
+    "date": "2026-08-15",
+    "track": "札幌",
+    "race_number": 1
+  },
+  {
+    "race_id": "202607020612",
+    "race_name": "３歳未勝利",
+    "date": "2026-08-09",
+    "track": "中京",
+    "race_number": 12
+  },
+  {
+    "race_id": "202607020611",
+    "race_name": "３歳以上１勝クラス",
+    "date": "2026-08-09",
+    "track": "中京",
+    "race_number": 11
+  },
+  {
+    "race_id": "202607020610",
+    "race_name": "３歳以上１勝クラス",
+    "date": "2026-08-09",
+    "track": "中京",
+    "race_number": 10
+  },
+  {
+    "race_id": "202607020608",
+    "race_name": "揖斐川特別(2勝クラス)",
+    "date": "2026-08-09",
+    "track": "中京",
+    "race_number": 8
+  },
+  {
     "race_id": "202607020607",
     "race_name": "ＣＢＣ賞",
     "date": "2026-08-09",
     "track": "中京",
     "race_number": 7
+  },
+  {
+    "race_id": "202607020606",
+    "race_name": "浜名湖特別(2勝クラス)",
+    "date": "2026-08-09",
+    "track": "中京",
+    "race_number": 6
+  },
+  {
+    "race_id": "202607020605",
+    "race_name": "３歳以上１勝クラス",
+    "date": "2026-08-09",
+    "track": "中京",
+    "race_number": 5
+  },
+  {
+    "race_id": "202607020604",
+    "race_name": "３歳未勝利",
+    "date": "2026-08-09",
+    "track": "中京",
+    "race_number": 4
+  },
+  {
+    "race_id": "202607020603",
+    "race_name": "２歳新馬",
+    "date": "2026-08-09",
+    "track": "中京",
+    "race_number": 3
+  },
+  {
+    "race_id": "202607020602",
+    "race_name": "２歳新馬",
+    "date": "2026-08-09",
+    "track": "中京",
+    "race_number": 2
+  },
+  {
+    "race_id": "202607020601",
+    "race_name": "３歳未勝利",
+    "date": "2026-08-09",
+    "track": "中京",
+    "race_number": 1
+  },
+  {
+    "race_id": "202604020612",
+    "race_name": "３歳未勝利",
+    "date": "2026-08-09",
+    "track": "新潟",
+    "race_number": 12
+  },
+  {
+    "race_id": "202604020611",
+    "race_name": "３歳未勝利",
+    "date": "2026-08-09",
+    "track": "新潟",
+    "race_number": 11
+  },
+  {
+    "race_id": "202604020610",
+    "race_name": "３歳以上１勝クラス",
+    "date": "2026-08-09",
+    "track": "新潟",
+    "race_number": 10
+  },
+  {
+    "race_id": "202604020609",
+    "race_name": "３歳以上２勝クラス",
+    "date": "2026-08-09",
+    "track": "新潟",
+    "race_number": 9
+  },
+  {
+    "race_id": "202604020608",
+    "race_name": "驀進特別(2勝クラス)",
+    "date": "2026-08-09",
+    "track": "新潟",
+    "race_number": 8
   },
   {
     "race_id": "202604020607",
@@ -665,11 +2142,228 @@
     "race_number": 6
   },
   {
+    "race_id": "202604020605",
+    "race_name": "３歳以上１勝クラス",
+    "date": "2026-08-09",
+    "track": "新潟",
+    "race_number": 5
+  },
+  {
+    "race_id": "202604020604",
+    "race_name": "３歳未勝利",
+    "date": "2026-08-09",
+    "track": "新潟",
+    "race_number": 4
+  },
+  {
+    "race_id": "202604020603",
+    "race_name": "３歳未勝利",
+    "date": "2026-08-09",
+    "track": "新潟",
+    "race_number": 3
+  },
+  {
+    "race_id": "202604020602",
+    "race_name": "２歳新馬",
+    "date": "2026-08-09",
+    "track": "新潟",
+    "race_number": 2
+  },
+  {
+    "race_id": "202604020601",
+    "race_name": "２歳未勝利",
+    "date": "2026-08-09",
+    "track": "新潟",
+    "race_number": 1
+  },
+  {
+    "race_id": "202601010612",
+    "race_name": "石狩特別(1勝クラス)",
+    "date": "2026-08-09",
+    "track": "札幌",
+    "race_number": 12
+  },
+  {
     "race_id": "202601010611",
     "race_name": "ＵＨＢ賞",
     "date": "2026-08-09",
     "track": "札幌",
     "race_number": 11
+  },
+  {
+    "race_id": "202601010610",
+    "race_name": "富良野特別(2勝クラス)",
+    "date": "2026-08-09",
+    "track": "札幌",
+    "race_number": 10
+  },
+  {
+    "race_id": "202601010609",
+    "race_name": "３歳以上１勝クラス",
+    "date": "2026-08-09",
+    "track": "札幌",
+    "race_number": 9
+  },
+  {
+    "race_id": "202601010608",
+    "race_name": "３歳以上１勝クラス",
+    "date": "2026-08-09",
+    "track": "札幌",
+    "race_number": 8
+  },
+  {
+    "race_id": "202601010607",
+    "race_name": "３歳未勝利",
+    "date": "2026-08-09",
+    "track": "札幌",
+    "race_number": 7
+  },
+  {
+    "race_id": "202601010606",
+    "race_name": "３歳未勝利",
+    "date": "2026-08-09",
+    "track": "札幌",
+    "race_number": 6
+  },
+  {
+    "race_id": "202601010605",
+    "race_name": "２歳新馬",
+    "date": "2026-08-09",
+    "track": "札幌",
+    "race_number": 5
+  },
+  {
+    "race_id": "202601010604",
+    "race_name": "３歳未勝利",
+    "date": "2026-08-09",
+    "track": "札幌",
+    "race_number": 4
+  },
+  {
+    "race_id": "202601010603",
+    "race_name": "３歳以上１勝クラス",
+    "date": "2026-08-09",
+    "track": "札幌",
+    "race_number": 3
+  },
+  {
+    "race_id": "202601010602",
+    "race_name": "３歳未勝利",
+    "date": "2026-08-09",
+    "track": "札幌",
+    "race_number": 2
+  },
+  {
+    "race_id": "202601010601",
+    "race_name": "２歳未勝利",
+    "date": "2026-08-09",
+    "track": "札幌",
+    "race_number": 1
+  },
+  {
+    "race_id": "202607020512",
+    "race_name": "３歳未勝利",
+    "date": "2026-08-08",
+    "track": "中京",
+    "race_number": 12
+  },
+  {
+    "race_id": "202607020511",
+    "race_name": "３歳以上１勝クラス",
+    "date": "2026-08-08",
+    "track": "中京",
+    "race_number": 11
+  },
+  {
+    "race_id": "202607020510",
+    "race_name": "３歳未勝利",
+    "date": "2026-08-08",
+    "track": "中京",
+    "race_number": 10
+  },
+  {
+    "race_id": "202607020508",
+    "race_name": "恵那特別(1勝クラス)",
+    "date": "2026-08-08",
+    "track": "中京",
+    "race_number": 8
+  },
+  {
+    "race_id": "202607020507",
+    "race_name": "三河ステークス(3勝クラス)",
+    "date": "2026-08-08",
+    "track": "中京",
+    "race_number": 7
+  },
+  {
+    "race_id": "202607020506",
+    "race_name": "納屋橋特別(2勝クラス)",
+    "date": "2026-08-08",
+    "track": "中京",
+    "race_number": 6
+  },
+  {
+    "race_id": "202607020505",
+    "race_name": "３歳以上１勝クラス",
+    "date": "2026-08-08",
+    "track": "中京",
+    "race_number": 5
+  },
+  {
+    "race_id": "202607020504",
+    "race_name": "３歳未勝利",
+    "date": "2026-08-08",
+    "track": "中京",
+    "race_number": 4
+  },
+  {
+    "race_id": "202607020503",
+    "race_name": "３歳未勝利",
+    "date": "2026-08-08",
+    "track": "中京",
+    "race_number": 3
+  },
+  {
+    "race_id": "202607020502",
+    "race_name": "２歳新馬",
+    "date": "2026-08-08",
+    "track": "中京",
+    "race_number": 2
+  },
+  {
+    "race_id": "202607020501",
+    "race_name": "２歳未勝利",
+    "date": "2026-08-08",
+    "track": "中京",
+    "race_number": 1
+  },
+  {
+    "race_id": "202604020512",
+    "race_name": "３歳未勝利",
+    "date": "2026-08-08",
+    "track": "新潟",
+    "race_number": 12
+  },
+  {
+    "race_id": "202604020511",
+    "race_name": "３歳以上１勝クラス",
+    "date": "2026-08-08",
+    "track": "新潟",
+    "race_number": 11
+  },
+  {
+    "race_id": "202604020510",
+    "race_name": "３歳以上１勝クラス",
+    "date": "2026-08-08",
+    "track": "新潟",
+    "race_number": 10
+  },
+  {
+    "race_id": "202604020509",
+    "race_name": "３歳以上１勝クラス",
+    "date": "2026-08-08",
+    "track": "新潟",
+    "race_number": 9
   },
   {
     "race_id": "202604020508",
@@ -686,11 +2380,95 @@
     "race_number": 7
   },
   {
+    "race_id": "202604020506",
+    "race_name": "三面川特別(2勝クラス)",
+    "date": "2026-08-08",
+    "track": "新潟",
+    "race_number": 6
+  },
+  {
+    "race_id": "202604020505",
+    "race_name": "３歳未勝利",
+    "date": "2026-08-08",
+    "track": "新潟",
+    "race_number": 5
+  },
+  {
+    "race_id": "202604020504",
+    "race_name": "３歳未勝利",
+    "date": "2026-08-08",
+    "track": "新潟",
+    "race_number": 4
+  },
+  {
+    "race_id": "202604020503",
+    "race_name": "２歳新馬",
+    "date": "2026-08-08",
+    "track": "新潟",
+    "race_number": 3
+  },
+  {
+    "race_id": "202604020502",
+    "race_name": "２歳新馬",
+    "date": "2026-08-08",
+    "track": "新潟",
+    "race_number": 2
+  },
+  {
+    "race_id": "202604020501",
+    "race_name": "２歳未勝利",
+    "date": "2026-08-08",
+    "track": "新潟",
+    "race_number": 1
+  },
+  {
+    "race_id": "202601010512",
+    "race_name": "摩周湖特別(2勝クラス)",
+    "date": "2026-08-08",
+    "track": "札幌",
+    "race_number": 12
+  },
+  {
     "race_id": "202601010511",
     "race_name": "エルムステークス",
     "date": "2026-08-08",
     "track": "札幌",
     "race_number": 11
+  },
+  {
+    "race_id": "202601010510",
+    "race_name": "藻岩山特別(2勝クラス)",
+    "date": "2026-08-08",
+    "track": "札幌",
+    "race_number": 10
+  },
+  {
+    "race_id": "202601010509",
+    "race_name": "３歳以上１勝クラス",
+    "date": "2026-08-08",
+    "track": "札幌",
+    "race_number": 9
+  },
+  {
+    "race_id": "202601010508",
+    "race_name": "３歳未勝利",
+    "date": "2026-08-08",
+    "track": "札幌",
+    "race_number": 8
+  },
+  {
+    "race_id": "202601010507",
+    "race_name": "３歳以上１勝クラス",
+    "date": "2026-08-08",
+    "track": "札幌",
+    "race_number": 7
+  },
+  {
+    "race_id": "202601010506",
+    "race_name": "３歳未勝利",
+    "date": "2026-08-08",
+    "track": "札幌",
+    "race_number": 6
   },
   {
     "race_id": "202601010505",
@@ -700,11 +2478,200 @@
     "race_number": 5
   },
   {
+    "race_id": "202601010504",
+    "race_name": "３歳以上１勝クラス",
+    "date": "2026-08-08",
+    "track": "札幌",
+    "race_number": 4
+  },
+  {
+    "race_id": "202601010503",
+    "race_name": "３歳未勝利",
+    "date": "2026-08-08",
+    "track": "札幌",
+    "race_number": 3
+  },
+  {
+    "race_id": "202601010502",
+    "race_name": "２歳未勝利",
+    "date": "2026-08-08",
+    "track": "札幌",
+    "race_number": 2
+  },
+  {
+    "race_id": "202601010501",
+    "race_name": "３歳未勝利",
+    "date": "2026-08-08",
+    "track": "札幌",
+    "race_number": 1
+  },
+  {
+    "race_id": "202607020412",
+    "race_name": "３歳未勝利",
+    "date": "2026-08-02",
+    "track": "中京",
+    "race_number": 12
+  },
+  {
+    "race_id": "202607020411",
+    "race_name": "３歳以上１勝クラス",
+    "date": "2026-08-02",
+    "track": "中京",
+    "race_number": 11
+  },
+  {
+    "race_id": "202607020410",
+    "race_name": "３歳以上１勝クラス",
+    "date": "2026-08-02",
+    "track": "中京",
+    "race_number": 10
+  },
+  {
+    "race_id": "202607020408",
+    "race_name": "浜松特別(2勝クラス)",
+    "date": "2026-08-02",
+    "track": "中京",
+    "race_number": 8
+  },
+  {
+    "race_id": "202607020407",
+    "race_name": "名鉄杯(L)",
+    "date": "2026-08-02",
+    "track": "中京",
+    "race_number": 7
+  },
+  {
+    "race_id": "202607020406",
+    "race_name": "中京スポニチ賞(2勝クラス)",
+    "date": "2026-08-02",
+    "track": "中京",
+    "race_number": 6
+  },
+  {
+    "race_id": "202607020405",
+    "race_name": "３歳以上１勝クラス",
+    "date": "2026-08-02",
+    "track": "中京",
+    "race_number": 5
+  },
+  {
+    "race_id": "202607020404",
+    "race_name": "３歳未勝利",
+    "date": "2026-08-02",
+    "track": "中京",
+    "race_number": 4
+  },
+  {
+    "race_id": "202607020403",
+    "race_name": "２歳新馬",
+    "date": "2026-08-02",
+    "track": "中京",
+    "race_number": 3
+  },
+  {
+    "race_id": "202607020402",
+    "race_name": "２歳新馬",
+    "date": "2026-08-02",
+    "track": "中京",
+    "race_number": 2
+  },
+  {
+    "race_id": "202607020401",
+    "race_name": "３歳未勝利",
+    "date": "2026-08-02",
+    "track": "中京",
+    "race_number": 1
+  },
+  {
+    "race_id": "202604020412",
+    "race_name": "３歳未勝利",
+    "date": "2026-08-02",
+    "track": "新潟",
+    "race_number": 12
+  },
+  {
+    "race_id": "202604020411",
+    "race_name": "３歳未勝利",
+    "date": "2026-08-02",
+    "track": "新潟",
+    "race_number": 11
+  },
+  {
+    "race_id": "202604020410",
+    "race_name": "３歳以上１勝クラス",
+    "date": "2026-08-02",
+    "track": "新潟",
+    "race_number": 10
+  },
+  {
+    "race_id": "202604020409",
+    "race_name": "３歳以上１勝クラス",
+    "date": "2026-08-02",
+    "track": "新潟",
+    "race_number": 9
+  },
+  {
+    "race_id": "202604020408",
+    "race_name": "五頭連峰特別(1勝クラス)",
+    "date": "2026-08-02",
+    "track": "新潟",
+    "race_number": 8
+  },
+  {
     "race_id": "202604020407",
     "race_name": "アイビスＳＤ",
     "date": "2026-08-02",
     "track": "新潟",
     "race_number": 7
+  },
+  {
+    "race_id": "202604020406",
+    "race_name": "苗場特別(2勝クラス)",
+    "date": "2026-08-02",
+    "track": "新潟",
+    "race_number": 6
+  },
+  {
+    "race_id": "202604020405",
+    "race_name": "３歳未勝利",
+    "date": "2026-08-02",
+    "track": "新潟",
+    "race_number": 5
+  },
+  {
+    "race_id": "202604020404",
+    "race_name": "３歳未勝利",
+    "date": "2026-08-02",
+    "track": "新潟",
+    "race_number": 4
+  },
+  {
+    "race_id": "202604020403",
+    "race_name": "２歳新馬",
+    "date": "2026-08-02",
+    "track": "新潟",
+    "race_number": 3
+  },
+  {
+    "race_id": "202604020402",
+    "race_name": "２歳新馬",
+    "date": "2026-08-02",
+    "track": "新潟",
+    "race_number": 2
+  },
+  {
+    "race_id": "202604020401",
+    "race_name": "２歳未勝利",
+    "date": "2026-08-02",
+    "track": "新潟",
+    "race_number": 1
+  },
+  {
+    "race_id": "202601010412",
+    "race_name": "苫小牧特別(2勝クラス)",
+    "date": "2026-08-02",
+    "track": "札幌",
+    "race_number": 12
   },
   {
     "race_id": "202601010411",
@@ -714,11 +2681,319 @@
     "race_number": 11
   },
   {
+    "race_id": "202601010410",
+    "race_name": "ポプラＳ(3勝クラス)",
+    "date": "2026-08-02",
+    "track": "札幌",
+    "race_number": 10
+  },
+  {
+    "race_id": "202601010409",
+    "race_name": "３歳以上２勝クラス",
+    "date": "2026-08-02",
+    "track": "札幌",
+    "race_number": 9
+  },
+  {
+    "race_id": "202601010408",
+    "race_name": "３歳以上１勝クラス",
+    "date": "2026-08-02",
+    "track": "札幌",
+    "race_number": 8
+  },
+  {
+    "race_id": "202601010407",
+    "race_name": "３歳未勝利",
+    "date": "2026-08-02",
+    "track": "札幌",
+    "race_number": 7
+  },
+  {
+    "race_id": "202601010406",
+    "race_name": "３歳以上１勝クラス",
+    "date": "2026-08-02",
+    "track": "札幌",
+    "race_number": 6
+  },
+  {
+    "race_id": "202601010405",
+    "race_name": "２歳新馬",
+    "date": "2026-08-02",
+    "track": "札幌",
+    "race_number": 5
+  },
+  {
+    "race_id": "202601010404",
+    "race_name": "３歳以上１勝クラス",
+    "date": "2026-08-02",
+    "track": "札幌",
+    "race_number": 4
+  },
+  {
+    "race_id": "202601010403",
+    "race_name": "３歳未勝利",
+    "date": "2026-08-02",
+    "track": "札幌",
+    "race_number": 3
+  },
+  {
+    "race_id": "202601010402",
+    "race_name": "３歳未勝利",
+    "date": "2026-08-02",
+    "track": "札幌",
+    "race_number": 2
+  },
+  {
+    "race_id": "202601010401",
+    "race_name": "３歳未勝利",
+    "date": "2026-08-02",
+    "track": "札幌",
+    "race_number": 1
+  },
+  {
+    "race_id": "202607020312",
+    "race_name": "３歳以上１勝クラス",
+    "date": "2026-08-01",
+    "track": "中京",
+    "race_number": 12
+  },
+  {
+    "race_id": "202607020311",
+    "race_name": "３歳以上１勝クラス",
+    "date": "2026-08-01",
+    "track": "中京",
+    "race_number": 11
+  },
+  {
+    "race_id": "202607020310",
+    "race_name": "３歳以上１勝クラス",
+    "date": "2026-08-01",
+    "track": "中京",
+    "race_number": 10
+  },
+  {
+    "race_id": "202607020308",
+    "race_name": "日進特別(2勝クラス)",
+    "date": "2026-08-01",
+    "track": "中京",
+    "race_number": 8
+  },
+  {
+    "race_id": "202607020307",
+    "race_name": "豊橋Ｓ(3勝クラス)",
+    "date": "2026-08-01",
+    "track": "中京",
+    "race_number": 7
+  },
+  {
+    "race_id": "202607020306",
+    "race_name": "桶狭間Ｓ(3勝クラス)",
+    "date": "2026-08-01",
+    "track": "中京",
+    "race_number": 6
+  },
+  {
+    "race_id": "202607020305",
+    "race_name": "３歳未勝利",
+    "date": "2026-08-01",
+    "track": "中京",
+    "race_number": 5
+  },
+  {
+    "race_id": "202607020304",
+    "race_name": "３歳未勝利",
+    "date": "2026-08-01",
+    "track": "中京",
+    "race_number": 4
+  },
+  {
+    "race_id": "202607020303",
+    "race_name": "３歳未勝利",
+    "date": "2026-08-01",
+    "track": "中京",
+    "race_number": 3
+  },
+  {
     "race_id": "202607020302",
     "race_name": "２歳新馬",
     "date": "2026-08-01",
     "track": "中京",
     "race_number": 2
+  },
+  {
+    "race_id": "202607020301",
+    "race_name": "２歳未勝利",
+    "date": "2026-08-01",
+    "track": "中京",
+    "race_number": 1
+  },
+  {
+    "race_id": "202604020312",
+    "race_name": "３歳以上１勝クラス",
+    "date": "2026-08-01",
+    "track": "新潟",
+    "race_number": 12
+  },
+  {
+    "race_id": "202604020311",
+    "race_name": "３歳未勝利",
+    "date": "2026-08-01",
+    "track": "新潟",
+    "race_number": 11
+  },
+  {
+    "race_id": "202604020310",
+    "race_name": "３歳未勝利",
+    "date": "2026-08-01",
+    "track": "新潟",
+    "race_number": 10
+  },
+  {
+    "race_id": "202604020309",
+    "race_name": "３歳以上１勝クラス",
+    "date": "2026-08-01",
+    "track": "新潟",
+    "race_number": 9
+  },
+  {
+    "race_id": "202604020308",
+    "race_name": "燕特別(1勝クラス)",
+    "date": "2026-08-01",
+    "track": "新潟",
+    "race_number": 8
+  },
+  {
+    "race_id": "202604020307",
+    "race_name": "柳都Ｓ(3勝クラス)",
+    "date": "2026-08-01",
+    "track": "新潟",
+    "race_number": 7
+  },
+  {
+    "race_id": "202604020306",
+    "race_name": "月岡温泉特別(2勝クラス)",
+    "date": "2026-08-01",
+    "track": "新潟",
+    "race_number": 6
+  },
+  {
+    "race_id": "202604020305",
+    "race_name": "３歳未勝利",
+    "date": "2026-08-01",
+    "track": "新潟",
+    "race_number": 5
+  },
+  {
+    "race_id": "202604020304",
+    "race_name": "３歳未勝利",
+    "date": "2026-08-01",
+    "track": "新潟",
+    "race_number": 4
+  },
+  {
+    "race_id": "202604020303",
+    "race_name": "２歳新馬",
+    "date": "2026-08-01",
+    "track": "新潟",
+    "race_number": 3
+  },
+  {
+    "race_id": "202604020302",
+    "race_name": "２歳新馬",
+    "date": "2026-08-01",
+    "track": "新潟",
+    "race_number": 2
+  },
+  {
+    "race_id": "202604020301",
+    "race_name": "２歳未勝利",
+    "date": "2026-08-01",
+    "track": "新潟",
+    "race_number": 1
+  },
+  {
+    "race_id": "202601010312",
+    "race_name": "大倉山特別(2勝クラス)",
+    "date": "2026-08-01",
+    "track": "札幌",
+    "race_number": 12
+  },
+  {
+    "race_id": "202601010311",
+    "race_name": "ＳＴＶ賞(3勝クラス)",
+    "date": "2026-08-01",
+    "track": "札幌",
+    "race_number": 11
+  },
+  {
+    "race_id": "202601010310",
+    "race_name": "３歳以上１勝クラス",
+    "date": "2026-08-01",
+    "track": "札幌",
+    "race_number": 10
+  },
+  {
+    "race_id": "202601010309",
+    "race_name": "釧路湿原特別(2勝クラス)",
+    "date": "2026-08-01",
+    "track": "札幌",
+    "race_number": 9
+  },
+  {
+    "race_id": "202601010308",
+    "race_name": "３歳以上１勝クラス",
+    "date": "2026-08-01",
+    "track": "札幌",
+    "race_number": 8
+  },
+  {
+    "race_id": "202601010307",
+    "race_name": "３歳未勝利",
+    "date": "2026-08-01",
+    "track": "札幌",
+    "race_number": 7
+  },
+  {
+    "race_id": "202601010306",
+    "race_name": "３歳以上１勝クラス",
+    "date": "2026-08-01",
+    "track": "札幌",
+    "race_number": 6
+  },
+  {
+    "race_id": "202601010305",
+    "race_name": "２歳新馬",
+    "date": "2026-08-01",
+    "track": "札幌",
+    "race_number": 5
+  },
+  {
+    "race_id": "202601010304",
+    "race_name": "３歳以上１勝クラス",
+    "date": "2026-08-01",
+    "track": "札幌",
+    "race_number": 4
+  },
+  {
+    "race_id": "202601010303",
+    "race_name": "３歳未勝利",
+    "date": "2026-08-01",
+    "track": "札幌",
+    "race_number": 3
+  },
+  {
+    "race_id": "202601010302",
+    "race_name": "２歳未勝利",
+    "date": "2026-08-01",
+    "track": "札幌",
+    "race_number": 2
+  },
+  {
+    "race_id": "202601010301",
+    "race_name": "３歳未勝利",
+    "date": "2026-08-01",
+    "track": "札幌",
+    "race_number": 1
   },
   {
     "race_id": "202607020212",
