@@ -786,16 +786,212 @@
           "place_rate": 40.0
         }
       }
+    },
+    {
+      "race_id": "202606050511",
+      "race_name": "ターコイズＳ",
+      "date": "2026-12-19",
+      "track": "中山",
+      "course": "芝1600m",
+      "surface": "芝",
+      "distance_m": 1600,
+      "distance_category": "mile",
+      "distance_category_label": "マイル",
+      "distance_category_range": "1500〜1800m",
+      "entry_index_slug": "202606050511",
+      "recorded_at": "2026-12-20T21:35:04+09:00",
+      "series": {
+        "last_index": {
+          "indexed_horses": 16,
+          "count": 5,
+          "top": [
+            {
+              "index_rank": 1,
+              "name": "ドロップオブライト",
+              "index_value": 109.5,
+              "finish": 14
+            },
+            {
+              "index_rank": 2,
+              "name": "セフィロ",
+              "index_value": 105.3,
+              "finish": 13
+            },
+            {
+              "index_rank": 3,
+              "name": "マスターソアラ",
+              "index_value": 105.3,
+              "finish": 11
+            },
+            {
+              "index_rank": 4,
+              "name": "ミアネーロ",
+              "index_value": 103.4,
+              "finish": 7
+            },
+            {
+              "index_rank": 5,
+              "name": "エリカエクスプレス",
+              "index_value": 101.9,
+              "finish": 3
+            }
+          ],
+          "starts": 5,
+          "wins": 0,
+          "places": 1,
+          "win_rate": 0.0,
+          "place_rate": 20.0
+        },
+        "avg2": {
+          "indexed_horses": 16,
+          "count": 5,
+          "top": [
+            {
+              "index_rank": 1,
+              "name": "マスターソアラ",
+              "index_value": 111.9,
+              "finish": 11
+            },
+            {
+              "index_rank": 2,
+              "name": "ワタシマツワ",
+              "index_value": 107.8,
+              "finish": 2
+            },
+            {
+              "index_rank": 3,
+              "name": "エリカエクスプレス",
+              "index_value": 106.2,
+              "finish": 3
+            },
+            {
+              "index_rank": 4,
+              "name": "ジョイフルニュース",
+              "index_value": 105.3,
+              "finish": 1
+            },
+            {
+              "index_rank": 5,
+              "name": "ミアネーロ",
+              "index_value": 104.0,
+              "finish": 7
+            }
+          ],
+          "starts": 5,
+          "wins": 1,
+          "places": 3,
+          "win_rate": 20.0,
+          "place_rate": 60.0
+        }
+      }
+    },
+    {
+      "race_id": "202609050611",
+      "race_name": "朝日杯ＦＳ",
+      "date": "2026-12-20",
+      "track": "阪神",
+      "course": "芝1600m",
+      "surface": "芝",
+      "distance_m": 1600,
+      "distance_category": "mile",
+      "distance_category_label": "マイル",
+      "distance_category_range": "1500〜1800m",
+      "entry_index_slug": "202609050611",
+      "recorded_at": "2026-12-20T21:35:04+09:00",
+      "series": {
+        "last_index": {
+          "indexed_horses": 18,
+          "count": 5,
+          "top": [
+            {
+              "index_rank": 1,
+              "name": "カレンハウ",
+              "index_value": 133.0,
+              "finish": 3
+            },
+            {
+              "index_rank": 2,
+              "name": "ラスゲアード",
+              "index_value": 124.2,
+              "finish": 9
+            },
+            {
+              "index_rank": 3,
+              "name": "レッチュベルク",
+              "index_value": 120.2,
+              "finish": 4
+            },
+            {
+              "index_rank": 4,
+              "name": "トウシンマジック",
+              "index_value": 116.6,
+              "finish": 7
+            },
+            {
+              "index_rank": 5,
+              "name": "レゾルーティオ",
+              "index_value": 116.1,
+              "finish": 18
+            }
+          ],
+          "starts": 5,
+          "wins": 0,
+          "places": 1,
+          "win_rate": 0.0,
+          "place_rate": 20.0
+        },
+        "avg2": {
+          "indexed_horses": 18,
+          "count": 5,
+          "top": [
+            {
+              "index_rank": 1,
+              "name": "レッチュベルク",
+              "index_value": 124.3,
+              "finish": 4
+            },
+            {
+              "index_rank": 2,
+              "name": "ラスゲアード",
+              "index_value": 124.2,
+              "finish": 9
+            },
+            {
+              "index_rank": 3,
+              "name": "ボーデコール",
+              "index_value": 121.4,
+              "finish": 6
+            },
+            {
+              "index_rank": 4,
+              "name": "カレンハウ",
+              "index_value": 120.7,
+              "finish": 3
+            },
+            {
+              "index_rank": 5,
+              "name": "トウシンマジック",
+              "index_value": 118.8,
+              "finish": 7
+            }
+          ],
+          "starts": 5,
+          "wins": 0,
+          "places": 1,
+          "win_rate": 0.0,
+          "place_rate": 20.0
+        }
+      }
     }
   ],
   "cumulative": {
-    "races_recorded": 8,
+    "races_recorded": 10,
     "last_index": {
-      "starts": 39,
+      "starts": 49,
       "wins": 2,
-      "places": 6,
-      "win_rate": 5.1,
-      "place_rate": 15.4,
+      "places": 8,
+      "win_rate": 4.1,
+      "place_rate": 16.3,
       "by_distance_category": {
         "sprint": {
           "starts": 9,
@@ -807,11 +1003,11 @@
           "range": "1400m以下"
         },
         "mile": {
-          "starts": 15,
+          "starts": 25,
           "wins": 1,
-          "places": 2,
-          "win_rate": 6.7,
-          "place_rate": 13.3,
+          "places": 4,
+          "win_rate": 4.0,
+          "place_rate": 16.0,
           "label": "マイル",
           "range": "1500〜1800m"
         },
@@ -845,11 +1041,11 @@
       },
       "by_surface": {
         "芝": {
-          "starts": 29,
+          "starts": 39,
           "wins": 1,
-          "places": 4,
-          "win_rate": 3.4,
-          "place_rate": 13.8,
+          "places": 6,
+          "win_rate": 2.6,
+          "place_rate": 15.4,
           "label": "芝"
         },
         "ダート": {
@@ -871,11 +1067,11 @@
       }
     },
     "avg2": {
-      "starts": 40,
-      "wins": 2,
-      "places": 10,
-      "win_rate": 5.0,
-      "place_rate": 25.0,
+      "starts": 50,
+      "wins": 3,
+      "places": 14,
+      "win_rate": 6.0,
+      "place_rate": 28.0,
       "by_distance_category": {
         "sprint": {
           "starts": 10,
@@ -887,11 +1083,11 @@
           "range": "1400m以下"
         },
         "mile": {
-          "starts": 15,
-          "wins": 1,
-          "places": 4,
-          "win_rate": 6.7,
-          "place_rate": 26.7,
+          "starts": 25,
+          "wins": 2,
+          "places": 8,
+          "win_rate": 8.0,
+          "place_rate": 32.0,
           "label": "マイル",
           "range": "1500〜1800m"
         },
@@ -925,11 +1121,11 @@
       },
       "by_surface": {
         "芝": {
-          "starts": 30,
-          "wins": 2,
-          "places": 8,
-          "win_rate": 6.7,
-          "place_rate": 26.7,
+          "starts": 40,
+          "wins": 3,
+          "places": 12,
+          "win_rate": 7.5,
+          "place_rate": 30.0,
           "label": "芝"
         },
         "ダート": {
