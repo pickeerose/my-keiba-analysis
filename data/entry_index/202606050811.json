@@ -1,0 +1,599 @@
+{
+  "race_name": "有馬記念",
+  "source": "data/entries/202606050811.json",
+  "index_version": "0.2",
+  "horses": [
+    {
+      "number": 1,
+      "name": "クロワデュノール",
+      "jockey": "C.デムーロ",
+      "index": 115.0,
+      "prev_race": {
+        "race_id": "202605050812",
+        "race_name": "ジャパンＣ",
+        "date": "2026-11-29",
+        "track": "東京",
+        "course": "芝2400m",
+        "going": "良",
+        "rank": 5,
+        "index": 115.0,
+        "index_rank": 5,
+        "popularity": 5,
+        "win_odds": 6.1,
+        "value_gap": 0
+      },
+      "index_avg2": 112.8,
+      "index_avg5": 119.2,
+      "runs_indexed": 8,
+      "index_rank_in_race": 3,
+      "sectional_ref": {
+        "late_avg2": 103.9,
+        "early_avg2": 101.5,
+        "n_late": 2,
+        "n_early": 2
+      },
+      "course_distance_record": {
+        "nakayama_turf": "1-0-1-0-0",
+        "nakayama_dirt": null,
+        "turf2500": "0-0-0-0-0",
+        "turf2400_2600": "3-1-0-0-2",
+        "note": "収集済みデータ(2025年1月以降)の集計で通算成績ではない"
+      }
+    },
+    {
+      "number": 2,
+      "name": "ダノンデサイル",
+      "jockey": "戸崎圭太",
+      "index": 117.6,
+      "prev_race": {
+        "race_id": "202605050812",
+        "race_name": "ジャパンＣ",
+        "date": "2026-11-29",
+        "track": "東京",
+        "course": "芝2400m",
+        "going": "良",
+        "rank": 3,
+        "index": 117.6,
+        "index_rank": 3,
+        "popularity": 2,
+        "win_odds": 4.6,
+        "value_gap": 0
+      },
+      "index_avg2": 118.4,
+      "index_avg5": 117.3,
+      "runs_indexed": 7,
+      "index_rank_in_race": 1,
+      "sectional_ref": {
+        "late_avg2": 117.4,
+        "early_avg2": 98.0,
+        "n_late": 2,
+        "n_early": 2
+      },
+      "course_distance_record": {
+        "nakayama_turf": "3-1-0-2-0",
+        "nakayama_dirt": null,
+        "turf2500": "2-0-0-2-0",
+        "turf2400_2600": "4-0-0-4-0",
+        "note": "収集済みデータ(2025年1月以降)の集計で通算成績ではない"
+      }
+    },
+    {
+      "number": 3,
+      "name": "エコロディノス",
+      "jockey": "田口貫太",
+      "index": 112.7,
+      "prev_race": {
+        "race_id": "202608040211",
+        "race_name": "京都大賞典",
+        "date": "2026-10-04",
+        "track": "京都",
+        "course": "芝2400m",
+        "going": "稍",
+        "rank": 1,
+        "index": 112.7,
+        "index_rank": 1,
+        "popularity": 11,
+        "win_odds": 29.0,
+        "value_gap": 10
+      },
+      "index_avg2": 107.8,
+      "index_avg5": 70.4,
+      "runs_indexed": 4,
+      "index_rank_in_race": 5,
+      "sectional_ref": {
+        "late_avg2": 100.0,
+        "early_avg2": 101.5,
+        "n_late": 2,
+        "n_early": 2
+      },
+      "course_distance_record": {
+        "nakayama_turf": "0-0-0-0-0",
+        "nakayama_dirt": null,
+        "turf2500": "0-0-0-0-0",
+        "turf2400_2600": "1-1-0-0-0",
+        "note": "収集済みデータ(2025年1月以降)の集計で通算成績ではない"
+      }
+    },
+    {
+      "number": 4,
+      "name": "アドマイヤテラ",
+      "jockey": "岩田康誠",
+      "index": 102.4,
+      "prev_race": {
+        "race_id": "202601010811",
+        "race_name": "札幌記念",
+        "date": "2026-08-16",
+        "track": "札幌",
+        "course": "芝2000m",
+        "going": "良",
+        "rank": 9,
+        "index": 102.4,
+        "index_rank": 9,
+        "popularity": 2,
+        "win_odds": 4.4,
+        "value_gap": -7
+      },
+      "index_avg2": 109.3,
+      "index_avg5": 110.3,
+      "runs_indexed": 6,
+      "index_rank_in_race": 10,
+      "sectional_ref": {
+        "late_avg2": 104.7,
+        "early_avg2": 100.5,
+        "n_late": 2,
+        "n_early": 2
+      },
+      "course_distance_record": {
+        "nakayama_turf": "1-0-0-0-1",
+        "nakayama_dirt": null,
+        "turf2500": "2-1-0-0-1",
+        "turf2400_2600": "4-2-0-0-2",
+        "note": "収集済みデータ(2025年1月以降)の集計で通算成績ではない"
+      }
+    },
+    {
+      "number": 5,
+      "name": "ファミリータイム",
+      "jockey": "菅原明良",
+      "index": 109.6,
+      "prev_race": {
+        "race_id": "202605050211",
+        "race_name": "アルゼンチン共和国杯",
+        "date": "2026-11-08",
+        "track": "東京",
+        "course": "芝2500m",
+        "going": "良",
+        "rank": 1,
+        "index": 109.6,
+        "index_rank": 3,
+        "popularity": 16,
+        "win_odds": 74.2,
+        "value_gap": 13
+      },
+      "index_avg2": 103.2,
+      "index_avg5": 100.8,
+      "runs_indexed": 7,
+      "index_rank_in_race": 8,
+      "sectional_ref": {
+        "late_avg2": 100.8,
+        "early_avg2": 100.6,
+        "n_late": 2,
+        "n_early": 2
+      },
+      "course_distance_record": {
+        "nakayama_turf": "0-0-0-0-0",
+        "nakayama_dirt": null,
+        "turf2500": "1-1-0-0-0",
+        "turf2400_2600": "5-1-3-0-1",
+        "note": "収集済みデータ(2025年1月以降)の集計で通算成績ではない"
+      }
+    },
+    {
+      "number": 6,
+      "name": "ヴェルテンベルク",
+      "jockey": "横山典弘",
+      "index": 92.0,
+      "prev_race": {
+        "race_id": "202605050812",
+        "race_name": "ジャパンＣ",
+        "date": "2026-11-29",
+        "track": "東京",
+        "course": "芝2400m",
+        "going": "良",
+        "rank": 14,
+        "index": 92.0,
+        "index_rank": 14,
+        "popularity": 17,
+        "win_odds": 234.6,
+        "value_gap": 3
+      },
+      "index_avg2": 96.5,
+      "index_avg5": 105.7,
+      "runs_indexed": 6,
+      "index_rank_in_race": 14,
+      "sectional_ref": {
+        "late_avg2": 102.4,
+        "early_avg2": 98.3,
+        "n_late": 2,
+        "n_early": 2
+      },
+      "course_distance_record": {
+        "nakayama_turf": "1-0-0-0-1",
+        "nakayama_dirt": null,
+        "turf2500": "0-0-0-0-0",
+        "turf2400_2600": "3-0-0-0-3",
+        "note": "収集済みデータ(2025年1月以降)の集計で通算成績ではない"
+      }
+    },
+    {
+      "number": 7,
+      "name": "コスモキュランダ",
+      "jockey": "丹内祐次",
+      "index": 85.5,
+      "prev_race": {
+        "race_id": "202605050812",
+        "race_name": "ジャパンＣ",
+        "date": "2026-11-29",
+        "track": "東京",
+        "course": "芝2400m",
+        "going": "良",
+        "rank": 15,
+        "index": 85.5,
+        "index_rank": 16,
+        "popularity": 15,
+        "win_odds": 172.4,
+        "value_gap": -1
+      },
+      "index_avg2": 95.8,
+      "index_avg5": 94.9,
+      "runs_indexed": 10,
+      "index_rank_in_race": 16,
+      "sectional_ref": {
+        "late_avg2": 87.9,
+        "early_avg2": 103.5,
+        "n_late": 2,
+        "n_early": 2
+      },
+      "course_distance_record": {
+        "nakayama_turf": "5-0-1-1-3",
+        "nakayama_dirt": null,
+        "turf2500": "2-0-1-0-1",
+        "turf2400_2600": "4-0-1-0-3",
+        "note": "収集済みデータ(2025年1月以降)の集計で通算成績ではない"
+      }
+    },
+    {
+      "number": 8,
+      "name": "メイショウタバル",
+      "jockey": "武豊",
+      "index": 101.6,
+      "prev_race": {
+        "race_id": "202605050812",
+        "race_name": "ジャパンＣ",
+        "date": "2026-11-29",
+        "track": "東京",
+        "course": "芝2400m",
+        "going": "良",
+        "rank": 11,
+        "index": 101.6,
+        "index_rank": 11,
+        "popularity": 6,
+        "win_odds": 12.1,
+        "value_gap": -5
+      },
+      "index_avg2": 114.2,
+      "index_avg5": 110.1,
+      "runs_indexed": 7,
+      "index_rank_in_race": 11,
+      "sectional_ref": {
+        "late_avg2": 101.6,
+        "early_avg2": 102.7,
+        "n_late": 2,
+        "n_early": 2
+      },
+      "course_distance_record": {
+        "nakayama_turf": "1-0-0-0-1",
+        "nakayama_dirt": null,
+        "turf2500": "1-0-0-0-1",
+        "turf2400_2600": "2-0-0-0-2",
+        "note": "収集済みデータ(2025年1月以降)の集計で通算成績ではない"
+      }
+    },
+    {
+      "number": 9,
+      "name": "スティンガーグラス",
+      "jockey": "T.マーカンド",
+      "index": 87.1,
+      "prev_race": {
+        "race_id": "202609030411",
+        "race_name": "宝塚記念",
+        "date": "2026-06-14",
+        "track": "阪神",
+        "course": "芝2200m",
+        "going": "重",
+        "rank": 13,
+        "index": 87.1,
+        "index_rank": 13,
+        "popularity": 14,
+        "win_odds": 151.6,
+        "value_gap": 0
+      },
+      "index_avg2": 105.4,
+      "index_avg5": 104.6,
+      "runs_indexed": 4,
+      "index_rank_in_race": 15,
+      "sectional_ref": {
+        "late_avg2": 104.0,
+        "early_avg2": 98.8,
+        "n_late": 2,
+        "n_early": 2
+      },
+      "course_distance_record": {
+        "nakayama_turf": "1-1-0-0-0",
+        "nakayama_dirt": null,
+        "turf2500": "3-1-1-0-1",
+        "turf2400_2600": "4-2-1-0-1",
+        "note": "収集済みデータ(2025年1月以降)の集計で通算成績ではない"
+      }
+    },
+    {
+      "number": 10,
+      "name": "マスカレードボール",
+      "jockey": "C.ルメール",
+      "index": 115.5,
+      "prev_race": {
+        "race_id": "202605050812",
+        "race_name": "ジャパンＣ",
+        "date": "2026-11-29",
+        "track": "東京",
+        "course": "芝2400m",
+        "going": "良",
+        "rank": 4,
+        "index": 115.5,
+        "index_rank": 4,
+        "popularity": 4,
+        "win_odds": 5.5,
+        "value_gap": 0
+      },
+      "index_avg2": 108.8,
+      "index_avg5": 112.0,
+      "runs_indexed": 7,
+      "index_rank_in_race": 2,
+      "sectional_ref": {
+        "late_avg2": 105.4,
+        "early_avg2": 100.2,
+        "n_late": 2,
+        "n_early": 2
+      },
+      "course_distance_record": {
+        "nakayama_turf": "1-0-0-1-0",
+        "nakayama_dirt": null,
+        "turf2500": "0-0-0-0-0",
+        "turf2400_2600": "3-0-2-0-1",
+        "note": "収集済みデータ(2025年1月以降)の集計で通算成績ではない"
+      }
+    },
+    {
+      "number": 11,
+      "name": "レガレイラ",
+      "jockey": "岩田望来",
+      "index": 108.7,
+      "prev_race": {
+        "race_id": "202605041111",
+        "race_name": "天皇賞（秋）",
+        "date": "2026-11-01",
+        "track": "東京",
+        "course": "芝2000m",
+        "going": "良",
+        "rank": 3,
+        "index": 108.7,
+        "index_rank": 5,
+        "popularity": 3,
+        "win_odds": 10.0,
+        "value_gap": -2
+      },
+      "index_avg2": 117.3,
+      "index_avg5": 110.4,
+      "runs_indexed": 7,
+      "index_rank_in_race": 9,
+      "sectional_ref": {
+        "late_avg2": 112.4,
+        "early_avg2": 100.2,
+        "n_late": 2,
+        "n_early": 2
+      },
+      "course_distance_record": {
+        "nakayama_turf": "4-2-0-0-2",
+        "nakayama_dirt": null,
+        "turf2500": "2-1-0-0-1",
+        "turf2400_2600": "2-1-0-0-1",
+        "note": "収集済みデータ(2025年1月以降)の集計で通算成績ではない"
+      }
+    },
+    {
+      "number": 12,
+      "name": "ヘデントール",
+      "jockey": "A.プーシャン",
+      "index": 112.0,
+      "prev_race": {
+        "race_id": "202605050812",
+        "race_name": "ジャパンＣ",
+        "date": "2026-11-29",
+        "track": "東京",
+        "course": "芝2400m",
+        "going": "良",
+        "rank": 8,
+        "index": 112.0,
+        "index_rank": 7,
+        "popularity": 8,
+        "win_odds": 46.0,
+        "value_gap": 1
+      },
+      "index_avg2": 109.8,
+      "index_avg5": 114.9,
+      "runs_indexed": 6,
+      "index_rank_in_race": 6,
+      "sectional_ref": {
+        "late_avg2": 109.9,
+        "early_avg2": 98.7,
+        "n_late": 2,
+        "n_early": 2
+      },
+      "course_distance_record": {
+        "nakayama_turf": "0-0-0-0-0",
+        "nakayama_dirt": null,
+        "turf2500": "0-0-0-0-0",
+        "turf2400_2600": "2-0-0-0-2",
+        "note": "収集済みデータ(2025年1月以降)の集計で通算成績ではない"
+      }
+    },
+    {
+      "number": 13,
+      "name": "ロブチェン",
+      "jockey": "松山弘平",
+      "index": 110.2,
+      "prev_race": {
+        "race_id": "202605021211",
+        "race_name": "日本ダービー",
+        "date": "2026-05-31",
+        "track": "東京",
+        "course": null,
+        "going": null,
+        "rank": 1,
+        "index": 110.2,
+        "index_rank": 2,
+        "popularity": 1,
+        "win_odds": 2.7,
+        "value_gap": -1
+      },
+      "index_avg2": 111.9,
+      "index_avg5": 111.9,
+      "runs_indexed": 2,
+      "index_rank_in_race": 7,
+      "sectional_ref": {
+        "late_avg2": 100.8,
+        "early_avg2": 100.2,
+        "n_late": 2,
+        "n_early": 2
+      },
+      "course_distance_record": {
+        "nakayama_turf": "2-2-0-0-0",
+        "nakayama_dirt": null,
+        "turf2500": "0-0-0-0-0",
+        "turf2400_2600": "2-2-0-0-0",
+        "note": "収集済みデータ(2025年1月以降)の集計で通算成績ではない"
+      }
+    },
+    {
+      "number": 14,
+      "name": "ジュウリョクピエロ",
+      "jockey": "今村聖奈",
+      "index": 99.5,
+      "prev_race": {
+        "race_id": "202608050411",
+        "race_name": "エリザベス女王杯",
+        "date": "2026-11-15",
+        "track": "京都",
+        "course": null,
+        "going": null,
+        "rank": 11,
+        "index": 99.5,
+        "index_rank": 11,
+        "popularity": 2,
+        "win_odds": 6.0,
+        "value_gap": -9
+      },
+      "index_avg2": 99.5,
+      "index_avg5": 99.5,
+      "runs_indexed": 1,
+      "index_rank_in_race": 12,
+      "sectional_ref": {
+        "late_avg2": 110.7,
+        "early_avg2": 97.8,
+        "n_late": 2,
+        "n_early": 2
+      },
+      "course_distance_record": {
+        "nakayama_turf": "0-0-0-0-0",
+        "nakayama_dirt": null,
+        "turf2500": "0-0-0-0-0",
+        "turf2400_2600": "1-1-0-0-0",
+        "note": "収集済みデータ(2025年1月以降)の集計で通算成績ではない"
+      }
+    },
+    {
+      "number": 15,
+      "name": "バステール",
+      "jockey": "川田将雅",
+      "index": 97.1,
+      "prev_race": {
+        "race_id": "202606040411",
+        "race_name": "セントライト記念",
+        "date": "2026-09-13",
+        "track": "中山",
+        "course": null,
+        "going": null,
+        "rank": 13,
+        "index": 97.1,
+        "index_rank": 14,
+        "popularity": 4,
+        "win_odds": 5.2,
+        "value_gap": -10
+      },
+      "index_avg2": 102.8,
+      "index_avg5": 103.0,
+      "runs_indexed": 4,
+      "index_rank_in_race": 13,
+      "sectional_ref": {
+        "late_avg2": 110.3,
+        "early_avg2": 98.3,
+        "n_late": 2,
+        "n_early": 2
+      },
+      "course_distance_record": {
+        "nakayama_turf": "3-1-0-0-2",
+        "nakayama_dirt": null,
+        "turf2500": "0-0-0-0-0",
+        "turf2400_2600": "1-0-0-1-0",
+        "note": "収集済みデータ(2025年1月以降)の集計で通算成績ではない"
+      }
+    },
+    {
+      "number": 16,
+      "name": "ゴリアット",
+      "jockey": "C.スミヨン",
+      "index": 113.6,
+      "prev_race": {
+        "race_id": "202605050812",
+        "race_name": "ジャパンＣ",
+        "date": "2026-11-29",
+        "track": "東京",
+        "course": "芝2400m",
+        "going": "良",
+        "rank": 6,
+        "index": 113.6,
+        "index_rank": 6,
+        "popularity": 11,
+        "win_odds": 100.2,
+        "value_gap": 5
+      },
+      "index_avg2": 109.4,
+      "index_avg5": 109.4,
+      "runs_indexed": 2,
+      "index_rank_in_race": 4,
+      "sectional_ref": {
+        "late_avg2": 104.7,
+        "early_avg2": 100.3,
+        "n_late": 2,
+        "n_early": 2
+      },
+      "course_distance_record": {
+        "nakayama_turf": "0-0-0-0-0",
+        "nakayama_dirt": null,
+        "turf2500": "0-0-0-0-0",
+        "turf2400_2600": "2-0-0-0-2",
+        "note": "収集済みデータ(2025年1月以降)の集計で通算成績ではない"
+      }
+    }
+  ]
+}
