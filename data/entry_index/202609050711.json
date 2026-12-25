@@ -151,7 +151,8 @@
         "early_avg2": 101.8,
         "n_late": 2,
         "n_early": 2
-      }
+      },
+      "agyo": "S"
     },
     {
       "number": 6,
@@ -211,7 +212,8 @@
         "early_avg2": 101.3,
         "n_late": 2,
         "n_early": 2
-      }
+      },
+      "agyo": "S"
     },
     {
       "number": 8,
