@@ -1,0 +1,174 @@
+{
+  "race_id": "202606050710",
+  "race_name": "中山大障害",
+  "date": "2026-12-26",
+  "track": "中山",
+  "race_number": 10,
+  "course": "障害芝4100m",
+  "source": "https://race.netkeiba.com/race/shutuba.html?race_id=202606050710",
+  "fetched_at": "2026-12-25T17:48:49+09:00",
+  "runners": [
+    {
+      "bracket": 1,
+      "number": 1,
+      "name": "メイショウアツイタ",
+      "burden": 63.0,
+      "jockey": "難波剛健",
+      "win_odds": null,
+      "popularity": null,
+      "jockey_course": {
+        "rides": 12,
+        "wins": 0,
+        "win_rate": 0.0,
+        "show_rate": 0.25,
+        "source": "JRA公式2026年当該場リーディング(2026-12-06時点、通算ではない)"
+      }
+    },
+    {
+      "bracket": 2,
+      "number": 2,
+      "name": "エコロデュエル",
+      "burden": 63.0,
+      "jockey": "草野太郎",
+      "win_odds": null,
+      "popularity": null,
+      "jockey_course": {
+        "rides": 17,
+        "wins": 4,
+        "win_rate": 0.235,
+        "show_rate": 0.471,
+        "source": "JRA公式2026年当該場リーディング(2026-12-06時点、通算ではない)"
+      }
+    },
+    {
+      "bracket": 3,
+      "number": 3,
+      "name": "ディナースタ",
+      "burden": 63.0,
+      "jockey": "高田潤",
+      "win_odds": null,
+      "popularity": null,
+      "jockey_course": {
+        "rides": 11,
+        "wins": 0,
+        "win_rate": 0.0,
+        "show_rate": 0.364,
+        "source": "JRA公式2026年当該場リーディング(2026-12-06時点、通算ではない)"
+      }
+    },
+    {
+      "bracket": 4,
+      "number": 4,
+      "name": "コレクテイニア",
+      "burden": 63.0,
+      "jockey": "上野翔",
+      "win_odds": null,
+      "popularity": null,
+      "jockey_course": {
+        "rides": 20,
+        "wins": 3,
+        "win_rate": 0.15,
+        "show_rate": 0.3,
+        "source": "JRA公式2026年当該場リーディング(2026-12-06時点、通算ではない)"
+      }
+    },
+    {
+      "bracket": 5,
+      "number": 5,
+      "name": "フォージドブリック",
+      "burden": 63.0,
+      "jockey": "大江原圭",
+      "win_odds": null,
+      "popularity": null,
+      "jockey_course": {
+        "rides": 19,
+        "wins": 2,
+        "win_rate": 0.105,
+        "show_rate": 0.421,
+        "source": "JRA公式2026年当該場リーディング(2026-12-06時点、通算ではない)"
+      }
+    },
+    {
+      "bracket": 6,
+      "number": 6,
+      "name": "パープルアドミラル",
+      "burden": 63.0,
+      "jockey": "金子光希",
+      "win_odds": null,
+      "popularity": null,
+      "jockey_course": {
+        "rides": 7,
+        "wins": 0,
+        "win_rate": 0.0,
+        "show_rate": 0.143,
+        "source": "JRA公式2026年当該場リーディング(2026-12-06時点、通算ではない)"
+      }
+    },
+    {
+      "bracket": 7,
+      "number": 7,
+      "name": "メイショウソウセキ",
+      "burden": 63.0,
+      "jockey": "小野寺祐太",
+      "win_odds": null,
+      "popularity": null,
+      "jockey_course": {
+        "rides": 13,
+        "wins": 0,
+        "win_rate": 0.0,
+        "show_rate": 0.077,
+        "source": "JRA公式2026年当該場リーディング(2026-12-06時点、通算ではない)"
+      }
+    },
+    {
+      "bracket": 7,
+      "number": 8,
+      "name": "スマイルスルー",
+      "burden": 63.0,
+      "jockey": "小牧加矢太",
+      "win_odds": null,
+      "popularity": null,
+      "jockey_course": {
+        "rides": 15,
+        "wins": 1,
+        "win_rate": 0.067,
+        "show_rate": 0.267,
+        "source": "JRA公式2026年当該場リーディング(2026-12-06時点、通算ではない)"
+      }
+    },
+    {
+      "bracket": 8,
+      "number": 9,
+      "name": "タイキフロリゼル",
+      "burden": 63.0,
+      "jockey": "坂口智康",
+      "win_odds": null,
+      "popularity": null,
+      "jockey_course": {
+        "rides": 11,
+        "wins": 0,
+        "win_rate": 0.0,
+        "show_rate": 0.0,
+        "source": "JRA公式2026年当該場リーディング(2026-12-06時点、通算ではない)"
+      }
+    },
+    {
+      "bracket": 8,
+      "number": 10,
+      "name": "シホノスペランツァ",
+      "burden": 63.0,
+      "jockey": "森一馬",
+      "win_odds": null,
+      "popularity": null,
+      "jockey_course": {
+        "rides": 6,
+        "wins": 1,
+        "win_rate": 0.167,
+        "show_rate": 0.167,
+        "source": "JRA公式2026年当該場リーディング(2026-12-06時点、通算ではない)"
+      }
+    }
+  ],
+  "grade": "J・G1",
+  "post_time": "15:00"
+}

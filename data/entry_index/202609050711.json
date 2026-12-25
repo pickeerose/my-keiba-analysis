@@ -1,0 +1,427 @@
+{
+  "race_name": "阪神カップ",
+  "source": "data/entries/202609050711.json",
+  "index_version": "0.2",
+  "horses": [
+    {
+      "number": 1,
+      "name": "カヴァレリッツォ",
+      "jockey": "T.マーカンド",
+      "index": 110.3,
+      "prev_race": {
+        "race_id": "202605050711",
+        "race_name": "キャピタルＳ(L)",
+        "date": "2026-11-28",
+        "track": "東京",
+        "course": "芝1600m",
+        "going": null,
+        "rank": 1,
+        "index": 110.3,
+        "index_rank": 3,
+        "popularity": 4,
+        "win_odds": 6.2,
+        "value_gap": 1
+      },
+      "index_avg2": 104.9,
+      "index_avg5": 107.8,
+      "runs_indexed": 6,
+      "index_rank_in_race": 2,
+      "sectional_ref": {
+        "late_avg2": 103.8,
+        "early_avg2": 100.1,
+        "n_late": 2,
+        "n_early": 2
+      }
+    },
+    {
+      "number": 2,
+      "name": "アルテヴェローチェ",
+      "jockey": "吉田隼人",
+      "index": 103.5,
+      "prev_race": {
+        "race_id": "202609050311",
+        "race_name": "リゲルＳ(L)",
+        "date": "2026-12-12",
+        "track": "阪神",
+        "course": "芝1600m",
+        "going": null,
+        "rank": 9,
+        "index": 103.5,
+        "index_rank": 8,
+        "popularity": 8,
+        "win_odds": 23.4,
+        "value_gap": 0
+      },
+      "index_avg2": 104.4,
+      "index_avg5": 101.2,
+      "runs_indexed": 9,
+      "index_rank_in_race": 7,
+      "sectional_ref": {
+        "late_avg2": 105.2,
+        "early_avg2": 98.0,
+        "n_late": 2,
+        "n_early": 2
+      }
+    },
+    {
+      "number": 3,
+      "name": "ヤマニンアルリフラ",
+      "jockey": "幸英明",
+      "index": 111.9,
+      "prev_race": {
+        "race_id": "202609050311",
+        "race_name": "リゲルＳ(L)",
+        "date": "2026-12-12",
+        "track": "阪神",
+        "course": "芝1600m",
+        "going": null,
+        "rank": 4,
+        "index": 111.9,
+        "index_rank": 2,
+        "popularity": 9,
+        "win_odds": 24.1,
+        "value_gap": 7
+      },
+      "index_avg2": 105.9,
+      "index_avg5": 104.5,
+      "runs_indexed": 8,
+      "index_rank_in_race": 1,
+      "sectional_ref": {
+        "late_avg2": 105.2,
+        "early_avg2": 96.6,
+        "n_late": 2,
+        "n_early": 2
+      }
+    },
+    {
+      "number": 4,
+      "name": "エーティーマクフィ",
+      "jockey": "城戸義政",
+      "index": 103.2,
+      "prev_race": {
+        "race_id": "202608050812",
+        "race_name": "京阪杯",
+        "date": "2026-11-29",
+        "track": "京都",
+        "course": "芝1200m",
+        "going": "良",
+        "rank": 9,
+        "index": 103.2,
+        "index_rank": 7,
+        "popularity": 3,
+        "win_odds": 7.1,
+        "value_gap": -4
+      },
+      "index_avg2": 104.6,
+      "index_avg5": 105.3,
+      "runs_indexed": 7,
+      "index_rank_in_race": 9,
+      "sectional_ref": {
+        "late_avg2": 104.8,
+        "early_avg2": 97.2,
+        "n_late": 2,
+        "n_early": 2
+      }
+    },
+    {
+      "number": 5,
+      "name": "ダイヤモンドノット",
+      "jockey": "川田将雅",
+      "index": 107.0,
+      "prev_race": {
+        "race_id": "202608040511",
+        "race_name": "スワンＳ",
+        "date": "2026-10-12",
+        "track": "京都",
+        "course": "芝1400m",
+        "going": "良",
+        "rank": 1,
+        "index": 107.0,
+        "index_rank": 3,
+        "popularity": 2,
+        "win_odds": 6.1,
+        "value_gap": -1
+      },
+      "index_avg2": 103.8,
+      "index_avg5": 108.2,
+      "runs_indexed": 6,
+      "index_rank_in_race": 6,
+      "sectional_ref": {
+        "late_avg2": 101.5,
+        "early_avg2": 101.8,
+        "n_late": 2,
+        "n_early": 2
+      }
+    },
+    {
+      "number": 6,
+      "name": "エコロヴァルツ",
+      "jockey": "田口貫太",
+      "index": 79.0,
+      "prev_race": {
+        "race_id": "202601010811",
+        "race_name": "札幌記念",
+        "date": "2026-08-16",
+        "track": "札幌",
+        "course": "芝2000m",
+        "going": "良",
+        "rank": 16,
+        "index": 79.0,
+        "index_rank": 14,
+        "popularity": 7,
+        "win_odds": 12.5,
+        "value_gap": -7
+      },
+      "index_avg2": 77.7,
+      "index_avg5": 94.2,
+      "runs_indexed": 7,
+      "index_rank_in_race": 14,
+      "sectional_ref": {
+        "late_avg2": 86.8,
+        "early_avg2": 99.5,
+        "n_late": 2,
+        "n_early": 2
+      }
+    },
+    {
+      "number": 7,
+      "name": "ルガル",
+      "jockey": "荻野極",
+      "index": 90.4,
+      "prev_race": {
+        "race_id": "202606040911",
+        "race_name": "スプリンターズS",
+        "date": "2026-09-27",
+        "track": "中山",
+        "course": "芝1200m",
+        "going": "稍",
+        "rank": 14,
+        "index": 90.4,
+        "index_rank": 14,
+        "popularity": 4,
+        "win_odds": 9.6,
+        "value_gap": -10
+      },
+      "index_avg2": 99.6,
+      "index_avg5": 105.9,
+      "runs_indexed": 6,
+      "index_rank_in_race": 12,
+      "sectional_ref": {
+        "late_avg2": 96.5,
+        "early_avg2": 101.3,
+        "n_late": 2,
+        "n_early": 2
+      }
+    },
+    {
+      "number": 8,
+      "name": "シックスペンス",
+      "jockey": "吉村誠之助",
+      "index": 85.7,
+      "prev_race": {
+        "race_id": "202608050611",
+        "race_name": "マイルチャンピオンシップ",
+        "date": "2026-11-22",
+        "track": "京都",
+        "course": "芝1600m",
+        "going": "良",
+        "rank": 18,
+        "index": 85.7,
+        "index_rank": 18,
+        "popularity": 10,
+        "win_odds": 36.5,
+        "value_gap": -8
+      },
+      "index_avg2": 97.4,
+      "index_avg5": 100.4,
+      "runs_indexed": 6,
+      "index_rank_in_race": 13,
+      "sectional_ref": {
+        "late_avg2": 91.1,
+        "early_avg2": 103.9,
+        "n_late": 2,
+        "n_early": 2
+      }
+    },
+    {
+      "number": 9,
+      "name": "マイネルチケット",
+      "jockey": "M.デムーロ",
+      "index": 107.9,
+      "prev_race": {
+        "race_id": "202605050411",
+        "race_name": "オーロＣ",
+        "date": "2026-11-15",
+        "track": "東京",
+        "course": "芝1400m",
+        "going": "良",
+        "rank": 8,
+        "index": 107.9,
+        "index_rank": 3,
+        "popularity": 2,
+        "win_odds": 5.4,
+        "value_gap": -1
+      },
+      "index_avg2": 106.9,
+      "index_avg5": 107.4,
+      "runs_indexed": 7,
+      "index_rank_in_race": 5,
+      "sectional_ref": {
+        "late_avg2": 101.1,
+        "early_avg2": 100.9,
+        "n_late": 2,
+        "n_early": 2
+      }
+    },
+    {
+      "number": 10,
+      "name": "ヤンキーバローズ",
+      "jockey": "岩田康誠",
+      "index": 103.5,
+      "prev_race": {
+        "race_id": "202609010111",
+        "race_name": "阪急杯",
+        "date": "2026-02-21",
+        "track": "阪神",
+        "course": "芝1400m",
+        "going": "良",
+        "rank": 7,
+        "index": 103.5,
+        "index_rank": 5,
+        "popularity": 4,
+        "win_odds": 7.1,
+        "value_gap": -1
+      },
+      "index_avg2": 103.0,
+      "index_avg5": 104.7,
+      "runs_indexed": 5,
+      "index_rank_in_race": 8,
+      "sectional_ref": {
+        "late_avg2": 103.8,
+        "early_avg2": 98.5,
+        "n_late": 2,
+        "n_early": 2
+      }
+    },
+    {
+      "number": 11,
+      "name": "トライアンフパス",
+      "jockey": "斎藤新",
+      "index": 108.4,
+      "prev_race": {
+        "race_id": "202605050310",
+        "race_name": "奥多摩Ｓ(3勝クラス)",
+        "date": "2026-11-14",
+        "track": "東京",
+        "course": "芝1400m",
+        "going": null,
+        "rank": 1,
+        "index": 108.4,
+        "index_rank": 5,
+        "popularity": 6,
+        "win_odds": 10.8,
+        "value_gap": 1
+      },
+      "index_avg2": 102.2,
+      "index_avg5": 103.5,
+      "runs_indexed": 7,
+      "index_rank_in_race": 4,
+      "sectional_ref": {
+        "late_avg2": 105.5,
+        "early_avg2": 99.3,
+        "n_late": 2,
+        "n_early": 2
+      }
+    },
+    {
+      "number": 12,
+      "name": "ダノンマッキンリー",
+      "jockey": "横山典弘",
+      "index": 98.8,
+      "prev_race": {
+        "race_id": "202601020211",
+        "race_name": "キーンランドＣ",
+        "date": "2026-08-23",
+        "track": "札幌",
+        "course": "芝1200m",
+        "going": "良",
+        "rank": 8,
+        "index": 98.8,
+        "index_rank": 10,
+        "popularity": 9,
+        "win_odds": 22.6,
+        "value_gap": -1
+      },
+      "index_avg2": 105.3,
+      "index_avg5": 103.3,
+      "runs_indexed": 8,
+      "index_rank_in_race": 11,
+      "sectional_ref": {
+        "late_avg2": 106.0,
+        "early_avg2": 94.9,
+        "n_late": 2,
+        "n_early": 2
+      }
+    },
+    {
+      "number": 13,
+      "name": "ウインマーベル",
+      "jockey": "三浦皇成",
+      "index": 101.4,
+      "prev_race": {
+        "race_id": "202608040511",
+        "race_name": "スワンＳ",
+        "date": "2026-10-12",
+        "track": "京都",
+        "course": "芝1400m",
+        "going": "良",
+        "rank": 13,
+        "index": 101.4,
+        "index_rank": 12,
+        "popularity": 7,
+        "win_odds": 18.6,
+        "value_gap": -5
+      },
+      "index_avg2": 93.1,
+      "index_avg5": 100.5,
+      "runs_indexed": 4,
+      "index_rank_in_race": 10,
+      "sectional_ref": {
+        "late_avg2": 92.3,
+        "early_avg2": 101.8,
+        "n_late": 2,
+        "n_early": 2
+      }
+    },
+    {
+      "number": 14,
+      "name": "ヤブサメ",
+      "jockey": "田山旺佑",
+      "index": 109.7,
+      "prev_race": {
+        "race_id": "202608050812",
+        "race_name": "京阪杯",
+        "date": "2026-11-29",
+        "track": "京都",
+        "course": "芝1200m",
+        "going": "良",
+        "rank": 2,
+        "index": 109.7,
+        "index_rank": 2,
+        "popularity": 4,
+        "win_odds": 10.6,
+        "value_gap": 2
+      },
+      "index_avg2": 105.9,
+      "index_avg5": 103.3,
+      "runs_indexed": 6,
+      "index_rank_in_race": 3,
+      "sectional_ref": {
+        "late_avg2": 104.7,
+        "early_avg2": 98.6,
+        "n_late": 2,
+        "n_early": 2
+      }
+    }
+  ]
+}
