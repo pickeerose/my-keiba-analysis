@@ -982,23 +982,317 @@
           "place_rate": 20.0
         }
       }
-    }
-  ],
-  "cumulative": {
-    "races_recorded": 10,
-    "last_index": {
-      "starts": 49,
-      "wins": 2,
-      "places": 8,
-      "win_rate": 4.1,
-      "place_rate": 16.3,
-      "by_distance_category": {
-        "sprint": {
-          "starts": 9,
+    },
+    {
+      "race_id": "202606050711",
+      "race_name": "ホープフルＳ",
+      "date": "2026-12-26",
+      "track": "中山",
+      "course": "芝2000m",
+      "surface": "芝",
+      "distance_m": 2000,
+      "distance_category": "middle",
+      "distance_category_label": "中距離",
+      "distance_category_range": "1900〜2200m",
+      "entry_index_slug": "202606050711",
+      "recorded_at": "2026-12-27T21:34:43+09:00",
+      "series": {
+        "last_index": {
+          "indexed_horses": 17,
+          "count": 5,
+          "top": [
+            {
+              "index_rank": 1,
+              "name": "デアグランツ",
+              "index_value": 127.7,
+              "finish": 14
+            },
+            {
+              "index_rank": 2,
+              "name": "アラータス",
+              "index_value": 125.2,
+              "finish": 13
+            },
+            {
+              "index_rank": 3,
+              "name": "ノヴァヴェローチェ",
+              "index_value": 121.6,
+              "finish": 9
+            },
+            {
+              "index_rank": 4,
+              "name": "オンザボー",
+              "index_value": 121.6,
+              "finish": 6
+            },
+            {
+              "index_rank": 5,
+              "name": "イドム",
+              "index_value": 121.5,
+              "finish": 12
+            }
+          ],
+          "starts": 5,
           "wins": 0,
           "places": 0,
           "win_rate": 0.0,
-          "place_rate": 0.0,
+          "place_rate": 0.0
+        },
+        "avg2": {
+          "indexed_horses": 17,
+          "count": 5,
+          "top": [
+            {
+              "index_rank": 1,
+              "name": "デアグランツ",
+              "index_value": 124.9,
+              "finish": 14
+            },
+            {
+              "index_rank": 2,
+              "name": "スタースポット",
+              "index_value": 121.7,
+              "finish": 1
+            },
+            {
+              "index_rank": 3,
+              "name": "ノヴァヴェローチェ",
+              "index_value": 121.3,
+              "finish": 9
+            },
+            {
+              "index_rank": 4,
+              "name": "ソブリオ",
+              "index_value": 120.8,
+              "finish": 5
+            },
+            {
+              "index_rank": 5,
+              "name": "キャピタルストーン",
+              "index_value": 120.2,
+              "finish": 8
+            }
+          ],
+          "starts": 5,
+          "wins": 1,
+          "places": 1,
+          "win_rate": 20.0,
+          "place_rate": 20.0
+        }
+      }
+    },
+    {
+      "race_id": "202609050711",
+      "race_name": "阪神Ｃ",
+      "date": "2026-12-26",
+      "track": "阪神",
+      "course": "芝1400m",
+      "surface": "芝",
+      "distance_m": 1400,
+      "distance_category": "sprint",
+      "distance_category_label": "短距離",
+      "distance_category_range": "1400m以下",
+      "entry_index_slug": "202609050711",
+      "recorded_at": "2026-12-27T21:34:43+09:00",
+      "series": {
+        "last_index": {
+          "indexed_horses": 14,
+          "count": 5,
+          "top": [
+            {
+              "index_rank": 1,
+              "name": "ヤマニンアルリフラ",
+              "index_value": 111.9,
+              "finish": 7
+            },
+            {
+              "index_rank": 2,
+              "name": "カヴァレリッツォ",
+              "index_value": 110.3,
+              "finish": 3
+            },
+            {
+              "index_rank": 3,
+              "name": "ヤブサメ",
+              "index_value": 109.7,
+              "finish": 11
+            },
+            {
+              "index_rank": 4,
+              "name": "トライアンフパス",
+              "index_value": 108.4,
+              "finish": 5
+            },
+            {
+              "index_rank": 5,
+              "name": "マイネルチケット",
+              "index_value": 107.9,
+              "finish": 4
+            }
+          ],
+          "starts": 5,
+          "wins": 0,
+          "places": 1,
+          "win_rate": 0.0,
+          "place_rate": 20.0
+        },
+        "avg2": {
+          "indexed_horses": 14,
+          "count": 5,
+          "top": [
+            {
+              "index_rank": 1,
+              "name": "マイネルチケット",
+              "index_value": 106.9,
+              "finish": 4
+            },
+            {
+              "index_rank": 2,
+              "name": "ヤマニンアルリフラ",
+              "index_value": 105.9,
+              "finish": 7
+            },
+            {
+              "index_rank": 3,
+              "name": "ヤブサメ",
+              "index_value": 105.9,
+              "finish": 11
+            },
+            {
+              "index_rank": 4,
+              "name": "ダノンマッキンリー",
+              "index_value": 105.3,
+              "finish": 14
+            },
+            {
+              "index_rank": 5,
+              "name": "カヴァレリッツォ",
+              "index_value": 104.9,
+              "finish": 3
+            }
+          ],
+          "starts": 5,
+          "wins": 0,
+          "places": 1,
+          "win_rate": 0.0,
+          "place_rate": 20.0
+        }
+      }
+    },
+    {
+      "race_id": "202606050811",
+      "race_name": "有馬記念",
+      "date": "2026-12-27",
+      "track": "中山",
+      "course": "芝2500m",
+      "surface": "芝",
+      "distance_m": 2500,
+      "distance_category": "long",
+      "distance_category_label": "長距離",
+      "distance_category_range": "2300m以上",
+      "entry_index_slug": "202606050811",
+      "recorded_at": "2026-12-27T21:34:43+09:00",
+      "series": {
+        "last_index": {
+          "indexed_horses": 16,
+          "count": 5,
+          "top": [
+            {
+              "index_rank": 1,
+              "name": "ダノンデサイル",
+              "index_value": 117.6,
+              "finish": 3
+            },
+            {
+              "index_rank": 2,
+              "name": "マスカレードボール",
+              "index_value": 115.5,
+              "finish": 10
+            },
+            {
+              "index_rank": 3,
+              "name": "クロワデュノール",
+              "index_value": 115.0,
+              "finish": 1
+            },
+            {
+              "index_rank": 4,
+              "name": "ゴリアット",
+              "index_value": 113.6,
+              "finish": 4
+            },
+            {
+              "index_rank": 5,
+              "name": "エコロディノス",
+              "index_value": 112.7,
+              "finish": 14
+            }
+          ],
+          "starts": 5,
+          "wins": 1,
+          "places": 2,
+          "win_rate": 20.0,
+          "place_rate": 40.0
+        },
+        "avg2": {
+          "indexed_horses": 16,
+          "count": 5,
+          "top": [
+            {
+              "index_rank": 1,
+              "name": "ダノンデサイル",
+              "index_value": 118.4,
+              "finish": 3
+            },
+            {
+              "index_rank": 2,
+              "name": "レガレイラ",
+              "index_value": 117.3,
+              "finish": 11
+            },
+            {
+              "index_rank": 3,
+              "name": "メイショウタバル",
+              "index_value": 114.2,
+              "finish": 12
+            },
+            {
+              "index_rank": 4,
+              "name": "クロワデュノール",
+              "index_value": 112.8,
+              "finish": 1
+            },
+            {
+              "index_rank": 5,
+              "name": "ロブチェン",
+              "index_value": 111.9,
+              "finish": 6
+            }
+          ],
+          "starts": 5,
+          "wins": 1,
+          "places": 2,
+          "win_rate": 20.0,
+          "place_rate": 40.0
+        }
+      }
+    }
+  ],
+  "cumulative": {
+    "races_recorded": 13,
+    "last_index": {
+      "starts": 64,
+      "wins": 3,
+      "places": 11,
+      "win_rate": 4.7,
+      "place_rate": 17.2,
+      "by_distance_category": {
+        "sprint": {
+          "starts": 14,
+          "wins": 0,
+          "places": 1,
+          "win_rate": 0.0,
+          "place_rate": 7.1,
           "label": "短距離",
           "range": "1400m以下"
         },
@@ -1012,7 +1306,7 @@
           "range": "1500〜1800m"
         },
         "middle": {
-          "starts": 5,
+          "starts": 10,
           "wins": 0,
           "places": 0,
           "win_rate": 0.0,
@@ -1021,10 +1315,10 @@
           "range": "1900〜2200m"
         },
         "long": {
-          "starts": 10,
-          "wins": 1,
-          "places": 4,
-          "win_rate": 10.0,
+          "starts": 15,
+          "wins": 2,
+          "places": 6,
+          "win_rate": 13.3,
           "place_rate": 40.0,
           "label": "長距離",
           "range": "2300m以上"
@@ -1041,11 +1335,11 @@
       },
       "by_surface": {
         "芝": {
-          "starts": 39,
-          "wins": 1,
-          "places": 6,
-          "win_rate": 2.6,
-          "place_rate": 15.4,
+          "starts": 54,
+          "wins": 2,
+          "places": 9,
+          "win_rate": 3.7,
+          "place_rate": 16.7,
           "label": "芝"
         },
         "ダート": {
@@ -1067,18 +1361,18 @@
       }
     },
     "avg2": {
-      "starts": 50,
-      "wins": 3,
-      "places": 14,
-      "win_rate": 6.0,
-      "place_rate": 28.0,
+      "starts": 65,
+      "wins": 5,
+      "places": 18,
+      "win_rate": 7.7,
+      "place_rate": 27.7,
       "by_distance_category": {
         "sprint": {
-          "starts": 10,
+          "starts": 15,
           "wins": 0,
-          "places": 0,
+          "places": 1,
           "win_rate": 0.0,
-          "place_rate": 0.0,
+          "place_rate": 6.7,
           "label": "短距離",
           "range": "1400m以下"
         },
@@ -1092,20 +1386,20 @@
           "range": "1500〜1800m"
         },
         "middle": {
-          "starts": 5,
-          "wins": 0,
-          "places": 1,
-          "win_rate": 0.0,
+          "starts": 10,
+          "wins": 1,
+          "places": 2,
+          "win_rate": 10.0,
           "place_rate": 20.0,
           "label": "中距離",
           "range": "1900〜2200m"
         },
         "long": {
-          "starts": 10,
-          "wins": 1,
-          "places": 5,
-          "win_rate": 10.0,
-          "place_rate": 50.0,
+          "starts": 15,
+          "wins": 2,
+          "places": 7,
+          "win_rate": 13.3,
+          "place_rate": 46.7,
           "label": "長距離",
           "range": "2300m以上"
         },
@@ -1121,11 +1415,11 @@
       },
       "by_surface": {
         "芝": {
-          "starts": 40,
-          "wins": 3,
-          "places": 12,
-          "win_rate": 7.5,
-          "place_rate": 30.0,
+          "starts": 55,
+          "wins": 5,
+          "places": 16,
+          "win_rate": 9.1,
+          "place_rate": 29.1,
           "label": "芝"
         },
         "ダート": {
