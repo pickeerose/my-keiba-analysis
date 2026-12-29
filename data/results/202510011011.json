@@ -89,7 +89,14 @@
       "popularity": 4,
       "win_odds": 6.6,
       "last3f": 34.0,
-      "final_corner_pos": 9
+      "final_corner_pos": 9,
+      "passing_raw": "10-11-8-9",
+      "passing_positions": [
+        10,
+        11,
+        8,
+        9
+      ]
     },
     {
       "rank": 2,
@@ -101,9 +108,16 @@
       "jockey": "丸山元気",
       "time": "1:46.1",
       "popularity": 7,
-      "win_odds": 12.7,
+      "win_odds": null,
       "last3f": 34.3,
-      "final_corner_pos": 5
+      "final_corner_pos": 5,
+      "passing_raw": "3-4-5-5",
+      "passing_positions": [
+        3,
+        4,
+        5,
+        5
+      ]
     },
     {
       "rank": 3,
@@ -115,9 +129,16 @@
       "jockey": "秋山稔樹",
       "time": "1:46.3",
       "popularity": 12,
-      "win_odds": 32.0,
+      "win_odds": null,
       "last3f": 34.3,
-      "final_corner_pos": 6
+      "final_corner_pos": 6,
+      "passing_raw": "10-9-8-6",
+      "passing_positions": [
+        10,
+        9,
+        8,
+        6
+      ]
     },
     {
       "rank": 4,
@@ -129,9 +150,16 @@
       "jockey": "和田竜二",
       "time": "1:46.3",
       "popularity": 11,
-      "win_odds": 26.6,
+      "win_odds": null,
       "last3f": 36.4,
-      "final_corner_pos": 1
+      "final_corner_pos": 1,
+      "passing_raw": "1-1-1-1",
+      "passing_positions": [
+        1,
+        1,
+        1,
+        1
+      ]
     },
     {
       "rank": 5,
@@ -143,9 +171,16 @@
       "jockey": "杉原誠人",
       "time": "1:46.4",
       "popularity": 2,
-      "win_odds": 5.5,
+      "win_odds": null,
       "last3f": 34.5,
-      "final_corner_pos": 8
+      "final_corner_pos": 8,
+      "passing_raw": "6-7-7-7",
+      "passing_positions": [
+        6,
+        7,
+        7,
+        7
+      ]
     },
     {
       "rank": 6,
@@ -157,9 +192,16 @@
       "jockey": "古川吉洋",
       "time": "1:46.4",
       "popularity": 10,
-      "win_odds": 23.3,
+      "win_odds": null,
       "last3f": 34.4,
-      "final_corner_pos": 10
+      "final_corner_pos": 10,
+      "passing_raw": "6-7-8-10",
+      "passing_positions": [
+        6,
+        7,
+        8,
+        10
+      ]
     },
     {
       "rank": 7,
@@ -171,9 +213,16 @@
       "jockey": "大野拓弥",
       "time": "1:46.5",
       "popularity": 8,
-      "win_odds": 17.6,
+      "win_odds": null,
       "last3f": 34.7,
-      "final_corner_pos": 7
+      "final_corner_pos": 7,
+      "passing_raw": "3-4-5-7",
+      "passing_positions": [
+        3,
+        4,
+        5,
+        7
+      ]
     },
     {
       "rank": 8,
@@ -185,9 +234,16 @@
       "jockey": "吉田隼人",
       "time": "1:46.6",
       "popularity": 1,
-      "win_odds": 4.4,
+      "win_odds": null,
       "last3f": 34.3,
-      "final_corner_pos": 11
+      "final_corner_pos": 11,
+      "passing_raw": "12-13-11-11",
+      "passing_positions": [
+        12,
+        13,
+        11,
+        11
+      ]
     },
     {
       "rank": 9,
@@ -199,9 +255,16 @@
       "jockey": "佐々木大輔",
       "time": "1:46.8",
       "popularity": 5,
-      "win_odds": 9.1,
+      "win_odds": null,
       "last3f": 35.3,
-      "final_corner_pos": 3
+      "final_corner_pos": 3,
+      "passing_raw": "3-3-3-3",
+      "passing_positions": [
+        3,
+        3,
+        3,
+        3
+      ]
     },
     {
       "rank": 10,
@@ -213,9 +276,16 @@
       "jockey": "藤懸貴志",
       "time": "1:47.0",
       "popularity": 3,
-      "win_odds": 6.4,
+      "win_odds": null,
       "last3f": 36.3,
-      "final_corner_pos": 2
+      "final_corner_pos": 2,
+      "passing_raw": "2-2-2-2",
+      "passing_positions": [
+        2,
+        2,
+        2,
+        2
+      ]
     },
     {
       "rank": 11,
@@ -227,9 +297,16 @@
       "jockey": "酒井学",
       "time": "1:47.0",
       "popularity": 9,
-      "win_odds": 17.9,
+      "win_odds": null,
       "last3f": 34.5,
-      "final_corner_pos": 13
+      "final_corner_pos": 13,
+      "passing_raw": "12-11-13-13",
+      "passing_positions": [
+        12,
+        11,
+        13,
+        13
+      ]
     },
     {
       "rank": 12,
@@ -241,9 +318,16 @@
       "jockey": "菊沢一樹",
       "time": "1:47.4",
       "popularity": 13,
-      "win_odds": 32.1,
+      "win_odds": null,
       "last3f": 35.1,
-      "final_corner_pos": 12
+      "final_corner_pos": 12,
+      "passing_raw": "9-9-11-11",
+      "passing_positions": [
+        9,
+        9,
+        11,
+        11
+      ]
     },
     {
       "rank": 13,
@@ -255,9 +339,16 @@
       "jockey": "小沢大仁",
       "time": "1:47.4",
       "popularity": 6,
-      "win_odds": 10.3,
+      "win_odds": null,
       "last3f": 35.9,
-      "final_corner_pos": 4
+      "final_corner_pos": 4,
+      "passing_raw": "6-4-3-4",
+      "passing_positions": [
+        6,
+        4,
+        3,
+        4
+      ]
     },
     {
       "rank": null,
@@ -271,7 +362,57 @@
       "popularity": null,
       "win_odds": null,
       "last3f": null,
-      "final_corner_pos": null
+      "final_corner_pos": null,
+      "passing_raw": null,
+      "passing_positions": null
     }
-  ]
+  ],
+  "race_lap": {
+    "pace": "H",
+    "points_m": [
+      200,
+      400,
+      600,
+      800,
+      1000,
+      1200,
+      1400,
+      1600,
+      1800
+    ],
+    "cumulative_sec": [
+      12.7,
+      24.1,
+      35.9,
+      47.5,
+      58.6,
+      69.9,
+      81.5,
+      93.6,
+      106.1
+    ],
+    "split_sec": [
+      12.7,
+      11.4,
+      11.8,
+      11.6,
+      11.1,
+      11.3,
+      11.6,
+      12.1,
+      12.5
+    ],
+    "first_3f_sec": 35.9,
+    "last_3f_sec": 36.2,
+    "first_last_3f_derived": true
+  },
+  "corner_passing_raw": {
+    "1コーナー": "12,11(6,9,10)(4,5,7)13(2,8)(3,14) 1",
+    "2コーナー": "12-11,9-(6,5,10)(4,7)(8,13)(2,14)3 1",
+    "3コーナー": "12=11=(5,9)(6,10)7(4,2,8)(3,13)14 1",
+    "4コーナー": "12-11-9,5,10,8(6,7)2,4(3,13)14 1"
+  },
+  "lap_source": "https://race.netkeiba.com/race/result.html?race_id=202510011011",
+  "lap_fetched_via": "browser.open text (netkeiba result page)",
+  "lap_fetched_at": "2026-12-29"
 }

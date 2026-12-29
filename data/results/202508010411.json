@@ -53,7 +53,12 @@
       "popularity": 1,
       "win_odds": 2.7,
       "last3f": 35.1,
-      "final_corner_pos": 8
+      "final_corner_pos": 8,
+      "passing_raw": "6-6",
+      "passing_positions": [
+        6,
+        6
+      ]
     },
     {
       "rank": 2,
@@ -65,9 +70,14 @@
       "jockey": "M.デムーロ",
       "time": "1:47.5",
       "popularity": 3,
-      "win_odds": 6.8,
+      "win_odds": null,
       "last3f": 35.9,
-      "final_corner_pos": 3
+      "final_corner_pos": 3,
+      "passing_raw": "3-2",
+      "passing_positions": [
+        3,
+        2
+      ]
     },
     {
       "rank": 3,
@@ -79,9 +89,14 @@
       "jockey": "吉村誠之助",
       "time": "1:47.5",
       "popularity": 4,
-      "win_odds": 6.9,
+      "win_odds": null,
       "last3f": 35.6,
-      "final_corner_pos": 7
+      "final_corner_pos": 7,
+      "passing_raw": "6-6",
+      "passing_positions": [
+        6,
+        6
+      ]
     },
     {
       "rank": 4,
@@ -93,9 +108,14 @@
       "jockey": "川田将雅",
       "time": "1:48.0",
       "popularity": 2,
-      "win_odds": 3.2,
+      "win_odds": null,
       "last3f": 36.3,
-      "final_corner_pos": 5
+      "final_corner_pos": 5,
+      "passing_raw": "5-4",
+      "passing_positions": [
+        5,
+        4
+      ]
     },
     {
       "rank": 5,
@@ -107,9 +127,14 @@
       "jockey": "岩田康誠",
       "time": "1:48.0",
       "popularity": 9,
-      "win_odds": 44.6,
+      "win_odds": null,
       "last3f": 35.8,
-      "final_corner_pos": 9
+      "final_corner_pos": 9,
+      "passing_raw": "9-9",
+      "passing_positions": [
+        9,
+        9
+      ]
     },
     {
       "rank": 6,
@@ -121,9 +146,14 @@
       "jockey": "松山弘平",
       "time": "1:48.4",
       "popularity": 5,
-      "win_odds": 11.3,
+      "win_odds": null,
       "last3f": 35.9,
-      "final_corner_pos": 10
+      "final_corner_pos": 10,
+      "passing_raw": "10-10",
+      "passing_positions": [
+        10,
+        10
+      ]
     },
     {
       "rank": 7,
@@ -135,9 +165,14 @@
       "jockey": "坂井瑠星",
       "time": "1:48.5",
       "popularity": 10,
-      "win_odds": 76.8,
+      "win_odds": null,
       "last3f": 36.8,
-      "final_corner_pos": 4
+      "final_corner_pos": 4,
+      "passing_raw": "3-4",
+      "passing_positions": [
+        3,
+        4
+      ]
     },
     {
       "rank": 8,
@@ -149,9 +184,14 @@
       "jockey": "鮫島克駿",
       "time": "1:49.0",
       "popularity": 6,
-      "win_odds": 11.9,
+      "win_odds": null,
       "last3f": 37.2,
-      "final_corner_pos": 6
+      "final_corner_pos": 6,
+      "passing_raw": "6-6",
+      "passing_positions": [
+        6,
+        6
+      ]
     },
     {
       "rank": 9,
@@ -163,9 +203,14 @@
       "jockey": "丹内祐次",
       "time": "1:49.1",
       "popularity": 7,
-      "win_odds": 22.1,
+      "win_odds": null,
       "last3f": 37.8,
-      "final_corner_pos": 1
+      "final_corner_pos": 1,
+      "passing_raw": "1-1",
+      "passing_positions": [
+        1,
+        1
+      ]
     },
     {
       "rank": 10,
@@ -177,9 +222,60 @@
       "jockey": "団野大成",
       "time": "1:49.1",
       "popularity": 8,
-      "win_odds": 32.8,
+      "win_odds": null,
       "last3f": 37.6,
-      "final_corner_pos": 2
+      "final_corner_pos": 2,
+      "passing_raw": "2-2",
+      "passing_positions": [
+        2,
+        2
+      ]
     }
-  ]
+  ],
+  "race_lap": {
+    "pace": "M",
+    "points_m": [
+      200,
+      400,
+      600,
+      800,
+      1000,
+      1200,
+      1400,
+      1600,
+      1800
+    ],
+    "cumulative_sec": [
+      12.4,
+      23.0,
+      34.4,
+      46.1,
+      58.7,
+      71.3,
+      83.8,
+      95.4,
+      107.0
+    ],
+    "split_sec": [
+      12.4,
+      10.6,
+      11.4,
+      11.7,
+      12.6,
+      12.6,
+      12.5,
+      11.6,
+      11.6
+    ],
+    "first_3f_sec": 34.4,
+    "last_3f_sec": 35.7,
+    "first_last_3f_derived": true
+  },
+  "corner_passing_raw": {
+    "3コーナー": "1,9(3,2)6(4,7,10)-8,5",
+    "4コーナー": "1(9,2)(3,6)(4,7,10)-8,5"
+  },
+  "lap_source": "https://race.netkeiba.com/race/result.html?race_id=202508010411",
+  "lap_fetched_via": "browser.open text (netkeiba result page)",
+  "lap_fetched_at": "2026-12-29"
 }

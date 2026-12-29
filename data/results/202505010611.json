@@ -58,7 +58,13 @@
       "popularity": 1,
       "win_odds": 3.8,
       "last3f": 33.7,
-      "final_corner_pos": 3
+      "final_corner_pos": 3,
+      "passing_raw": "2-3-3",
+      "passing_positions": [
+        2,
+        3,
+        3
+      ]
     },
     {
       "rank": 2,
@@ -72,7 +78,13 @@
       "popularity": 6,
       "win_odds": 14.1,
       "last3f": 33.4,
-      "final_corner_pos": 5
+      "final_corner_pos": 5,
+      "passing_raw": "6-6-5",
+      "passing_positions": [
+        6,
+        6,
+        5
+      ]
     },
     {
       "rank": 3,
@@ -86,7 +98,13 @@
       "popularity": 4,
       "win_odds": 5.4,
       "last3f": 33.3,
-      "final_corner_pos": 8
+      "final_corner_pos": 8,
+      "passing_raw": "8-8-8",
+      "passing_positions": [
+        8,
+        8,
+        8
+      ]
     },
     {
       "rank": 4,
@@ -100,7 +118,13 @@
       "popularity": 5,
       "win_odds": 5.7,
       "last3f": 34.0,
-      "final_corner_pos": 6
+      "final_corner_pos": 6,
+      "passing_raw": "5-5-5",
+      "passing_positions": [
+        5,
+        5,
+        5
+      ]
     },
     {
       "rank": 5,
@@ -114,7 +138,13 @@
       "popularity": 3,
       "win_odds": 4.1,
       "last3f": 34.2,
-      "final_corner_pos": 4
+      "final_corner_pos": 4,
+      "passing_raw": "3-4-4",
+      "passing_positions": [
+        3,
+        4,
+        4
+      ]
     },
     {
       "rank": 6,
@@ -128,7 +158,13 @@
       "popularity": 8,
       "win_odds": 33.4,
       "last3f": 34.6,
-      "final_corner_pos": 7
+      "final_corner_pos": 7,
+      "passing_raw": "6-7-7",
+      "passing_positions": [
+        6,
+        7,
+        7
+      ]
     },
     {
       "rank": 7,
@@ -142,7 +178,13 @@
       "popularity": 9,
       "win_odds": 245.9,
       "last3f": 34.3,
-      "final_corner_pos": 9
+      "final_corner_pos": 9,
+      "passing_raw": "8-9-9",
+      "passing_positions": [
+        8,
+        9,
+        9
+      ]
     },
     {
       "rank": 8,
@@ -156,7 +198,13 @@
       "popularity": 2,
       "win_odds": 3.9,
       "last3f": 35.9,
-      "final_corner_pos": 1
+      "final_corner_pos": 1,
+      "passing_raw": "1-1-1",
+      "passing_positions": [
+        1,
+        1,
+        1
+      ]
     },
     {
       "rank": 9,
@@ -170,7 +218,60 @@
       "popularity": 7,
       "win_odds": 26.2,
       "last3f": 36.2,
-      "final_corner_pos": 2
+      "final_corner_pos": 2,
+      "passing_raw": "3-2-2",
+      "passing_positions": [
+        3,
+        2,
+        2
+      ]
     }
-  ]
+  ],
+  "race_lap": {
+    "pace": "S",
+    "points_m": [
+      200,
+      400,
+      600,
+      800,
+      1000,
+      1200,
+      1400,
+      1600,
+      1800
+    ],
+    "cumulative_sec": [
+      13.1,
+      24.6,
+      36.4,
+      48.0,
+      60.0,
+      71.8,
+      83.3,
+      94.8,
+      106.0
+    ],
+    "split_sec": [
+      13.1,
+      11.5,
+      11.8,
+      11.6,
+      12.0,
+      11.8,
+      11.5,
+      11.5,
+      11.2
+    ],
+    "first_3f_sec": 36.4,
+    "last_3f_sec": 34.2,
+    "first_last_3f_derived": true
+  },
+  "corner_passing_raw": {
+    "2コーナー": "8,2(1,3)5(4,6)-(7,9)",
+    "3コーナー": "(*8,3)2-1,5,4,6-9,7",
+    "4コーナー": "(*8,3)-2,1(4,5)6,9,7"
+  },
+  "lap_source": "https://race.netkeiba.com/race/result.html?race_id=202505010611",
+  "lap_fetched_via": "browser.open text (netkeiba result page)",
+  "lap_fetched_at": "2026-12-29"
 }
