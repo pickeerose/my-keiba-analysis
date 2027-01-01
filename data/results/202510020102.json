@@ -1,131 +1,198 @@
 {
- "race_id": "202510020102",
- "race_name": "２歳未勝利",
- "date": "2025-06-28",
- "track": "小倉",
- "race_number": 2,
- "course": "芝1200m",
- "weather": null,
- "going": null,
- "source": "https://race.netkeiba.com/race/result.html?race_id=202510020102",
- "fetched_at": "2026-12-18T14:29:56+09:00",
- "fetched_via": "netkeiba result+shutuba text fetch (browser.open)",
- "grade": null,
- "corner_passing": {
-  "3コーナー": [
-   1,
-   2,
-   4,
-   3,
-   6,
-   5
+  "race_id": "202510020102",
+  "race_name": "２歳未勝利",
+  "date": "2025-06-28",
+  "track": "小倉",
+  "race_number": 2,
+  "course": "芝1200m",
+  "weather": null,
+  "going": null,
+  "source": "https://race.netkeiba.com/race/result.html?race_id=202510020102",
+  "fetched_at": "2026-12-18T14:29:56+09:00",
+  "fetched_via": "netkeiba result+shutuba text fetch (browser.open)",
+  "grade": null,
+  "corner_passing": {
+    "3コーナー": [
+      1,
+      2,
+      4,
+      3,
+      6,
+      5
+    ],
+    "4コーナー": [
+      1,
+      2,
+      4,
+      3,
+      6,
+      5
+    ]
+  },
+  "final_corner": "4コーナー",
+  "runners": [
+    {
+      "rank": 1,
+      "status": null,
+      "bracket": 1,
+      "number": 1,
+      "name": "ユウファラオ",
+      "sex_age": "牡2",
+      "burden": 55.0,
+      "jockey": "坂井",
+      "time": "1:09.0",
+      "margin": null,
+      "popularity": 5,
+      "win_odds": 19.1,
+      "last3f": 35.8,
+      "final_corner_pos": 1,
+      "passing_raw": "1-1",
+      "passing_positions": [
+        1,
+        1
+      ]
+    },
+    {
+      "rank": 2,
+      "status": null,
+      "bracket": 4,
+      "number": 4,
+      "name": "トライアンフパス",
+      "sex_age": "牝2",
+      "burden": 55.0,
+      "jockey": "和田竜",
+      "time": "1:09.1",
+      "margin": "クビ",
+      "popularity": 2,
+      "win_odds": 2.2,
+      "last3f": 35.6,
+      "final_corner_pos": 3,
+      "passing_raw": "3-3",
+      "passing_positions": [
+        3,
+        3
+      ]
+    },
+    {
+      "rank": 3,
+      "status": null,
+      "bracket": 3,
+      "number": 3,
+      "name": "エボニードール",
+      "sex_age": "牝2",
+      "burden": 55.0,
+      "jockey": "松山",
+      "time": "1:09.3",
+      "margin": "1.1/2",
+      "popularity": 4,
+      "win_odds": 10.5,
+      "last3f": 35.5,
+      "final_corner_pos": 4,
+      "passing_raw": "4-4",
+      "passing_positions": [
+        4,
+        4
+      ]
+    },
+    {
+      "rank": 4,
+      "status": null,
+      "bracket": 2,
+      "number": 2,
+      "name": "ラブルラウザー",
+      "sex_age": "牝2",
+      "burden": 55.0,
+      "jockey": "川田",
+      "time": "1:10.0",
+      "margin": "4",
+      "popularity": 1,
+      "win_odds": 1.9,
+      "last3f": 36.7,
+      "final_corner_pos": 2,
+      "passing_raw": "2-2",
+      "passing_positions": [
+        2,
+        2
+      ]
+    },
+    {
+      "rank": 5,
+      "status": null,
+      "bracket": 6,
+      "number": 6,
+      "name": "トモジャプレジール",
+      "sex_age": "牡2",
+      "burden": 55.0,
+      "jockey": "国分優",
+      "time": "1:10.1",
+      "margin": "1/2",
+      "popularity": 3,
+      "win_odds": 6.9,
+      "last3f": 36.4,
+      "final_corner_pos": 5,
+      "passing_raw": "4-4",
+      "passing_positions": [
+        4,
+        4
+      ]
+    },
+    {
+      "rank": 6,
+      "status": null,
+      "bracket": 5,
+      "number": 5,
+      "name": "メイワキラリ",
+      "sex_age": "牡2",
+      "burden": 54.0,
+      "jockey": "吉村",
+      "time": "1:10.9",
+      "margin": "5",
+      "popularity": 6,
+      "win_odds": 94.6,
+      "last3f": 37.0,
+      "final_corner_pos": 6,
+      "passing_raw": "6-6",
+      "passing_positions": [
+        6,
+        6
+      ]
+    }
   ],
-  "4コーナー": [
-   1,
-   2,
-   4,
-   3,
-   6,
-   5
-  ]
- },
- "final_corner": "4コーナー",
- "runners": [
-  {
-   "rank": 1,
-   "status": null,
-   "bracket": 1,
-   "number": 1,
-   "name": "ユウファラオ",
-   "sex_age": "牡2",
-   "burden": 55.0,
-   "jockey": "坂井",
-   "time": "1:09.0",
-   "margin": null,
-   "popularity": 5,
-   "win_odds": 19.1,
-   "last3f": 35.8,
-   "final_corner_pos": 1
+  "race_lap": {
+    "pace": "H",
+    "points_m": [
+      200,
+      400,
+      600,
+      800,
+      1000,
+      1200
+    ],
+    "cumulative_sec": [
+      11.9,
+      22.2,
+      33.2,
+      44.9,
+      56.6,
+      69.0
+    ],
+    "split_sec": [
+      11.9,
+      10.3,
+      11.0,
+      11.7,
+      11.7,
+      12.4
+    ],
+    "first_3f_sec": 33.2,
+    "last_3f_sec": 35.8,
+    "first_last_3f_derived": true
   },
-  {
-   "rank": 2,
-   "status": null,
-   "bracket": 4,
-   "number": 4,
-   "name": "トライアンフパス",
-   "sex_age": "牝2",
-   "burden": 55.0,
-   "jockey": "和田竜",
-   "time": "1:09.1",
-   "margin": "クビ",
-   "popularity": 2,
-   "win_odds": 2.2,
-   "last3f": 35.6,
-   "final_corner_pos": 3
+  "corner_passing_raw": {
+    "3コーナー": "1,2,4(3,6)5",
+    "4コーナー": "1,2,4(3,6)5"
   },
-  {
-   "rank": 3,
-   "status": null,
-   "bracket": 3,
-   "number": 3,
-   "name": "エボニードール",
-   "sex_age": "牝2",
-   "burden": 55.0,
-   "jockey": "松山",
-   "time": "1:09.3",
-   "margin": "1.1/2",
-   "popularity": 4,
-   "win_odds": 10.5,
-   "last3f": 35.5,
-   "final_corner_pos": 4
-  },
-  {
-   "rank": 4,
-   "status": null,
-   "bracket": 2,
-   "number": 2,
-   "name": "ラブルラウザー",
-   "sex_age": "牝2",
-   "burden": 55.0,
-   "jockey": "川田",
-   "time": "1:10.0",
-   "margin": "4",
-   "popularity": 1,
-   "win_odds": 1.9,
-   "last3f": 36.7,
-   "final_corner_pos": 2
-  },
-  {
-   "rank": 5,
-   "status": null,
-   "bracket": 6,
-   "number": 6,
-   "name": "トモジャプレジール",
-   "sex_age": "牡2",
-   "burden": 55.0,
-   "jockey": "国分優",
-   "time": "1:10.1",
-   "margin": "1/2",
-   "popularity": 3,
-   "win_odds": 6.9,
-   "last3f": 36.4,
-   "final_corner_pos": 5
-  },
-  {
-   "rank": 6,
-   "status": null,
-   "bracket": 5,
-   "number": 5,
-   "name": "メイワキラリ",
-   "sex_age": "牡2",
-   "burden": 54.0,
-   "jockey": "吉村",
-   "time": "1:10.9",
-   "margin": "5",
-   "popularity": 6,
-   "win_odds": 94.6,
-   "last3f": 37.0,
-   "final_corner_pos": 6
-  }
- ]
+  "lap_source": "https://race.netkeiba.com/race/result.html?race_id=202510020102",
+  "lap_fetched_via": "browser.open text (netkeiba result page)",
+  "lap_fetched_at": "2026-12-31"
 }
