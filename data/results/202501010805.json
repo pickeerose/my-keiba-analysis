@@ -1,113 +1,196 @@
 {
- "race_id": "202501010805",
- "race_name": "２歳新馬",
- "date": "2025-08-17",
- "track": "札幌",
- "race_number": 5,
- "course": "芝1800m",
- "weather": null,
- "going": null,
- "source": "https://race.netkeiba.com/race/result.html?race_id=202501010805",
- "fetched_at": "2026-12-18T20:11:50+09:00",
- "fetched_via": "netkeiba result+shutuba text fetch (browser.open)",
- "grade": null,
- "corner_passing": {
-  "3コーナー": [
-   1,
-   4,
-   2,
-   3,
-   5
+  "race_id": "202501010805",
+  "race_name": "２歳新馬",
+  "date": "2025-08-17",
+  "track": "札幌",
+  "race_number": 5,
+  "course": "芝1800m",
+  "weather": null,
+  "going": null,
+  "source": "https://race.netkeiba.com/race/result.html?race_id=202501010805",
+  "fetched_at": "2026-12-18T20:11:50+09:00",
+  "fetched_via": "netkeiba result+shutuba text fetch (browser.open)",
+  "grade": null,
+  "corner_passing": {
+    "3コーナー": [
+      1,
+      4,
+      2,
+      3,
+      5
+    ],
+    "4コーナー": [
+      1,
+      4,
+      5,
+      2,
+      3
+    ]
+  },
+  "final_corner": "4コーナー",
+  "runners": [
+    {
+      "rank": 1,
+      "status": null,
+      "bracket": 1,
+      "number": 1,
+      "name": "ジャスティンシカゴ",
+      "sex_age": "牡2",
+      "burden": 55.0,
+      "jockey": "武豊",
+      "time": "1:52.6",
+      "margin": null,
+      "popularity": 2,
+      "win_odds": 2.2,
+      "last3f": 35.6,
+      "final_corner_pos": 1,
+      "passing_raw": "1-1-1-1",
+      "passing_positions": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "rank": 2,
+      "status": null,
+      "bracket": 5,
+      "number": 5,
+      "name": "ジーティーメティオ",
+      "sex_age": "牝2",
+      "burden": 55.0,
+      "jockey": "藤岡佑",
+      "time": "1:52.6",
+      "margin": "クビ",
+      "popularity": 1,
+      "win_odds": 1.9,
+      "last3f": 35.1,
+      "final_corner_pos": 3,
+      "passing_raw": "5-5-5-3",
+      "passing_positions": [
+        5,
+        5,
+        5,
+        3
+      ]
+    },
+    {
+      "rank": 3,
+      "status": null,
+      "bracket": 4,
+      "number": 4,
+      "name": "ショウナンバーボン",
+      "sex_age": "牡2",
+      "burden": 55.0,
+      "jockey": "池添",
+      "time": "1:54.1",
+      "margin": "9",
+      "popularity": 3,
+      "win_odds": 5.8,
+      "last3f": 37.0,
+      "final_corner_pos": 2,
+      "passing_raw": "2-2-2-2",
+      "passing_positions": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "rank": 4,
+      "status": null,
+      "bracket": 2,
+      "number": 2,
+      "name": "スーパーガール",
+      "sex_age": "牝2",
+      "burden": 55.0,
+      "jockey": "丹内",
+      "time": "1:54.1",
+      "margin": "ハナ",
+      "popularity": 4,
+      "win_odds": 11.8,
+      "last3f": 36.8,
+      "final_corner_pos": 4,
+      "passing_raw": "3-3-3-4",
+      "passing_positions": [
+        3,
+        3,
+        3,
+        4
+      ]
+    },
+    {
+      "rank": 5,
+      "status": null,
+      "bracket": 3,
+      "number": 3,
+      "name": "オーケーグレイス",
+      "sex_age": "牝2",
+      "burden": 55.0,
+      "jockey": "鮫島駿",
+      "time": "1:59.3",
+      "margin": "大",
+      "popularity": 5,
+      "win_odds": 25.4,
+      "last3f": 42.0,
+      "final_corner_pos": 5,
+      "passing_raw": "3-3-3-5",
+      "passing_positions": [
+        3,
+        3,
+        3,
+        5
+      ]
+    }
   ],
-  "4コーナー": [
-   1,
-   4,
-   5,
-   2,
-   3
-  ]
- },
- "final_corner": "4コーナー",
- "runners": [
-  {
-   "rank": 1,
-   "status": null,
-   "bracket": 1,
-   "number": 1,
-   "name": "ジャスティンシカゴ",
-   "sex_age": "牡2",
-   "burden": 55.0,
-   "jockey": "武豊",
-   "time": "1:52.6",
-   "margin": null,
-   "popularity": 2,
-   "win_odds": 2.2,
-   "last3f": 35.6,
-   "final_corner_pos": 1
+  "race_lap": {
+    "pace": "S",
+    "points_m": [
+      200,
+      400,
+      600,
+      800,
+      1000,
+      1200,
+      1400,
+      1600,
+      1800
+    ],
+    "cumulative_sec": [
+      13.3,
+      26.4,
+      39.7,
+      52.6,
+      64.8,
+      77.0,
+      88.8,
+      100.7,
+      112.6
+    ],
+    "split_sec": [
+      13.3,
+      13.1,
+      13.3,
+      12.9,
+      12.2,
+      12.2,
+      11.8,
+      11.9,
+      11.9
+    ],
+    "first_3f_sec": 39.7,
+    "last_3f_sec": 35.6,
+    "first_last_3f_derived": true
   },
-  {
-   "rank": 2,
-   "status": null,
-   "bracket": 5,
-   "number": 5,
-   "name": "ジーティーメティオ",
-   "sex_age": "牝2",
-   "burden": 55.0,
-   "jockey": "藤岡佑",
-   "time": "1:52.6",
-   "margin": "クビ",
-   "popularity": 1,
-   "win_odds": 1.9,
-   "last3f": 35.1,
-   "final_corner_pos": 3
+  "corner_passing_raw": {
+    "1コーナー": "1,4(2,3)-5",
+    "2コーナー": "1,4(2,3)-5",
+    "3コーナー": "(*1,4)(2,3)5",
+    "4コーナー": "(*1,4)5,2=3"
   },
-  {
-   "rank": 3,
-   "status": null,
-   "bracket": 4,
-   "number": 4,
-   "name": "ショウナンバーボン",
-   "sex_age": "牡2",
-   "burden": 55.0,
-   "jockey": "池添",
-   "time": "1:54.1",
-   "margin": "9",
-   "popularity": 3,
-   "win_odds": 5.8,
-   "last3f": 37.0,
-   "final_corner_pos": 2
-  },
-  {
-   "rank": 4,
-   "status": null,
-   "bracket": 2,
-   "number": 2,
-   "name": "スーパーガール",
-   "sex_age": "牝2",
-   "burden": 55.0,
-   "jockey": "丹内",
-   "time": "1:54.1",
-   "margin": "ハナ",
-   "popularity": 4,
-   "win_odds": 11.8,
-   "last3f": 36.8,
-   "final_corner_pos": 4
-  },
-  {
-   "rank": 5,
-   "status": null,
-   "bracket": 3,
-   "number": 3,
-   "name": "オーケーグレイス",
-   "sex_age": "牝2",
-   "burden": 55.0,
-   "jockey": "鮫島駿",
-   "time": "1:59.3",
-   "margin": "大",
-   "popularity": 5,
-   "win_odds": 25.4,
-   "last3f": 42.0,
-   "final_corner_pos": 5
-  }
- ]
+  "lap_source": "https://race.netkeiba.com/race/result.html?race_id=202501010805",
+  "lap_fetched_via": "browser.open text (netkeiba result page)",
+  "lap_fetched_at": "2026-12-31"
 }
